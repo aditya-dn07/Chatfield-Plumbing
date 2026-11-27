@@ -1,5 +1,13 @@
 # Product Requirements Document
 
+Latest footer/cleanup request aligns footer navigation with the new header and conditionally removes only unused, unlinked old pages. Every established customer page remains referenced and is retained. Only the obsolete development preview is retired, with source archived to preserve Phase 2 history. Footer presents current categories/useful links and an optional full service list, retaining verified contacts, quote/privacy access and required credits. No new service copy, customer-page retirement or integration/deployment scope.
+
+Latest navigation request supersedes the former Home/Services/Gallery header composition: add all extracted reference labels with grouped dropdowns and explicit Contact. Retain Home and all eleven existing customer routes; main service categories are Plumbing, Hot Water, Gas and Maintenance, with About, Contact, More and quote/call actions. More holds the six additional reference links; Contact is direct. Reuse relevant existing content/anchors and visibly label enquiry destinations where the subject lacks represented content. Do not invent dedicated service-page copy or start Phase 5.
+
+Latest mobile optimisation request adds a near-100 mobile performance objective and LCP below 2.5s, with unchanged visible design/image quality. Local final medians are mobile 96 and LCP 2.78s; the LCP acceptance criterion remains open. Do not equate the score with target completion or claim production field performance. Existing scope and stop-before-Phase-5 boundary remain.
+
+Latest local media request authorises WebP photo conversion and header-logo compression while preserving perceived visual quality, geometry, crops, branding and business copy, followed by measured local production-build speed checks. Keep original media recoverable; do not convert efficient code-native SVG decoration into raster assets. No remote or later-phase authority is implied.
+
 The latest local instruction explicitly aligns all ten established inner pages with the current document-based homepage visual system, including restrained water/plumbing details and consistent photo/button treatment. Preserve every meaningful service paragraph, capability list, current route, source-review exception and honest Gallery/local-form state. This is presentation work within Phase 4 and does not authorise Phase 5, new content paths or remote changes.
 
 ## Current homepage replacement, 27 November 2026

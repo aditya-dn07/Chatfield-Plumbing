@@ -70,7 +70,7 @@ export const documentHomepage: DocumentHomepageContent = {
       "Slow drainage at several fixtures, or gurgling that returns after a drain has been cleared.",
     ],
     cta: { label: "Get a Quote", href: "#quote" },
-    image: { src: "/images/repair-detail.jpg", width: 1349, height: 450, alt: "A wrench adjusting a chrome waste connection beneath a basin", position: "52% 50%", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/04/HP_Slider01.jpg", provenance: "existing-service-image" },
+    image: { src: "/images/repair-detail.webp", width: 1349, height: 450, alt: "A wrench adjusting a chrome waste connection beneath a basin", position: "52% 50%", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/04/HP_Slider01.jpg", provenance: "existing-service-image" },
   },
   process: {
     eyebrow: "Our Process",

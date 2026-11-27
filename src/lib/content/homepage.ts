@@ -12,7 +12,7 @@ export const homepage: HomeContent = {
     primary: { label: "Get a quote", href: "#quote" },
     secondary: { label: "Our services", href: "#services" },
     image: {
-      src: "/images/hero-fixture-concept.png", width: 1254, height: 1254,
+      src: "/images/hero-fixture-concept.webp", width: 1254, height: 1254,
       alt: "Illustrative chrome mixer tap with flowing water beside a sunlit kitchen window",
       position: "50% 0%", sourceUrl: "local-generated:homepage-fixture-concept",
       credit: "AI-generated illustrative fixture scene", provenance: "conceptual-service-image",
@@ -37,7 +37,7 @@ export const homepage: HomeContent = {
     heading: "An owner-led Wellington\nplumbing business.",
     paragraphs: ["Started by Richard Chatfield in 2016, Chatfield Plumbing and Gas provides plumbing, drainage and gasfitting throughout the Wellington region.", "Our tight-knit team takes a hands-on approach, with the owner involved on every job. We work with homeowners and light commercial customers on new builds, renovations and ongoing maintenance."],
     image: {
-      src: "/images/plumbing-fittings.jpg", width: 1349, height: 450,
+      src: "/images/plumbing-fittings.webp", width: 1349, height: 450,
       alt: "Hands adjusting a connection on a polished plumbing fitting", position: "62% 50%",
       sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/04/HP_Slider02.jpg", provenance: "existing-service-image",
     },
@@ -53,9 +53,9 @@ export const homepage: HomeContent = {
     eyebrow: "A closer look", heading: "Plumbing, in the details.",
     introduction: "Service illustrations, not completed Chatfield projects.",
     items: [
-      { title: "Bathroom plumbing", description: "Full renovations, partial upgrades and the fixtures you use every day.", link: { label: "Bathroom renovations", href: "/bathroom-renovations/" }, image: { src: "/images/chrome-fixture.jpeg", width: 384, height: 466, alt: "Illustrative chrome mixer and white bathroom basin", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/03/img-02.jpeg", provenance: "existing-service-image" } },
-      { title: "New-build installations", description: "Plumbing, drainage, stormwater, gas and hot-water requirements for a fresh start.", link: { label: "New-build plumbing", href: "/new-builds/" }, image: { src: "/images/installation-pipework.jpg", width: 1349, height: 450, alt: "Illustrative installation photograph showing a tradesperson working on pipework", position: "65% 50%", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/04/HP_Slider02-1.jpg", provenance: "existing-service-image" } },
-      { title: "Kitchen & everyday plumbing", description: "Taps, appliance connections, waste disposals, water mains and everyday repairs.", link: { label: "Residential plumbing", href: "/residential-plumbing/" }, image: { src: "/images/hero-faucet.jpg", width: 1800, height: 1200, alt: "Illustrative chrome kitchen tap flowing into a stainless-steel sink", position: "50% 60%", sourceUrl: "https://www.pexels.com/photo/modern-chrome-kitchen-faucet-with-running-water-34295401/", credit: "Zulfugar Karimov / Pexels", creditUrl: "https://www.pexels.com/photo/modern-chrome-kitchen-faucet-with-running-water-34295401/", licence: "Pexels Licence", licenceUrl: "https://www.pexels.com/license/", provenance: "licensed-service-image" } },
+      { title: "Bathroom plumbing", description: "Full renovations, partial upgrades and the fixtures you use every day.", link: { label: "Bathroom renovations", href: "/bathroom-renovations/" }, image: { src: "/images/chrome-fixture.webp", width: 384, height: 466, alt: "Illustrative chrome mixer and white bathroom basin", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/03/img-02.jpeg", provenance: "existing-service-image" } },
+      { title: "New-build installations", description: "Plumbing, drainage, stormwater, gas and hot-water requirements for a fresh start.", link: { label: "New-build plumbing", href: "/new-builds/" }, image: { src: "/images/installation-pipework.webp", width: 1349, height: 450, alt: "Illustrative installation photograph showing a tradesperson working on pipework", position: "65% 50%", sourceUrl: "https://chatfieldplumbing.co.nz/wp-content/uploads/2022/04/HP_Slider02-1.jpg", provenance: "existing-service-image" } },
+      { title: "Kitchen & everyday plumbing", description: "Taps, appliance connections, waste disposals, water mains and everyday repairs.", link: { label: "Residential plumbing", href: "/residential-plumbing/" }, image: { src: "/images/hero-faucet.webp", width: 1800, height: 1200, alt: "Illustrative chrome kitchen tap flowing into a stainless-steel sink", position: "50% 60%", sourceUrl: "https://www.pexels.com/photo/modern-chrome-kitchen-faucet-with-running-water-34295401/", credit: "Zulfugar Karimov / Pexels", creditUrl: "https://www.pexels.com/photo/modern-chrome-kitchen-faucet-with-running-water-34295401/", licence: "Pexels Licence", licenceUrl: "https://www.pexels.com/license/", provenance: "licensed-service-image" } },
     ],
   },
   capabilities: {
@@ -102,7 +102,7 @@ export const homepage: HomeContent = {
     description: "Plumbing, drainage and gasfitting for homes and light commercial properties across the Wellington region.",
     cta: { label: "Let’s talk about your project", href: "#quote" },
     image: {
-      src: "/images/wellington-harbour.jpg", width: 3000, height: 1200,
+      src: "/images/wellington-harbour.webp", width: 3000, height: 1200,
       alt: "Wellington’s waterfront and harbour seen from the hillside above Oriental Bay", position: "42% 58%",
       sourceUrl: "https://commons.wikimedia.org/wiki/File:Wellington_Panorama_View.jpg",
       credit: "Ulrich Lange", creditUrl: "https://commons.wikimedia.org/wiki/File:Wellington_Panorama_View.jpg",

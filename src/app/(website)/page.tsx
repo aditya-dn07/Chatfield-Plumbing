@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { preload } from "react-dom";
+import { getImageProps } from "next/image";
 import { documentHomepage as homepage } from "@/lib/content/homepage-document";
 import { WaterFlow } from "@/components/visuals/water-flow";
 import { FooterTap } from "@/components/visuals/section-accents";
@@ -15,6 +17,10 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
+  // Register the LCP request in the server pass, before client-component
+  // hydration and header image discovery. The responsive URL is unchanged.
+  const { props: heroImage } = getImageProps({ src: homepage.hero.image.src, alt: homepage.hero.image.alt, fill: true, quality: 90, sizes: "(max-width: 767px) 100vw, 56vw" });
+  preload(heroImage.src, { as: "image", imageSrcSet: heroImage.srcSet, imageSizes: heroImage.sizes, fetchPriority: "high" });
   const structuredData = { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", "@id": `${business.canonicalOrigin}/#organization`, name: business.legalName, url: `${business.canonicalOrigin}/`, logo: `${business.canonicalOrigin}${business.logo.src}`, telephone: business.phone.href.slice(4), email: business.email.label, areaServed: business.region },
     { "@type": "WebSite", "@id": `${business.canonicalOrigin}/#website`, url: `${business.canonicalOrigin}/`, name: business.name, inLanguage: "en-NZ", publisher: { "@id": `${business.canonicalOrigin}/#organization` } },

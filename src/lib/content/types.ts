@@ -1,4 +1,4 @@
-export type InternalHref = "/" | `/${string}/` | `/${string}/#${string}` | `#${string}`;
+export type InternalHref = "/" | `/${string}/` | `/${string}/#${string}` | `/#${string}` | `#${string}`;
 
 export interface ContentLink {
   label: string;

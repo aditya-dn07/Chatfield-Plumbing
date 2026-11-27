@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/links";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -22,7 +22,7 @@ function DocumentHeading({ content, centered = false }: { content: { eyebrow: st
 
 function DocumentPhoto({ image }: { image: ContentImage }) {
   return <figure className="document-photo"><div>
-    <Image src={image.src} alt={image.alt} fill quality={90} sizes="(max-width: 767px) 100vw, 50vw" unoptimized={image.provenance === "existing-service-image"} style={{ objectPosition: image.position }} />
+    <Image src={image.src} alt={image.alt} fill fetchPriority="low" quality={90} sizes="(max-width: 767px) 100vw, 50vw" style={{ objectPosition: image.position }} />
   </div></figure>;
 }
 
@@ -84,7 +84,7 @@ export function DocumentReasons({ content }: { content: DocumentContent["reasons
 }
 
 export function DocumentAreas({ content }: { content: DocumentContent["areas"] }) {
-  return <section className="document-areas document-section" aria-label={content.heading}><div className="container document-split">
+  return <section className="document-areas document-section" id="service-areas" aria-label={content.heading}><div className="container document-split">
     <figure className="document-photo document-area-photo"><div><Image src={content.image.src} alt={content.image.alt} fill quality={90} sizes="(max-width: 767px) 100vw, 50vw" style={{ objectPosition: content.image.position }} /><WaterRibbon /></div>
     </figure>
     <div className="document-copy"><DocumentHeading content={content} />

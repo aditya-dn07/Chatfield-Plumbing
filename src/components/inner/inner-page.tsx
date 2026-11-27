@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ButtonLink, TextLink } from "@/components/ui/links";
@@ -7,6 +7,7 @@ import { ServiceIcon } from "@/components/visuals/icons";
 import { Bubbles, EdgePipe, FooterTap, SectionEmblem, WaterRibbon } from "@/components/visuals/section-accents";
 import { WaterFlow } from "@/components/visuals/water-flow";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { PhotoCredits } from "@/components/ui/photo-credits";
 import { QuoteSection } from "@/components/home/home-sections";
 import { business, serviceNavigation } from "@/lib/content/business";
 import { homepage } from "@/lib/content/homepage";
@@ -23,14 +24,14 @@ export function pageBreadcrumbs(page: InnerPageContent): ContentLink[] {
   ];
 }
 
-function PagePhoto({ page, wide = false }: { page: InnerPageContent; wide?: boolean }) {
+function PagePhoto({ page, wide = false, priority = false }: { page: InnerPageContent; wide?: boolean; priority?: boolean }) {
   if (!page.image) return null;
   const image = page.image;
   return (
     <figure className={`inner-photo ${wide ? "inner-photo--wide" : ""}`}>
       <div>
-        <Image src={image.src} alt={image.alt} width={image.width} height={image.height} unoptimized
-          sizes={wide ? "(max-width: 1279px) 100vw, 1200px" : "(max-width: 767px) 80vw, 384px"}
+        <Image src={image.src} alt={image.alt} width={image.width} height={image.height} quality={90} preload={priority}
+          sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1439px) 46vw, 608px"
           style={{ objectPosition: image.position }} />
       </div>
     </figure>
@@ -70,7 +71,7 @@ function Intro({ page }: { page: InnerPageContent }) {
             </div>}
             {page.kind === "maintenance" && <p className="availability-note">Office hours · {business.hours}</p>}
           </div>
-          {split && <PagePhoto page={{ ...page, image: introImage }} />}
+          {split && <PagePhoto page={{ ...page, image: introImage }} priority />}
           {page.kind === "gas" && <div className="gas-intro-mark"><ServiceIcon name="flame" /></div>}
         </div>
       </div>
@@ -172,6 +173,7 @@ function ContactBody({ page }: { page: InnerPageContent }) {
     <QuoteSection content={{ ...homepage.quote, eyebrow: "Get Started", heading: page.cta.heading, introduction: page.cta.description }} compact />
     <div className="contact-privacy"><div className="container">
       {page.topics.map((topic) => <Topic key={topic.id} topic={topic} />)}
+      <PhotoCredits />
     </div></div>
   </>;
 }

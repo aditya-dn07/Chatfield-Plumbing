@@ -28,25 +28,25 @@ export interface InnerPageContent {
 
 const origin = "https://chatfieldplumbing.co.nz";
 const pipework: InnerPageContent["image"] = {
-  src: "/images/installation-pipework.jpg", width: 1349, height: 450,
+  src: "/images/installation-pipework.webp", width: 1349, height: 450,
   alt: "A tradesperson working on exposed pipework beside a concrete wall", position: "55% 50%",
   sourceUrl: `${origin}/wp-content/uploads/2022/04/HP_Slider02-1.jpg`,
   provenance: "existing-service-image", caption: "Illustrative installation imagery from our existing website.",
 };
 const repair: InnerPageContent["image"] = {
-  src: "/images/repair-detail.jpg", width: 1349, height: 450,
+  src: "/images/repair-detail.webp", width: 1349, height: 450,
   alt: "A wrench being used on a chrome waste-pipe connection beneath a basin", position: "52% 50%",
   sourceUrl: `${origin}/wp-content/uploads/2022/04/HP_Slider01.jpg`,
   provenance: "existing-service-image", caption: "Illustrative repair imagery from our existing website.",
 };
 const basin: InnerPageContent["image"] = {
-  src: "/images/chrome-fixture.jpeg", width: 384, height: 466,
+  src: "/images/chrome-fixture.webp", width: 384, height: 466,
   alt: "A polished chrome mixer tap beside a white ceramic basin",
   sourceUrl: `${origin}/wp-content/uploads/2022/03/img-02.jpeg`,
   provenance: "existing-service-image", caption: "Fixture detail from our existing service imagery; not a project photograph.",
 };
 const fittings: InnerPageContent["image"] = {
-  src: "/images/plumbing-fittings.jpg", width: 1349, height: 450,
+  src: "/images/plumbing-fittings.webp", width: 1349, height: 450,
   alt: "Hands adjusting a connection on a polished plumbing fitting", position: "62% 50%",
   sourceUrl: `${origin}/wp-content/uploads/2022/04/HP_Slider02.jpg`,
   provenance: "existing-service-image", caption: "Installation detail from our existing website; not a team portrait.",

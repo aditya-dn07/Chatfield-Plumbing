@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
+import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, type MouseEvent, type PointerEvent as ReactPointerEvent, type FocusEvent } from "react";
+import { useEffect, useRef, type ReactNode, type MouseEvent, type PointerEvent as ReactPointerEvent, type FocusEvent, type SyntheticEvent } from "react";
 import type { ContentLink } from "@/lib/content/types";
 import { Chevron, ContactIcon } from "@/components/visuals/icons";
 
@@ -11,14 +11,31 @@ interface HeaderProps {
   name: string;
   logo: { src: string; width: number; height: number };
   phone: { label: string; href: string };
-  links: ContentLink[];
-  services: ContentLink[];
+  menus: (ContentLink & { content: ReactNode })[];
 }
 
-export function SiteHeader({ name, logo, phone, links, services }: HeaderProps) {
+export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
   const header = useRef<HTMLElement>(null);
   const pathname = usePathname();
   const current = (href: string) => pathname === href || (href !== "/" && pathname === href.slice(0, -1));
+  const primaryMenus = menus.filter((menu) => menu.label !== "More");
+  const moreMenu = menus.find((menu) => menu.label === "More");
+
+  useEffect(() => {
+    header.current?.querySelectorAll<HTMLDetailsElement>("details[open]").forEach((element) => { element.open = false; });
+    header.current?.querySelectorAll<HTMLAnchorElement>("a[data-menu-link]").forEach((link) => {
+      const href = link.getAttribute("href");
+      if (href === pathname || (href !== "/" && href?.slice(0, -1) === pathname)) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+  }, [pathname]);
+
+  function openExclusively(event: SyntheticEvent<HTMLDetailsElement>) {
+    if (!event.currentTarget.open) return;
+    header.current?.querySelectorAll<HTMLDetailsElement>("details[data-menu-disclosure][open]").forEach((element) => {
+      if (element !== event.currentTarget) element.open = false;
+    });
+  }
 
   useEffect(() => {
     function dismiss(event: PointerEvent | KeyboardEvent) {
@@ -62,27 +79,46 @@ export function SiteHeader({ name, logo, phone, links, services }: HeaderProps) 
     if (disclosure) disclosure.open = false;
   }
 
-  return <header className="site-header site-header--home" ref={header} onClick={closeOnNavigation}>
+  function desktopMenu(menu: HeaderProps["menus"][number]) {
+    const id = `desktop-menu-${menu.label.toLowerCase().replaceAll(" ", "-")}`;
+    return <div className="menu-category" key={menu.label} onPointerEnter={openOnHover} onPointerLeave={closeOnLeave} onBlur={closeOnBlur}>
+      <Link prefetch={false} href={menu.href} aria-current={current(menu.href) ? "page" : undefined}>{menu.label}</Link>
+      <details className="menu-disclosure" name="desktop-service-menus" data-menu-disclosure onToggle={openExclusively}>
+        <summary aria-label={`${menu.label} submenu`} aria-controls={id}><Chevron /></summary>
+        <div className="mega-menu" id={id} aria-label={`${menu.label} menu`}>{menu.content}</div>
+      </details>
+    </div>;
+  }
+
+  function mobileMenu(menu: HeaderProps["menus"][number]) {
+    return <details className="mobile-mega-disclosure" name="mobile-service-menus" data-menu-disclosure onToggle={openExclusively} key={menu.label}>
+      <summary>{menu.label}<Chevron /></summary>
+      <div className="mobile-menu-panel"><Link prefetch={false} className="mobile-category-overview" href={menu.href}>Explore {menu.label === "More" ? "all services" : menu.label}</Link>{menu.content}</div>
+    </details>;
+  }
+
+  return <header className="site-header site-header--home site-header--mega" ref={header} onClick={closeOnNavigation}>
     <div className="container header-inner">
-      <Link className="brand-link" href="/" aria-label={`${name}, home`}><Image src={logo.src} width={logo.width} height={logo.height} alt={name} unoptimized /></Link>
+      <Link prefetch={false} className="brand-link" href="/" aria-label={`${name}, home`}><Image src={logo.src} width={logo.width} height={logo.height} alt={name} loading="eager" quality={90} sizes="(max-width: 374px) 136px, (max-width: 767px) 148px, 196px" /></Link>
       <nav className="desktop-navigation" aria-label="Main navigation">
-        <Link href="/" aria-current={current("/") ? "page" : undefined}>Home</Link>
-        <div className="services-navigation" onPointerEnter={openOnHover} onPointerLeave={closeOnLeave} onBlur={closeOnBlur}>
-          <Link href="/services/" aria-current={current("/services/") ? "page" : undefined}>Services</Link>
-          <details className="services-disclosure"><summary aria-label="Show service pages"><Chevron /></summary>
-            <ul className="services-menu">{services.map((link) => <li key={link.href}><Link href={link.href} aria-current={current(link.href) ? "page" : undefined}>{link.label}</Link></li>)}</ul>
-          </details>
-        </div>
-        {links.filter((link) => link.href !== "/").map((link) => <Link href={link.href} aria-current={current(link.href) ? "page" : undefined} key={link.href}>{link.label}</Link>)}
+        <Link prefetch={false} href="/" aria-current={current("/") ? "page" : undefined}>Home</Link>
+        {primaryMenus.map(desktopMenu)}
+        <Link prefetch={false} href="/about/" aria-current={current("/about/") ? "page" : undefined}>About</Link>
+        <Link prefetch={false} href="/contact-us/" aria-current={current("/contact-us/") ? "page" : undefined}>Contact</Link>
+        {moreMenu && desktopMenu(moreMenu)}
       </nav>
       <div className="header-actions">
+        <Link prefetch={false} className="button button--primary header-quote" href="/contact-us/#quote">Get a Quote</Link>
         <a className="button button--primary header-phone" href={phone.href}><ContactIcon name="phone" /><span className="phone-label">{phone.label}</span><span className="sr-only mobile-call-label">Call {phone.label}</span></a>
         <details className="mobile-navigation">
           <summary aria-label="Navigation menu"><span className="menu-lines" aria-hidden="true" /><span className="sr-only">Menu</span></summary>
           <nav className="mobile-menu" aria-label="Mobile navigation">
-            <Link href="/" aria-current={current("/") ? "page" : undefined}>Home</Link>
-            <div className="mobile-service-group"><Link href="/services/" aria-current={current("/services/") ? "page" : undefined}>Services overview</Link><details><summary>Service pages <Chevron /></summary><ul>{services.map((link) => <li key={link.href}><Link href={link.href} aria-current={current(link.href) ? "page" : undefined}>{link.label}</Link></li>)}</ul></details></div>
-            {links.filter((link) => link.href !== "/").map((link) => <Link href={link.href} aria-current={current(link.href) ? "page" : undefined} key={link.href}>{link.label}</Link>)}
+            <Link prefetch={false} href="/" aria-current={current("/") ? "page" : undefined}>Home</Link>
+            {primaryMenus.map(mobileMenu)}
+            <Link prefetch={false} href="/about/" aria-current={current("/about/") ? "page" : undefined}>About</Link>
+            <Link prefetch={false} href="/contact-us/" aria-current={current("/contact-us/") ? "page" : undefined}>Contact</Link>
+            {moreMenu && mobileMenu(moreMenu)}
+            <Link prefetch={false} className="button button--primary mobile-menu-quote" href="/contact-us/#quote">Get a Quote</Link>
           </nav>
         </details>
       </div>

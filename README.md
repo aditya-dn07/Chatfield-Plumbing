@@ -1,6 +1,30 @@
 # Chatfield Plumbing & Gas — Website Redesign
 
+Latest footer refinement removes Enquiry privacy and Photography credits from the footer. Copyright/marketing credit align across the bottom; image attribution is retained under Contact's existing privacy section. All eleven footer HTML checks, lint/build, 1,398 internal links/four 404s and four responsive checks pass. Earlier footer-credit captures below are historical.
+
+Latest footer refinement also removes the footer “Request a quote” button. Logo, description, links, contact details and credits remain. Lint/build and all eleven generated footer HTML checks pass; header/page quote actions are unchanged.
+
+**Latest footer refinement:** removed the “Explore all services” expandable row completely. Main footer navigation, service categories, contact details and credits remain; full service links stay in header dropdowns. Lint/build, all eleven rendered-page absence checks, 1,420 internal links and four real 404s pass. Earlier expandable-footer captures/records below are historical.
+
+**Latest footer and page cleanup:** updated the shared footer to Explore, the four current service categories, Useful links and Contact, plus an expandable “Explore all services” directory. All 37 reference submenu entries remain reachable. White logo, blue decorative background, equal top/bottom padding, bold-only link hover, privacy/photo credits and the Digital Neighbour new-tab credit are preserved. [Footer preview](.cache/qa/footer-update-desktop.png).
+
+All eleven customer pages are still referenced by the current navigation, so none was deleted. Removed only the unused development `design-preview` route and its exclusive styles, retaining its exact source in [the retirement archive](references/retired-pages/design-preview.tsx.txt). The retired URL returns 404. Lint/types/eight tests/build, 1,805 internal links/four 404s, route-usage audit and twelve footer viewport/state cases pass. Local only; speed was not re-measured.
+
+**Latest menu styling:** compact 880px dropdowns (previously 1120px), wider main-nav spacing, no horizontal arrows, and matching blue hover/active text without underline or hover fill. Disclosure chevrons and accessible keyboard focus remain. Thirty desktop/mobile dropdown cases pass with no header overlap or overflow; all existing menu content/links are retained. [Updated menu preview](.cache/qa/compact-menu-desktop.png). Speed was not re-measured for this styling-only change; the last measured figures below are historical.
+
+**Latest reference menu:** added the complete requested navigation across all eleven existing pages. Main items: Home, Plumbing, Hot Water, Gas, Maintenance, About, **Contact**, More, plus Get a Quote/call actions. Five grouped dropdowns contain all 37 reference submenu entries, with desktop hover/keyboard controls, mobile exclusive disclosures, Escape and outside dismissal. More contains Service Areas, Our Work, Light Commercial, New Builds, Pricing and FAQs and All Services. Unrepresented subjects show “Enquire about this service” and reach the existing quote form; no speculative service pages were created.
+
+Lint/types/eight tests/build, eleven routes/1,398 internal links/four real 404s, 30 dropdown viewport cases and 22 shared-menu route cases pass. Header/anchor content now render directly in HTML, outside hidden streaming-reveal containers. Current local mobile three-run median: **95, LCP 2.85s, CLS 0**; below-2.5s remains unmet. Earlier tuning figures below are historical. Local [desktop menu](.cache/qa/reference-menu-desktop.png), [mobile menu](.cache/qa/reference-menu-mobile.png). No remote changes or deployment.
+
+**Latest mobile tuning, 27 November 2026:** three final local production Lighthouse runs all score **96 mobile / 100 desktop**. Mobile median LCP **2.78s**, FCP 0.92s, TBT 41.5ms, CLS 0 and transfer 275,082 bytes (previous WebP-only median: 94, LCP 2.93s, 403,584 bytes). **The requested LCP below 2.5s is not yet met.** These are fresh-profile simulated lab results with warm image cache, not live field measurements. See the [final mobile report](.cache/qa/performance/home-final-after-mobile-2.report.html) and [measurement summary](.cache/qa/performance/summary.json).
+
+WebP sources, resolution/crops, image quality setting 90, branding and visible design are retained. Supported browsers receive negotiated AVIF with WebP fallback; side-by-side delivery review showed no apparent loss at display size. Repeated decorative vectors are now cached SVG files with identical paths/colours; off-screen sections defer rendering, and responsive photos use Next's `getImageProps` without image loading state. Same-page quote/phone actions use native links; normal client navigation is preserved. All eleven routes/518 internal links/four 404s, 22 responsive cases, controls, lint/types/eight tests/build passed. Local only; stop before Phase 5.
+
 Existing website: [chatfieldplumbing.co.nz](https://chatfieldplumbing.co.nz/).
+
+**Current media/performance update:** all seven photo assets are WebP with original dimensions/crops; the preferred blue-background header logo is compressed WebP (620 × 282, above 3× its largest display width), with the white footer logo retained as SVG. Original raster files are archived in `references/original-media/`. Combined source media: 7.85 MB → 1.97 MB; header logo: 1.55 MB → 108 KB. Raster images use responsive Next Image delivery; SVG decoration remains static. Design/content preserved and visual comparisons passed.
+
+Local production Lighthouse 13.6.0: homepage three-run median **mobile 94 / desktop 100**, compared with single-run baselines 73 / 100. Mobile LCP 10.90s → 2.93s; measured transfer 2.01 MB → 0.40 MB. Services mobile 95 and Contact mobile 100 are single representative runs. These are local simulated lab results, not live field scores. [Mobile report](.cache/qa/performance/home-after-mobile-2.report.html), [summary/method](.cache/qa/performance/summary.json), [quality comparison](.cache/qa/performance/media-quality-comparison.jpg). No deployment or remote modification.
 
 **Current inner-page design:** all ten existing pages now follow the latest homepage system: matching header proportions, pale-blue introductions with label icons/water boundary, rounded photography, open detail sections, consistent filled/outline actions and footer water/tap treatment. Services keeps its six-item directory; About, Gallery and Contact retain purpose-specific layouts. Business content data is unchanged, with all 126 expected text blocks present. Forty responsive cases, navigation/form checks, lint/types, eight validation tests and production build passed. Preview: [Services](.cache/qa/latest-inner-services-preview.jpg), [About](.cache/qa/latest-inner-about-preview.jpg). Local only; stop before Phase 5.
 
@@ -44,7 +68,6 @@ src/app/
   (website)/page.tsx           # Homepage
   (website)/[slug]/page.tsx    # Ten allowlisted, statically generated inner pages
   (website)/layout.tsx         # Shared header, skip link and footer
-  (website)/design-preview/   # Development-only Phase 2 review; production returns 404
   fonts/                      # Self-hosted Manrope Latin variable font and OFL licence
   layout.tsx / globals.css / error.tsx / not-found.tsx / robots.ts
 src/components/               # Shared layout, UI, forms, visuals and homepage sections
@@ -72,7 +95,7 @@ New-Item -ItemType Directory -Force -Path $env:TEMP | Out-Null
 npm run dev -- --port 3110
 ```
 
-Review [homepage](http://127.0.0.1:3110/) and [shared design preview](http://127.0.0.1:3110/design-preview/). Verification servers are stopped after QA; run the command above to review locally. Port 3000 was occupied, so these checks used 3110 for development and 3111 for the production build; the unrelated process was left alone. No credentials are required. On a fresh checkout, use `npm ci` after selecting the required toolchain.
+Review the [homepage](http://127.0.0.1:3110/). The former shared design-preview route has been retired; its source remains under `references/retired-pages/` for Phase 2 history. Verification servers are stopped after QA; run the command above to review locally. Port 3000 was occupied, so earlier checks used 3110 for development and 3111 for the production build; the unrelated process was left alone. No credentials are required. On a fresh checkout, use `npm ci` after selecting the required toolchain.
 
 | Command | Purpose |
 | --- | --- |

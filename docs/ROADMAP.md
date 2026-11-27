@@ -1,5 +1,84 @@
 # Implementation, Testing and Deployment Roadmap
 
+## Latest footer privacy/credits removal
+
+Removed both requested footer items and adjusted copyright/marketing to a two-item row, stacked on mobile. Original photo attribution and four links remain in a server-rendered native disclosure on Contact's existing privacy section. Lint, production build/type checking, eleven generated footer absence checks and 1,398 internal links/four real 404s pass. Browser 320/390/768/1440: no overflow, two bottom items; Contact credit disclosure opens/closes by Enter and retains all four links. Console errors/warnings empty. Evidence: `.cache/qa/footer-label-removal.json`. No new route, dependency, enquiry submission, deployment or remote change. Earlier footer-attribution records describe the former placement.
+
+## Latest footer quote-button removal
+
+Removed only the footer-brand “Request a quote” Link and its two unused CSS rules. Lint and production build/type checking pass. All eleven generated customer-page HTML footers contain no quote button/text while service navigation and marketing credits remain. Evidence: `.cache/qa/footer-quote-removal.json`. Header/page quote actions, routes, contacts, branding and credits are preserved. No new tests, dependency, deployment or remote work for this low-impact removal.
+
+## Latest footer-directory removal
+
+Removed the user-identified “Explore all services” block, expanded subject list, unused Chevron import and dedicated CSS. Main footer columns/contacts/credits and header service dropdowns remain. Lint and production build/type checking pass. Rendered HTML on all eleven pages confirms absence of the block while navigation, photography and marketing credits remain; 1,420 internal links and four real 404s pass. Evidence: `.cache/qa/footer-directory-removal.json`. No new tests for this low-impact removal, speed claim, route/content change, deployment or remote work. Earlier expandable-footer checks/captures below describe the previous revision.
+
+## Latest footer update and conditional page cleanup
+
+Updated shared footer with current service categories, Explore/Contact, More/useful links and a native expandable complete service directory. All 37 reference submenu entries are represented (31 in the service directory, six in Useful links), retaining enquiry hints and existing destinations. White SVG logo, blue static accents, equal top/bottom padding, 18px headings, privacy/licence credits and exact new-tab Digital Neighbour credit are preserved. Native server-rendered lists avoid extra hydration/prefetch work.
+
+Route audit: all eleven customer pages have current menu references, so no customer page qualifies for deletion. Removed the unused development-only design-preview source/empty route directory and exclusive CSS. Source was copied and SHA256-verified before removal at `references/retired-pages/design-preview.tsx.txt`, preserving recovered Phase 2 history. Its production URL returns 404; required error/not-found/robots files remain. Earlier roadmap entries describing the preview are historical, not instructions to recreate it.
+
+Verification: lint, strict types, eight tests and final production build pass (design-preview no longer appears as an app route). All eleven page/metadata/noindex/JSON-LD checks, 1,805 internal links/fragments and four real 404s pass. Six widths × expanded/collapsed = twelve footer cases: no horizontal overflow, equal vertical padding, full-width mobile Useful links, 31 directory entries, loaded logo and preserved marketing target. Desktop/mobile layouts visually reviewed, including a corrected mobile selector-specificity issue. Native Enter/Tab and white focus contrast pass; footer gas hot-water anchor, Contact and Our Work journeys pass. Marketing href/target/rel/accessibility text checked; console errors/warnings empty. No enquiry sent, new speed score claimed, deployment or remote modification.
+
+Artifacts: `.cache/qa/footer-page-audit.json` (retained route references, removed path/archive/hash), `footer-update-checks.json`, desktop/mobile PNGs and the unchanged-source retirement archive. Stop before Phase 5.
+
+## Latest compact menu styling verification
+
+Completed all four styling requests: text-only blue hover/active, no link underlines or row fills; horizontal arrows removed; desktop panel reduced to 880px; main-label spacing increased (20.88px at 1440px versus 10.4px previously). Disclosure chevrons, focus outlines, content/destinations and behaviour are preserved. Native pointer hover on a submenu link was observed with matches(:hover) true, RGB(2,90,187), transparent background and decoration none. Home's active main link and Gas's active submenu link match those colours/styles.
+
+Lint/types/eight existing tests/build pass. Eleven routes, 1,398 internal links/fragments, four real 404s and directly rendered menu/static checks pass. Five dropdowns at 320/390/768/1024/1280/1440 = 30 browser cases pass: no overflow, no desktop nav/action overlap, one open group, panels within width and unchanged main document position. Header horizontal-arrow text/count is zero; console errors/warnings empty. QA: `.cache/qa/compact-menu-checks.json`, `compact-menu-desktop.png`, `compact-menu-mobile.png`. No speed re-measurement, media/content/URL change, dependency, remote work or deployment. Stop before Phase 5.
+
+## Latest full reference menu verification
+
+Implemented all reference navigation with direct Contact. Home remains; four service categories have grouped dropdowns and More exposes all six additional links. All 37 submenu entries are present; ten have explicit enquiry hints. No new customer route, invented service copy, dependency, remote modification or Phase 5 work.
+
+Lint, strict types, eight existing tests and production build pass. All eleven routes, 1,398 internal links/fragments, metadata/noindex/JSON-LD checks and four actual 404s pass. Five dropdowns × six widths (320/390/768/1024/1280/1440) = 30 final browser cases: one open group, panels within width, no overflow, hero document top equal to unchanged header height. Eleven pages at 320/1440 = 22 shared-menu route cases pass. Mouse entry into a category's noninteractive top opens it without navigation; outside click closes it. Enter/Escape, exclusive groups, mobile service-anchor navigation, enquiry navigation and direct Contact/active-state checks pass. Console errors/warnings empty; no enquiry sent.
+
+Raw HTML on all eleven pages confirms header before main, 74 submenu anchors (desktop/mobile) and no hidden streaming-reveal containers after removing artificial hydration boundaries. Final local mobile Lighthouse scores 95/95/95: median LCP 2.851s, TBT 88.5ms, CLS 0, transfer 278,643 bytes. This is the current menu build's result; the older 96/2.78s result belongs to the prior build, and below-2.5s remains open. No new desktop speed claim. Reports: `.cache/qa/performance/reference-menu-final-after-mobile-{1,2,3}.report.{html,json}`. QA: `reference-menu-checks.json`, `reference-menu-routes.json`, `reference-menu-static.json` and desktop/mobile PNGs under `.cache/qa/`. Local only; stop before Phase 5.
+
+## Latest mobile tuning verification, 27 November 2026
+
+Local performance tuning implemented without changing source WebP files, visible design, crop/resolution, content or quality setting. Earlier WebP-conversion measurements below remain history; the final tuned measurements supersede them for current Home performance.
+
+| Three-run local median | WebP conversion | Final tuned |
+| --- | --- | --- |
+| Mobile score | 94 | 96 (96/96/96) |
+| Mobile LCP | 2.93s | 2.78s; **below-2.5s target still unmet** |
+| Mobile FCP | 1.04s | 0.92s |
+| Mobile TBT / CLS | 105ms / 0 | 41.5ms / 0 |
+| Mobile transfer | 403,584 bytes | 275,082 bytes (31.8% less) |
+| Desktop score | 100 | 100 (100/100/100) |
+| Desktop LCP / TBT / CLS | 0.63s / 0 / 0 | 0.65s / 0 / 0 |
+| Desktop transfer | 440,333 bytes | 296,940 bytes |
+
+Method unchanged: official Lighthouse 13.6.0, Chrome 158, loopback production build, default simulated mobile/desktop throttling, fresh profile per run, warm image cache. Final reports: `home-final-after-{mobile,desktop}-{1,2,3}.report.{json,html}` under `.cache/qa/performance/`. `summary.json` separates prior baseline/conversion, intermediate experiments and final runs. These are lab results, not production field measurements. Do not report the requested mobile LCP target as passed. No hosting/network bottleneck was proven as the remaining cause; deploying or claiming a live improvement is outside this scope.
+
+Retained: early high-priority responsive hero discovery, lazy low-priority detail delivery, `getImageProps` native responsive images, AVIF negotiation with WebP fallback, cached repeated SVG vectors, off-screen layout deferral, independent hydration boundaries, native hash/phone actions and reduced automatic prefetch. Original client-side shared navigation restored after the native-navigation experiment gave no meaningful gain. Inline CSS and disabled font preload were rejected after regressions; the original self-hosted font/preload is retained. No image quality setting reduction or source-media rewrite was used to pursue the score.
+
+Validation: lint, type generation/strict TypeScript, eight validation tests and production build pass. All eleven routes, 518 internal links, four real 404s and noindex/canonical/JSON-LD checks pass. Browser 320/1440px across all eleven pages (22 cases): no overflow, one H1, all critical images loaded. Mobile menu/Escape, desktop Enter/Escape, quote-anchor final landing, exclusive FAQ and empty local-form error-summary focus pass; no live enquiry sent. Browser errors/warnings empty. Four same-dimension WebP/AVIF delivery pairs visually reviewed without apparent display-size quality regression. Visible Specialists/Services/Process captures confirm unchanged decorative placement; whole-page captures can show browser-skipped off-screen placeholders. Existing content-extension/original-media checks still pass. Local performance objective remains partially open at LCP 2.78s; stop before Phase 5.
+
+## Latest WebP and speed verification, 27 November 2026
+
+Completed all seven photo conversions plus preferred-header-logo compression, with responsive image delivery and unchanged visual design. Source media total 7,852,367 → 1,967,010 bytes (74.95% smaller), header logo 1,546,287 → 107,978 bytes (93% smaller). Original assets recoverable under `references/original-media/`. No new application dependency, business copy change or remote work. SVG footer logo/decorations retained.
+
+| Local Lighthouse measurement | Before | After |
+| --- | --- | --- |
+| Homepage mobile performance | 73, one baseline run | 94 median of 92/94/95 |
+| Homepage desktop performance | 100, one baseline run | 100 median of three 100 runs |
+| Homepage mobile LCP | 10.90s | 2.93s median |
+| Homepage desktop LCP | 0.70s | 0.63s median |
+| Homepage mobile transfer | 2,006,494 bytes | 403,584 bytes median |
+| Homepage desktop transfer | 2,048,632 bytes | 440,333 bytes median |
+| Homepage mobile TBT / CLS | 160ms / 0 | 105ms median / 0 |
+| Services mobile | Not baselined | 95, LCP 2.84s, one representative run |
+| Contact mobile | Not baselined | 100, LCP 0.91s, one representative run |
+
+Method: official Lighthouse 13.6.0 CLI, Chrome 158.0.8127.88, loopback production server 3112, simulated throttling, fresh browser profile per run, warm application image cache. Tool lockfile/Node compatibility checked and audit reported zero vulnerabilities. This is local lab data, not live hosting/field performance or INP certification. Mobile LCP remains above the aspirational 2.5s target; no production-readiness claim. Header's measured mobile image body is now 8,054 bytes with Content-Type image/webp; source-file reduction and actual browser transfer are distinct.
+
+Verification: lint, route-aware TypeScript, all eight existing validation tests and production build pass. All eleven page status/H1/canonical/JSON-LD/noindex checks, 518 internal links and four real 404s pass. Browser checks across all eleven routes at 320/1440px (22 cases) show no overflow/non-WebP active raster references; all 23 main/header image instances loaded. Console errors/warnings empty. Image dimensions/formats, original hashes, logo lossless resized-reference equality and extension-only content-module changes verified. Original/WebP contact sheet and final homepage desktop/mobile captures visually reviewed; crops/curve/layout preserved. No live enquiry or remote mutation.
+
+Artifacts under `.cache/qa/performance/`: `summary.json`, `media-conversion.json`, `content-preservation.json`, `media-browser-checks.json`, `media-quality-comparison.jpg`, `home-webp-preview.jpg`, desktop/mobile full captures, baseline and final `*.report.html`/`*.report.json`, isolated run/verification/conversion scripts. Homepage final scores use three-run medians; inner-page scores are explicitly single-run samples. Owned production server stopped after verification; phase boundary remains before Phase 5.
+
 Latest local hero-edge refinement: replaced the Home diagonal polygon with two normalized cubic SVG clip paths for a slight curve and pale inset border. Lint, TypeScript and production build passed. Browser 390/768/1024/1440px: image loaded, no overflow; mobile has no clip, larger widths use the two curve paths. Desktop crop visually reviewed. Artifacts: `.cache/qa/hero-curve-checks.json`, `hero-curve-full.jpg`, `hero-curve-preview.jpg`. No content/interaction changes or remote work; owned verification server stopped.
 
 ## Latest ten-page homepage alignment, 27 November 2026

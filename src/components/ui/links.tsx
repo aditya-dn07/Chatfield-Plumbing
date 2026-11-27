@@ -8,11 +8,13 @@ interface LinkProps {
 }
 
 export function ButtonLink({ href, children, className = "", variant = "primary" }: LinkProps & { variant?: "primary" | "secondary" }) {
-  return <Link href={href} className={`button button--${variant} ${className}`}>{children}</Link>;
+  const classes = `button button--${variant} ${className}`;
+  if (href.startsWith("#") || href.startsWith("tel:") || href.startsWith("mailto:")) return <a href={href} className={classes}>{children}</a>;
+  return <Link href={href} prefetch={false} className={classes}>{children}</Link>;
 }
 
 export function TextLink({ href, children, className = "" }: LinkProps) {
-  return <Link href={href} className={`button button--secondary text-link ${className}`}>{children}</Link>;
+  return <Link href={href} prefetch={false} className={`button button--secondary text-link ${className}`}>{children}</Link>;
 }
 
 export function Button({ children, variant = "primary", loading = false, loadingLabel = "Sending…", className = "", disabled, ...props }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: "primary" | "secondary"; loading?: boolean; loadingLabel?: string }) {

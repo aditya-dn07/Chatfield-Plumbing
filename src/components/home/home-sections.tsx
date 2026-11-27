@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ButtonLink, TextLink } from "@/components/ui/links";
@@ -20,7 +20,7 @@ export function Hero({ content }: { content: HomeContent["hero"] }) {
       <clipPath id="homepage-hero-curve" clipPathUnits="objectBoundingBox"><path d="M.34 0H1V1H0C.045 .69 .19 .22 .34 0Z" /></clipPath>
       <clipPath id="homepage-hero-curve-inset" clipPathUnits="objectBoundingBox"><path d="M.346 0H1V1H.006C.051 .69 .196 .22 .346 0Z" /></clipPath>
     </defs></svg>
-    <div className="hero-image"><Image src={content.image.src} alt={content.image.alt} fill preload quality={90} sizes="(max-width: 767px) 100vw, 56vw" style={{ objectPosition: content.image.position }} /></div>
+    <div className="hero-image"><Image src={content.image.src} alt={content.image.alt} fill loading="eager" fetchPriority="high" decoding="async" quality={90} sizes="(max-width: 767px) 100vw, 56vw" style={{ objectPosition: content.image.position }} /></div>
     <div className="container hero-inner"><div className="hero-copy"><p className="eyebrow hero-identifier">{content.facts && <SectionEmblem label="Local Plumbers" />}{content.identifier}</p><h1 id="hero-title">{content.heading.split("\n").map((line) => <span className="hero-heading-line" key={line}>{line.split(/(Wellington)/).map((part, index) => part === "Wellington" ? <span className="hero-place" key={index}>{part}</span> : part)}</span>)}</h1><p className="hero-description">{content.description}</p><div className="hero-actions"><ButtonLink href={content.primary.href}>{content.primary.label}</ButtonLink><ButtonLink href={content.secondary.href} variant="secondary">{content.secondary.label}</ButtonLink></div></div><ul className="hero-facts">{facts.map((fact) => <li key={fact.label}>{fact.icon === "plans" ? <ServiceIcon name="plans" /> : <BusinessFactIcon name={fact.icon} />}{fact.label}</li>)}</ul></div>
     <WaterFlow idPrefix="hero-water" />
   </section>;
@@ -36,7 +36,7 @@ export function ServicesOverview({ content }: { content: HomeContent["services"]
 
 export function AboutChatfield({ content }: { content: HomeContent["about"] }) {
   return <section className="about section" aria-label="About Chatfield"><div className="container about-grid">
-    <figure className="about-image"><div><Image src={content.image.src} alt={content.image.alt} fill unoptimized style={{ objectPosition: content.image.position }} /></div><figcaption>Illustrative workmanship detail · not a team portrait</figcaption></figure>
+    <figure className="about-image"><div><Image src={content.image.src} alt={content.image.alt} fill quality={90} sizes="(max-width: 767px) 100vw, 50vw" style={{ objectPosition: content.image.position }} /></div><figcaption>Illustrative workmanship detail · not a team portrait</figcaption></figure>
     <div className="about-copy">
       <SectionHeading eyebrow={content.eyebrow} heading={content.heading} />
       {content.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
@@ -53,7 +53,7 @@ export function ServiceFocus({ content }: { content: HomeContent["detail"] }) {
     <div className="section-intro"><div><p className="eyebrow">{content.eyebrow}</p><h2>{content.heading}</h2></div><ButtonLink href="/services/" variant="secondary">Explore all services</ButtonLink></div>
     <div className="service-photo-grid">{content.items.map((item) => <article key={item.title}>
       <Link className="service-photo-link" href={item.link.href} aria-label={item.link.label}>
-        <div className={`service-photo${item.image.width <= 384 ? " service-photo--native" : ""}`}><Image src={item.image.src} alt={item.image.alt} fill quality={90} unoptimized={item.image.provenance === "existing-service-image"} sizes="(max-width: 767px) 100vw, 420px" style={{ objectPosition: item.image.position }} /></div>
+        <div className={`service-photo${item.image.width <= 384 ? " service-photo--native" : ""}`}><Image src={item.image.src} alt={item.image.alt} fill quality={90} sizes="(max-width: 767px) 100vw, 420px" style={{ objectPosition: item.image.position }} /></div>
         <div className="service-photo-copy"><h3>{item.title}</h3><p>{item.description}</p><CircleArrow /></div>
       </Link>
     </article>)}</div>
