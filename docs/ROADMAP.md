@@ -1,0 +1,462 @@
+# Implementation, Testing and Deployment Roadmap
+
+Latest local hero-edge refinement: replaced the Home diagonal polygon with two normalized cubic SVG clip paths for a slight curve and pale inset border. Lint, TypeScript and production build passed. Browser 390/768/1024/1440px: image loaded, no overflow; mobile has no clip, larger widths use the two curve paths. Desktop crop visually reviewed. Artifacts: `.cache/qa/hero-curve-checks.json`, `hero-curve-full.jpg`, `hero-curve-preview.jpg`. No content/interaction changes or remote work; owned verification server stopped.
+
+## Latest ten-page homepage alignment, 27 November 2026
+
+Completed current-homepage visual alignment for Services, Residential, Commercial, Bathroom Renovations, Maintenance, New Builds, Gasfitting, About, Gallery and Contact. Shared header/footer, blue/white typography, label icons, pale introductions, water separators, rounded photos, open detail sections and consistent CTAs now form one system. About photo alignment was refined to static placement during visual review, then the final build and About review passed. No content-data rewrite, route/dependency/integration or remote work.
+
+| Verification | Result |
+| --- | --- |
+| Project checks | Zero-warning lint, strict route-aware TypeScript, all eight enquiry validation tests and final production build passed. Existing Windows worker permission was used; no check disabled |
+| Responsive | Ten routes × 320/390/768/1440px = 40 cases: no horizontal overflow, clipped visible text or duplicate IDs; one main H1 each. Results: `.cache/qa/latest-inner-responsive.json` |
+| Content preservation | All 126 expected heading/introduction/topic paragraph/list/CTA strings present, missing arrays empty. Typed content hash matches pre-change backup. `.cache/qa/latest-inner-copy.json` |
+| Routes/SEO/links | All eleven customer paths pass status/H1/canonical/JSON-LD/noindex checks; 518 internal links/anchors resolve; four reserved/unknown paths return genuine 404s |
+| Navigation | Desktop service disclosure Enter opens, Escape closes and restores summary focus. Mobile nested service menu navigates to Residential and closes; no overflow |
+| Contact | Empty local check produces three linked errors with summary focus. Synthetic valid values show explicit Nothing has been sent notice; inputs cleared by reload. No delivery/external form submission. Console warnings/errors empty in verified flow |
+| Visual review | All ten desktop page compositions reviewed, plus Residential and Contact mobile flows. Full screenshots `.cache/qa/latest-inner-*-desktop.jpg`; selected `*-preview.jpg` crops and `latest-inner-residential-mobile.jpg` / `latest-inner-contact-mobile.jpg` |
+
+Limits: Chromium viewport simulation, not full real-device/cross-browser/screen-reader or production-performance certification. Existing source fixture photographs have resolution/rights limits recorded in CONTENT-MIGRATION; no genuine Gallery/project assets invented. Final business/media approval and later-phase integrations remain open. Owned 3112 verification server stopped; stop before Phase 5.
+
+## Latest local homepage replacement, 27 November 2026
+
+Latest preference completed: supplied blue-background header PNG restored; white footer SVG retained; footer headings increased to 18px; all three homepage captions removed and Wellington attribution moved to footer. Lint, TypeScript and production build pass. Browser at 320/390/1440px confirms correct assets, 18px headings, zero Home figcaptions and no overflow. Photography disclosure opened/closed with keyboard; author, licence and crop notice present. Eleven routes, 518 internal links and four genuine 404s pass. Artifacts: `.cache/qa/header-captions-checks.json`, `header-captions-full.jpg`. Form logic/source business copy unchanged; owned server stopped; no remote change.
+
+Latest logo request completed: high-resolution-derived transparent blue outline header and white filled footer SVGs, integrated in shared layout. Original source/metadata logo retained. Raster validation confirms corner alpha zero for both; outline/filled previews visually inspected. Lint, TypeScript and production build pass. Browser at 320/390/768/1440px confirms outline header loaded, transparent link background and no overflow; footer white logo explicitly scrolled into view and loaded. Eleven routes, 518 internal links and four genuine 404s pass. Artifacts: `.cache/qa/logo-header-outline-preview.png`, `logo-footer-white-preview.png`, `logo-variants-checks.json`, `logo-variants-site-full.jpg`. No form logic or remote changes; owned server stopped after checks.
+
+Latest equal-padding/wave fix: lint, TypeScript and production build pass. At 320/390px measured footer top/bottom and main-content bottom gap are all 32px; at 768/1440px all are 40px. Separator wave ends before the footer at all four widths, no horizontal overflow. Full-page footer crop visually confirms the blue trough patch is gone. Artifacts: `.cache/qa/footer-equal-padding-checks.json`, `footer-equal-padding-full.jpg`, `footer-equal-padding-preview.jpg`. CSS-only change; form logic and links untouched. Owned verification server stopped, no remote changes.
+
+Latest CSS-only footer spacing/interaction refinement: lint, TypeScript and production build pass. Browser at 320/390/768/1440px confirms intended padding, 32px divider gap and no overflow. Marketing credit and service navigation verified at keyboard focus with computed weight 700 and text-decoration none; the same shared CSS selector covers hover. Desktop footer is 495px high. Artifacts: `.cache/qa/footer-spacing-checks.json`, `footer-spacing-full.jpg`, `footer-spacing-preview.jpg`. No form logic, content, links, background intensity or remote changes; owned local server stopped.
+
+Latest screenshot fixes completed locally: reasons ribbon has a smooth inward fade, area photo has no diagonal clip, marketing credit has no visible arrow, footer has subtle noninteractive water/bubble/pipe backgrounds. Lint/typecheck and final production build pass. Browser checks at 320/390/768/1440/1920px show no horizontal overflow, area clip-path none with 24px radius, active reasons mask, arrow absent, new-tab target retained and pointer-transparent footer background. Area image explicitly scrolled into view and verified loaded before final capture. Final footer ribbon max-width none avoids an interior cut-off; 1440px overflow check repeated after that adjustment. Console errors/warnings empty; eleven routes/518 internal links/four genuine 404s pass. Artifacts: `.cache/qa/edge-footer-fixes-checks.json`, `edge-footer-fixes-desktop-full.jpg`, `edge-footer-fixes-sections.jpg`, `edge-footer-fixes-footer.jpg`. Source copy and form logic unchanged; previous form-test/launch limits apply. Owned local server stopped, no remote change or deployment.
+
+Latest clarification completed: approved decoration placements retained with earlier subtle intensity; shared footer rebuilt with four desktop columns, responsive tablet/mobile arrangement and requested Digital Neighbour credit. Lint, TypeScript and final production build pass. An old compact-footer CSS specificity conflict found in review was corrected and rebuilt. Final Chromium checks at 320/390/768/1024/1440px show no overflow or clipped footer text; desktop has four columns and tablet/mobile two. Credit href/target/rel verified, then actual click opened a separate browser tab at `https://www.digitalneighbour.nz/` (redirect from the requested URL). Temporary destination tab closed. Shared Services footer also checked; no console warnings/errors. Eleven customer routes, 518 internal links/anchors and four genuine 404s pass. Artifacts: `.cache/qa/footer-refresh-checks.json`, `footer-refresh-desktop.jpg`, `footer-refresh-mobile.jpg` and full-page sources. Existing form tests not repeated because logic unchanged. Owned verification server stopped; no deployment or remote edits.
+
+Reference-alignment correction following user feedback supersedes the initial faint detail pass: stronger water/pipe/bubble rendering, reference-corner placement, circular chat/clipboard/tools Process nodes with side pipe branches, diagonal area crop and separate footer tap. Final lint/typecheck/build pass; a stroke-fill rendering issue found in visual QA was corrected and rebuilt before final captures. Browser at 320/390/768/1024/1440px: no overflow/clipped visible text, no duplicate SVG/HTML IDs, three Process steps. Gradient references all resolve. At 390px sequential FAQ activation retains exactly one open answer; console warnings/errors empty. All eleven routes/507 internal links and four genuine 404s pass again. Final desktop full-page capture was cropped for direct visual review of services, Process/reasons and FAQ/footer: `.cache/qa/reference-closer-desktop.jpg`, `reference-closer-services.jpg`, `reference-closer-process.jpg`, `reference-closer-bottom.jpg`; mobile capture `reference-closer-mobile.jpg`; measurements `reference-closer-checks.json`. Existing source copy and form logic unchanged; no form-test rerun or remote work. Owned local server stopped; broader launch limits remain.
+
+Latest section-element reference implemented locally with nine heading-label icons and fourteen water/bubble/pipe accents across the homepage, including four service-card water rims. Original supplied logo, document copy, single-open FAQs and shorter area photograph retained. Lint, route-aware TypeScript and production build pass. Local production crawl passes all eleven customer routes, 507 internal links/anchors and four genuine reserved/unknown 404s. Browser checks at 320/390/768/1024/1440px show no horizontal overflow or clipped visible text; all fourteen accent SVGs are aria-hidden and pointer-transparent. FAQ sequential keyboard activation at 390px retained exactly one open answer; console warning/error logs empty. Desktop service/FAQ and mobile flow inspected. Full-page captures avoid transient smooth-scroll viewport captures: `.cache/qa/section-elements-desktop.jpg`, `.cache/qa/section-elements-mobile.jpg`; service preview `.cache/qa/section-elements-preview.jpg`; measurements `.cache/qa/section-elements-checks.json`. Form logic did not change, so the previously passing eight validation tests were not repeated. No runtime dependency, remote work or deployment; owned production server stopped after checks. Existing device/accessibility/launch limits still apply.
+
+Latest follow-up supersedes SVG recovery with the user's exact supplied 1860 × 846 logo and replaces the plain timeline with an asymmetric pipe-connected Process layout, static faucet/valve illustration and water/flame/tools nodes. Three source steps are unchanged. Lint, route-aware TypeScript and production build passed; no form logic changed, so the previously passing eight validation tests were not repeated. Chromium at 320/390/768/1024/1440px: no horizontal overflow, no clipped Process text and three steps throughout. Header logo loaded at all widths; lazy footer logo loaded successfully when scrolled into view, both at native 1860 × 846 dimensions. No console warnings/errors. `.cache/qa/plumbing-process-checks.json` records responsive checks (footer was initially still lazy-loading); `.cache/qa/plumbing-process-desktop.jpg` records the reviewed section. No extra client code/dependency or remote action. Owned verification server on 3112 stopped after checks. Earlier verification limits remain.
+
+Subsequent five-point refinement completed: user-authorised SVG logo recovery, image relevance review, open connected Process timeline, exclusive FAQ disclosure group and shorter landscape area photo. Lint/strict TypeScript passed; tests initially hit Windows worker `spawn EPERM`, then all eight tests and production build passed with local worker permission. Chromium checks at 320/390/768/1024/1440px showed no horizontal overflow, successful SVG loading and expected timeline columns. Measured area-photo heights were 152/186/187/245/336px respectively. All five FAQs were sequentially opened at 1440 and 390px (ten cases), with exactly one open after every activation. Two pointer clicks also confirmed the first closes when the second opens. No console errors/warnings observed. Records: `.cache/qa/home-refinements-faq.json`, `.cache/qa/home-refinements-responsive.json`; screenshots: `.cache/qa/process-timeline-desktop.jpg`, `.cache/qa/process-timeline-mobile.jpg`. The original PNG remains unchanged. No new runtime dependency, live submission or remote action; owned verification server stopped after checks.
+
+Implemented the complete nine-section homepage using the user-selected `references/homepage-content.docx`, reusing the existing system. This supersedes earlier homepage compositions below, which remain milestone history. Ten inner-page data records remain byte-identical. Stop before Phase 5.
+
+| Check | Observed result |
+| --- | --- |
+| Source coverage | 73/73 nonempty DOCX paragraphs matched in rendered main content; zero missing; process numbering/whitespace normalized. Source SHA256 and unchanged inner-content result saved in `.cache/qa/document-home-content-checks.json` |
+| Project checks | `npm run check`: lint with zero warnings, route-aware TypeScript, eight enquiry validation tests and production build passed |
+| Routes/links | Local production server 3112: all eleven customer paths passed metadata/H1/canonical/JSON-LD/noindex checks; 507 internal links/anchors resolve; four unknown/reserved paths return genuine 404s. Results: `.cache/qa/homepage-reference-checks.json` |
+| Responsive | 320/390/768/1024/1280/1440px: no horizontal overflow or clipped visible text; one H1, nine sections and five FAQs each. Visually reviewed desktop service/process/reasons/area/FAQ and mobile hero/FAQ/quote. `.cache/qa/document-home-responsive.json` excludes intentionally clipped screen-reader-only headings |
+| FAQs | All five opened/closed using Enter at 320 and 1440px; ten successful cases, answer containment and no overflow. `.cache/qa/document-home-faq-checks.json`. An earlier large pointer batch timed out and was replaced by these smaller verified checks; it is not counted as a pass |
+| Quote/images | Hero quote anchor reaches form; empty submission gives three errors and focuses summary; valid synthetic input explicitly says nothing was sent. No external delivery. All four main images loaded; browser error/warning logs empty in the verified flow |
+| Captures | `.cache/qa/document-home-desktop.jpg` and `.cache/qa/document-home-mobile.jpg`; ignored review artifacts, not production assets |
+
+New document-supplied operational claims and existing media rights require final owner/launch approval as recorded in CONTENT-MIGRATION. Browser checks cover Chromium viewport simulation, not full real-device/cross-browser/screen-reader or field-performance validation. Local form processing, CMS, upload and delivery remain unimplemented by design. No live enquiry, remote write, push or deployment occurred. Owned production verification server on 3112 is stopped after checks; unrelated servers remain untouched.
+
+Status: **Phases 1–4 implemented and locally verified on 26 November 2026. All ten inner pages are complete within the documented content/media and QA limits. Stop before Phase 5.** The user authorised local Phase 4 work only. No Sanity connection, remote repository, push or deployment exists.
+
+Sources of truth: [PRD](PRD.md) for scope/pages, [TRD](TRD.md) for architecture and budgets, [DESIGN](DESIGN.md) for visual decisions, [CONTENT-MIGRATION](CONTENT-MIGRATION.md) for existing content/assets, and [SEO](SEO.md) for indexing and URL preservation.
+
+## Delivery phases
+
+Each phase completes its tests and updates the relevant existing document before moving forward. No phase silently grants permission for production changes. Local implementation, remote provisioning, preview deployment and production launch have distinct operational consequences and require the applicable user authorisation.
+
+| Phase | Objectives and implementation tasks | Dependencies | Deliverables | Testing requirements and completion criteria |
+| --- | --- | --- | --- | --- |
+| **0 — Research and documentation** | Audit navigation/pages/footer/links/sitemaps, content/assets/forms/SEO and technology versions; inspect supplied visual; document architecture, design and migration | Existing public site and supplied image | Eight requested Markdown documents; original logo and homepage reference PNGs | All 11 content pages, two aliases and broken target accounted for; service matrix/destinations complete; docs/links/asset identity reviewed. **Completed; proposals are not implementation approvals** |
+| **1 — Next.js foundation** | Recheck/pin compatible versions and advisories; initialise App Router/React/TypeScript/Tailwind; npm/one lockfile; preserve docs/AGENTS; basic route/layout, environment validation and source control plan | User instruction received; no CMS needed | **Completed:** local compiling project, strict lint/types, lockfile, minimal route/error/404, local noindex, ignored caches/tooling and source-control exclusions; no Git initialisation or remote work | Passed lint, route-aware typecheck, production build, environment validation, strict dependency resolution, audit, dev/start and browser/HTTP checks. See record below |
+| **2 — Design system and shared components** | Implement tokens, type/spacing/grid, original logo treatment, navigation/footer/breadcrumbs, accessible buttons/forms and minimal CSS/SVG motifs | Phase 1 verified; explicit user authorisation received | **Implemented and locally verified:** shared components, self-hosted Manrope, native disclosures, form/feedback states, SVG motifs and development-only design preview | Lint/types/build and eight tests passed; 320/390/768/1280 no overflow; menu/Escape/focus, validation, retained entries and truthful preview feedback checked. See DESIGN implementation record; full screen-reader and OS motion preference emulation remain stated QA limits |
+| **3 — Homepage development** | Implement the nine specified section roles, with conditional authentic-work section; wire navigation/quote anchors; keep verified local structured content separate from presentation | Phase 2; approved direction; available cleared assets | **Implemented locally:** full homepage composition, typed local content, conditional Recent Work, sourced contacts and local-only form UI | Lint/types/8 tests/build passed; production HTTP and browser checks, all eight widths and second visual review completed. Genuine-project/owner photography, media rights and final copy approval remain partial; no production readiness claimed |
+| **4 — Inner-page development** | Implement all ten inner pages and their distinct compositions; preserve six service paths and detailed capability content; shared enquiry UI; Gallery empty-state handling | Phases 2–3; PRD/migration matrix | **Completed locally:** all ten inner pages, typed source-mapped content, shared enquiry/privacy anchors and honest Gallery empty state | Lint/types/8 tests/build pass; 11 content routes 200, 496 internal links/anchors valid, 80 responsive cases without overflow, real 404/308 behaviour and browser journeys verified. Final owner/media approval remains pending |
+| **5 — Sanity integration** | With authorisation provision owner-controlled project/dev dataset, schema types, Studio structure and least-privilege access; implement typed GROQ, published reads, draft preview and signed cache revalidation | Phase 4 components; remote setup authorisation; confirmed ownership/plan | Constrained CMS covering settings/home/four standard/six service pages, work and redirects; working preview/revalidation in development | Schema and query types compile; required/unique/link validation; auth/noindex; publish/update/unpublish/delete and slug/redirect/settings tests; next fresh public request updates within target without redeploy; no draft leakage |
+| **6 — Content and asset migration** | Export old content/media with owner access where available; clear rights; reconcile contacts/team/coverage/qualifications; import to development, preview/review, then approve staged production content when authorised | Phase 5; owner answers and media rights; backup before writes | Reviewed content for 11 routes, complete service destinations, approved images/alt/SEO fields, migration statuses updated | Source-to-destination comparison; no lost capabilities; no unlicensed/editorial-only default images or conceptual project facts; all public facts approved. Production publishing is a separate controlled action |
+| **7 — Forms and functionality** | Implement shared server-validated form, approved email adapter, domain authentication, durable limits/spam controls, failure/retry states; decide analytics/consent/map loading | Phase 5 data model; test inbox/provider/limiter and privacy decisions; approved credentials | Working enquiry flow and approved measurement | Valid/invalid/oversized/abusive/duplicate/outage tests; HTML fallback and mobile feedback; authorised inbox receipt and reply-to; no PII in logs/events/URLs. No production test enquiry without authorisation |
+| **8 — SEO migration** | Implement metadata, canonicals, JSON-LD, sitemap/robots, language, internal links and reviewed redirects; preserve approved media URLs; retain site verification | Phases 6–7; SEO decisions/export access | Search-preserving URL and metadata configuration | All mapping rows tested; no index/sitemap redirect loop; no homepage catch-all; correct 200/404/308; previews/Studio protected/noindex; Gallery indexing decision applied |
+| **9 — Testing, accessibility and performance** | Run complete QA below; fix defects and verify content/sign-offs; test error/CMS/email failure states and budgets | Phases 1–8 | Release candidate and results recorded in this document | Typecheck/build and relevant tests pass; WCAG target/manual checks; representative browser/device review; TRD budgets pass or explicit approved exception; no unresolved critical/high defects |
+| **10 — Preview deployment** | After preview authorisation, connect approved GitHub/Vercel project, environment scopes and test dataset/inbox; deploy candidate, protect preview and test externally | Phase 9 local candidate; remote repository/hosting approval and account access | Reviewable protected preview and owner review | Repeat full critical journeys on actual hosting: server/runtime, images, forms, signatures, CMS publishing/cache, headers, noindex and canonical domain. No production DNS change. Exit after documented approval of candidate and remaining launch decisions |
+| **11 — Production launch and verification** | Back up existing host/content/DNS; authorise final content and launch; configure production dataset/env/domain/TLS; switch site traffic deliberately; execute immediate/post-launch checks | Approved preview; explicit production/domain/content authorisation; rollback ready | Live approved site, verified enquiries/content/indexing, retained rollback option | Canonical domain/TLS/redirects/SEO/CMS/form/analytics checks pass; monitor failures; compare baseline at SEO intervals. Launch is complete only after observed production verification, not merely a successful deploy command |
+
+The requested sequence is retained. Phase 5 follows local page composition so the CMS matches real content needs; use only clearly labelled local research fixtures before then, never fabricated public copy. Schema/data contracts are planned now, preventing a rewrite. Phase 9 is local QA; actual platform integrations are rechecked on the authorised Phase 10 preview.
+
+## Complete QA checklist
+
+### Relevant image/icon enhancement follow-up
+
+Added the existing licensed fixture photo to Services' introduction and the existing attributed Wellington panorama to About's region band. Added distinct building/plan/roof SVGs, contextual Services/Gasfitting topic icons and clock/location support in the shared quote area. No invented project/team imagery, new raster asset or dependency. Meaningful copy and route data remain unchanged.
+
+`npm run check` passed lint, strict types, all eight tests and production build. Browser checks covered Services/About/Gasfitting/Contact/Home at 320/390/768/1024/1280/1440 (30 cases): no horizontal overflow and one H1. Services photo loaded at its 1800px natural width and occupied its reserved crop; About image and visible attribution were reviewed on desktop. Gas contextual SVGs retain `aria-hidden=true`; visible hours and region text were preserved beside the two quote-area icons. No browser console errors/warnings observed. Production crawl passed 11 pages, 519 internal links/anchors and four true 404s.
+
+Evidence: `.cache/qa/contextual-visuals-checks.json`, `.cache/qa/services-with-fixture-photo.jpg`, `.cache/qa/about-with-wellington-photo.jpg`. Responsive behaviour was measured; no additional screen-reader, real-device or cross-browser certification is claimed. Existing media/business approval limits remain. Owned local verification server stopped; no remote work, delivery, publishing or Phase 5 work.
+
+### Latest homepage system extended to ten inner pages — local completion
+
+User authorisation: “according to home page create other page”. All ten existing inner routes now reuse the latest homepage's palette, shared heading/card/control tokens, 10px label-to-heading gap, rounded photography, pale surfaces and filled/outlined buttons. Header/logo dimensions now match Home on desktop/mobile. Services uses six icon cards, service pages retain their detailed topics in readable cards/panels, About keeps its source-based story, Gallery preserves its honest empty state, and Contact reuses the compact local-only quote layout. The exact compositions are recorded in DESIGN. Existing Phase 2 recovery history and Phase 5 stop boundary remain intact.
+
+Executed validation:
+
+- `npm run check`: zero-warning lint, strict TypeScript/route generation, all eight validation tests and production build passed. Final build after mobile-header alignment also passed.
+- All ten pages × six widths (320/390/768/1024/1280/1440): 60 browser cases, no horizontal overflow or clipped text/actions, exactly one H1. Results: `.cache/qa/inner-synced-responsive.json`.
+- Full desktop captures of every inner page were visually inspected: `.cache/qa/inner-synced-<slug>-desktop.jpg`. Representative Residential mobile, Services tablet, Contact mobile/validation captures also inspected. After the final shared-header refinement, all ten routes passed 320px checks with an 88px header and 136px original logo; Home passed all six widths with its six overview cards. Final results: `.cache/qa/inner-synced-final-header-home.json`.
+- Journey: Services drainage jump → Gasfitting directory link → Contact quote anchor passed. Invalid input focused the three-error summary. Valid synthetic data with optional Gasfitting selection retained values and displayed the explicit “Nothing has been sent” notice. Optional fields expanded without mobile overflow. Privacy anchor, nested mobile service navigation, close-on-navigation, breadcrumb return and desktop Enter/Escape/focus return passed. No browser errors/warnings observed.
+- Production crawl: 11 customer pages returned 200, expected canonical/structured data/noindex headers and one H1; 519 internal links/anchors valid; four unknown/reserved paths returned real 404s. Homepage and inner-page typed content hashes are unchanged; original logo matches its reference byte-for-byte. Content checks: `.cache/qa/inner-synced-content-checks.json`.
+- Final representative previews: `.cache/qa/inner-synced-services-cards.jpg` and `.cache/qa/inner-synced-contact-us-mobile.jpg`. Source photos retain existing provenance/rights limits; no staff identity or project claim invented.
+
+Limits remain: final owner/media sign-off, real-device/cross-browser/screen-reader certification, live email, CMS revalidation and production SEO/deployment belong to their later authorised work. No dependency, new customer route, remote CMS, repository push, live enquiry or deployment was introduced. Owned verification server stopped after QA; Phase 5 not started.
+
+### Button consistency follow-up
+
+Unified homepage CTA styles and converted About/Wellington CTAs to shared ButtonLink variants. Removed button hover underlines, including the homepage text-action override. Lint and production build/TypeScript passed. Browser computed styles confirmed all nine desktop actions, including header call and form action, at 50px height with matching padding, 10px radius and 15px font. At 320/390/768/1440, minimum main-action height remained 50px with no horizontal overflow. An actually hovered local form button reported `text-decoration: none`; local empty-form feedback still produced the three expected validation errors. No delivery or remote action occurred. Content and link destinations are unchanged; owned verification server stopped after checks.
+
+### Consistent section typography and navbar hover verification
+
+Implemented the targeted homepage typography normalisation and shared navbar polish. All six homepage H2s share one responsive size/leading, section labels share 13px type and descriptions share 16px/1.6. H1 remains distinct. Desktop navbar hover borders/background boxes are removed. Services uses mouse-entry opening for hover-capable fine pointers plus a pointer bridge, retains native click/keyboard controls, and closes on departure/focus exit/Escape/navigation/outside dismissal. Mobile remains explicit tap-to-open.
+
+`npm run check` passed zero-warning lint, strict route/TypeScript checks, eight existing validation tests and production build. Browser computed-style checks at 320/390/768/1024/1280/1440 confirmed one H2 size/line-height per viewport, 13px labels, 16px section descriptions and no overflow. Evidence: `.cache/qa/typography-navigation-checks.json`.
+
+Mouse entry into the noninteractive Services trigger gap opened the native disclosure without activating the chevron (observed open state and hovered group); all five navbar links reported 0px borders. Leaving the group/outside interaction closed it. Enter opened; Escape closed and restored summary focus. A submenu Gasfitting link reached `/gasfitting/` and closed the disclosure; the inner-page navbar also reported 0px borders. Mobile menu plus nested service disclosure opened at 390px, had no overflow and closed with Escape. No browser warning/error logs observed. Production crawl again passed 11 customer routes, 513 internal links/anchors and four real 404s.
+
+No business copy, imagery, inner-page composition, dependency, enquiry delivery, CMS or remote state changed. Existing broader device/accessibility/media-approval limits remain. Owned verification server stopped after checks; Phase 5 remains unauthorised.
+
+### Targeted homepage buttons and dropdown fix
+
+Implemented the explicit primary/secondary treatment for New Builds/Light Commercial and an outlined Explore All Services button. Verified computed backgrounds/borders and retained `/new-builds/`, `/commercial/`, `/services/` targets. Fixed the capability expansion layout using wrapping flex rows, full-row opened cards, constrained readable content and a full-width Maintenance disclosure. Closed cards stretch evenly; remaining cards fill available row space. Added service-specific screen-reader text to each disclosure summary.
+
+`npm run check` passed lint, strict TypeScript, eight existing validation tests and production build; final production rebuild after row balancing also passed. Final browser QA covered each of five disclosures at 320/390/768/1024/1280/1440 (30 individual expansion cases): no horizontal overflow, intersecting cards or content escaping card boundaries; every opened card matched the section width. All five simultaneously open passed at 320 and 1440. Keyboard Enter toggled the disclosure; no console errors/warnings observed. Evidence: `.cache/qa/capability-expansion-checks.json`, `.cache/qa/capability-dropdown-fixed.jpg`.
+
+Production route/link regression: all 11 customer routes and 513 links/anchors passed; four unknown/reserved paths returned true 404s. Business copy, images, inner pages, enquiry handling and noindex policy remain unchanged. No dependency or remote change. Owned verification server stopped after QA. Existing broader accessibility/cross-browser/media-approval limits remain open; Phase 5 is not started.
+
+### Latest attached UI reference — card-based homepage verification
+
+Implemented the user's new reference locally using the existing architecture/system. Centred six-service cards, visible descriptions and circular link cues; blue Wellington hero text and three sourced facts; rounded About imagery; three photo cards with integrated copy; Wellington band; four capability cards with a fifth maintenance row; compact quote/footer. Full copy remains in five native detail disclosures. No inert carousel controls or invented person/project assets. DESIGN records this explicit replacement of the previous open-row treatment.
+
+- `npm run check` passed zero-warning ESLint, strict route/TypeScript checks, all eight enquiry tests and production build. After observed hero/card/mobile-margin corrections, final production builds also passed.
+- Final production browser measurements at 320, 390, 768, 1024, 1280 and 1440: zero horizontal overflow; one H1; six overview cards; five capability disclosures. All five disclosures opened successfully and full appliance/Rinnai content was visible. Expanded Plumbing also passed mobile overflow inspection. Native disclosure controls add no client dependency.
+- Invalid quote inputs yielded three errors and focused the error summary. Valid synthetic inputs retained the explicit “Nothing has been sent” notice. Mobile navigation open/Escape worked; no browser error/warning logs observed. No real enquiry or external message was sent.
+- Production crawl: 11 customer routes returned 200; 513 internal links/anchors passed; four reserved/unknown paths returned genuine 404s. Homepage content-data hash matches the preceding version. Inner-page files and original logo were not edited.
+- Final desktop and mobile screenshots saved at `.cache/qa/homepage-latest-reference-desktop.jpg` and `.cache/qa/homepage-latest-reference-mobile.jpg`. Wellington image loading was verified before capture. Screenshots are local ignored QA artifacts.
+- Existing final business/media approvals, real-device/cross-browser, screen-reader and performance-score limits remain open. No remote CMS, live email, repository push, deployment or Phase 5 work. Owned verification server stopped after checks.
+
+### Same-content homepage redesign — subsequent 27 November verification
+
+The user's follow-up asks to redesign using the same content and supplied reference. Homepage copy data is byte-identical to the preceding implementation; original logo and inner-page data are also unchanged (hash comparisons passed). Layout now follows hero → services → About → three service images → Wellington, then the complete service descriptions in an open two-column layout, then quote/footer. The original five service groups, meaningful lists and all existing links remain visible. Detailed visual choices and the superseded row layout are recorded in DESIGN.
+
+Executed after these changes: zero-warning lint, strict TypeScript, all eight validation tests and production build passed. Production crawl again passed all 11 routes, 513 internal links/anchors and four true-404 cases. Browser measurements at 320/390/768/1024/1280/1440 found no horizontal overflow or clipped text/actions, one H1 and five capability articles. Full desktop composition was visually reviewed against the reference. Desktop/mobile menu open/Escape flows and invalid/valid local quote validation passed; empty input focuses the three-error summary and valid input clearly says nothing was sent. No browser errors/warnings observed. Evidence: `.cache/qa/redesign-content-responsive.json` and `.cache/qa/homepage-reference-checks.json`.
+
+No new dependency, external write, genuine-project claim, enquiry delivery, CMS integration or Phase 5 work. Existing media/fact approval and full cross-browser/accessibility/performance limits still apply. Owned production verification server stopped after QA.
+
+### 27 November homepage content/reference follow-up — local verification
+
+The user requested the supplied homepage design and complete live-homepage content. The live homepage was rechecked; the new typed `capabilities` content and server-rendered `HomeCapabilities` section restore all five source service groups and meaningful lists directly on Home. Founder/owner copy, service introduction and free-quote invitation are source-based; reviewed exceptions are itemised in CONTENT-MIGRATION. Homepage-only CSS refines rules, service underlines, illustration captions, underlined text links and responsive lists. Existing inner-page source, original logo, architecture, dependencies and Phase 5 boundary are unchanged.
+
+- Passed ESLint with zero warnings and strict TypeScript/route generation. All eight enquiry validation tests passed. The Windows sandbox initially denied Node test-worker spawning (`EPERM`); the same tests and production build passed with local process permission. A final build after CSS refinement also passed.
+- Production crawl: all 11 customer routes returned 200, each with one H1, expected canonical, structured data and noindex header; 513 internal links/anchors passed. Four unknown/reserved paths returned actual 404s. Results: `.cache/qa/homepage-reference-checks.json` (six responsive widths recorded from this browser review).
+- Final browser measurements at 320, 390, 768, 1024, 1280 and 1440 CSS pixels: no horizontal overflow, one H1 and five visible capability articles at every width. Desktop and 390px mobile visually inspected; final service lists show bullets and text links show underlines. Wellington image loaded successfully. No browser console errors/warnings observed.
+- Quote CTA reaches `#quote`. Empty form produces three errors and focuses the error summary. Valid synthetic details produce the explicit local-only “Nothing has been sent” notice. No live enquiry was submitted. Existing optional address/service fields are retained; email delivery and CMS checks remain outside this task.
+- React review: new content remains in Server Components with typed data, semantic headings/lists, stable keys and no additional client dependency or effect. Shared inner-page content and components are untouched.
+- Limits: no new screen-reader certification, real-device/cross-browser testing, performance score or final owner/media approval. Existing stale/conflicting fact exceptions remain documented. No remote CMS, email, repository, hosting or production changes. Owned verification server stopped after checks.
+
+This record supplements the earlier Phase 2 recovery and Phases 3–4 verification; it does not authorise Phase 5.
+
+### Functional and responsive
+
+- [ ] Home plus ten inner pages render in the correct hierarchy; every link, service anchor, breadcrumb, quote action, telephone and email works.
+- [ ] Services overview is navigable independently of its disclosure; mobile menu and optional lightbox support click/touch/keyboard/Escape/focus return.
+- [ ] Call/email values come from one confirmed record; visible text matches href; no old number/email variants.
+- [ ] 320/390 mobile, 768 tablet, 1024/1280 desktop and 1440 wide layouts checked; no overflow, obscured actions or clipped images/text.
+- [ ] Test current and previous Chrome/Edge/Firefox/Safari where available, current iOS Safari and Android Chrome; record any unavailable real-device coverage honestly.
+- [ ] Long CMS headings, paragraphs, service names, emails and missing images still work; no blank fixed-height shells or desktop-only content loss.
+- [ ] No-JavaScript reading/navigation and enquiry fallback checked; native link behaviour remains meaningful.
+
+### Visual consistency and content
+
+- [ ] Original logo unaltered; blue/white palette, type, spacing, controls and selective industry details follow DESIGN.
+- [ ] Each inner page uses its specified composition; no generic repeated card template or unnecessary pipe decoration.
+- [ ] All capabilities in the migration matrix have a visible destination; details moved off Home are reachable.
+- [ ] Owner/founded-year/team/qualifications/coverage/hours/free-quote wording approved; urgent-service claims consistent.
+- [ ] Genuine project descriptions/photos/permissions verified; generated concept photography never presented as business evidence.
+- [ ] Stock/media licences cleared, especially editorial-only gas image; alternatives, crops, responsive sizes and image loading priority checked.
+- [ ] Eleven source routes and all additional discovered aliases/broken targets reconciled; no placeholder content remains in public output.
+
+### Forms, email and security
+
+- [ ] Same field model/labels/requirements on Home and Contact; message addition and optional phone/address/service match PRD.
+- [ ] Required/invalid/Unicode/international-phone/boundary-length cases validated server-side; field errors announced and inputs retained.
+- [ ] Unsupported method/type, large body, header injection, HTML payload and untrusted origin rejected safely.
+- [ ] Honeypot/timestamp behaviour, durable per-IP/global limits and 429 retry instructions tested; cannot bypass through serverless instance changes.
+- [ ] Pending/accepted/error/provider-timeout/duplicate retry states verified; no false “delivered” message.
+- [ ] Approved test inbox receives mail; sender authentication and safe Reply-To checked; bounce/provider failure visible to operator.
+- [ ] No email/contact/message PII in analytics/logs/URLs; no runtime CMS write token, browser secrets or customer data in Sanity.
+- [ ] CSP/headers verified without breaking public site, Studio or draft previews; secrets and environment scopes reviewed.
+
+### Sanity and caching
+
+- [ ] Singletons cannot be duplicated; six service/four standard paths are controlled; required approval/rights/SEO fields and references validated.
+- [ ] Public queries return only approved published content; incomplete/unapproved/draft content stays private.
+- [ ] Editor can change global contacts, Home, page copy, related links, work images, alt and SEO without developer intervention.
+- [ ] Publish/unpublish/delete of a page/project, global setting change and old/new path change invalidate all affected pages and sitemap.
+- [ ] Valid signed webhook works; invalid signature/type/body fails; retries/duplicate/reordered events are safe and observable.
+- [ ] First fresh request reflects approved change within 60 seconds under normal operation; failed webhook fallback/recovery tested.
+- [ ] Draft enable/disable/auth/expiry and safe return URLs work; no draft in shared cache; sitemap never lists Studio or unapproved entries.
+- [ ] CMS redirect publish invalidates runtime registry; unique source/no shadowing/chains/loops/open redirect tests pass.
+
+### SEO and accessibility
+
+- [ ] Complete [SEO pre-launch checklist](SEO.md#pre-launch-seo-verification), including all URL mapping rows, production/preview indexing, schema, metadata, social and media URLs.
+- [ ] Exactly one descriptive H1, logical hierarchy/landmarks/skip link; meaningful link text and appropriate alt/decorative handling.
+- [ ] Complete keyboard navigation with visible unobscured focus; menus/forms/lightbox screen-reader status and focus order tested.
+- [ ] Contrast, 200% text zoom, 400% reflow, touch targets, reduced motion and forced-colour basics checked.
+- [ ] Automated accessibility scan has no known serious/critical issues; manual NVDA and/or VoiceOver critical journeys checked where available.
+- [ ] Validation/success/failure is communicated in text and announced, not colour alone.
+
+### Performance and reliability
+
+- [ ] Typecheck and production build pass with exact recorded versions; relevant component/integration/browser tests pass, without tests that merely mirror implementation.
+- [ ] Median representative mobile Lighthouse and asset budgets meet TRD; inspect Home, a long service page, Contact and Gallery; Studio bundle excluded from public pages.
+- [ ] Responsive images reserve dimensions, choose correct size/format, preload only LCP and lazy-load below fold; fonts do not cause material layout shift.
+- [ ] No unnecessary animation packages, eager Maps/review widgets or duplicate analytics; test consent-rejected state.
+- [ ] Sanity outage, empty approved dataset, form provider error, missing route/image and webhook failure have honest safe behaviour.
+- [ ] Actual hosted preview and production critical flows are verified after their deployments; lab scores are not reported as measured field CWV.
+
+## Future deployment and rollback strategy
+
+### GitHub and environments
+
+Create/connect a repository only when authorised, under the owner's chosen account/organisation. Keep credentials out of history; use one lockfile and reviewed branches/PRs. Establish typecheck/build/relevant test checks before merge. Protect the release branch and distinguish code approval from production deployment approval. Do not enable automatic production release from an unreviewed branch by accident.
+
+Proposed Vercel configuration: the Next app at root, Node 24 major aligned with local tooling, explicit build command and environment validation. Vercel manages runtime patching; do not assume it exactly matches a locally pinned patch. Preview scopes use development dataset and test/disabled email, access protection and noindex. Production uses approved production dataset, recipient, secrets and canonical host. The TRD environment table is authoritative; no secret values belong here. Keep Studio's authenticated access and browser CORS narrow.
+
+Provision Sanity only after owner/plan approval. Create/review schemas against development data first. Export any existing destination dataset before destructive imports; never overwrite an existing production dataset to match fixtures. Review staged imports and image rights, then publish deliberately with authorisation. Configure independent webhook secrets/endpoints per environment and check publish/unpublish freshness on the hosted preview.
+
+### Domain, TLS and launch
+
+Before cutover, record current DNS and hosting settings, back up WordPress content/media/configuration with authorised access, and confirm control of domain, Vercel, Sanity, email and analytics. A public crawl is not a recoverable host backup. Keep existing email/MX/SPF/DKIM/DMARC and verification records intact when changing web routing. Plan DNS timing/TTL changes with the owner; no DNS edits in Phase 0.
+
+Review production environment/content and ensure the canonical non-www host has valid TLS. Configure HTTP/www/slash normalization, production indexing and the new sitemap without the old reverse-redirect loop. Test the Vercel origin/preview safely before pointing the domain. Choose a monitored launch window when the owner can verify enquiries. Do not assume a successful TLS certificate issuance or deployment means the whole customer flow works.
+
+Immediately after launch run Home/service/contact/gallery checks, all critical redirects, robots/sitemap/canonical/schema/image checks, authorised test enquiry/inbox receipt, published CMS update and correct analytics/consent behaviour. Run the follow-up schedule in SEO manually unless the user later requests an automation. No automation is created by this plan.
+
+### Rollback
+
+Retain the old host and recoverable DNS settings until the new site has passed monitoring and the owner approves retirement. Keep a known-good Vercel deployment, matching schema/code version, Sanity export/content revisions and environment configuration record with secrets stored securely. A code rollback does not undo CMS content changes, sent email or DNS propagation.
+
+Triggers: broken core routes/enquiries, incorrect critical contact information, leaked draft/secret data, broad production noindex mistake, severe rendering/availability regression or unrecoverable content migration error. On trigger, stop publishing changes, assess scope, revert to the known-good deployment or restore web DNS to the old host as authorised; separately restore content/schema compatibility from reviewed backups if necessary. Preserve customer enquiries already received. Verify domain/TLS/routes/forms/indexing again after rollback and communicate the observed outcome. No automatic dataset deletion/restoration or unapproved destructive operation.
+
+## Phase 0 verification record
+
+Verified on 26 November 2026:
+
+- File-set check: exactly eight requested Markdown documents and two requested PNGs; no unexpected project files, application scaffold, package manifest, lockfile or generated code.
+- Documentation check: all 50 local file/heading links resolve; all 11 customer-page paths appear in PRD, migration and SEO inventories. Manual cross-review aligns the page list with one Home, four standard and six service CMS entries, plus non-routable work records.
+- Asset check: supplied homepage reference is byte-identical at 941 × 1672; recovered original logo is 196 × 98 with the source hash recorded in CONTENT-MIGRATION. No generated/edit-derived logo substituted.
+- Design-token calculation: white on brand 6.60:1, proposed body on white 9.87:1, muted on wash 5.88:1, input border on wash 3.53:1. These confirm proposed pairings only; rendered UI accessibility remains a later test.
+- Scope check: read-only public-site/package research and authorised in-root documentation/reference writes only. No application development, dependency installation, existing live-site modification, remote repository creation, CMS dataset connection/modification or deployment performed.
+- Verification limits: no application build/typecheck/end-to-end test exists to run yet; no real enquiry submitted; no current traffic/indexing/ranking claims; historical orphan URLs and media rights remain subject to the documented access/owner checks.
+
+## Phase 1 verification record
+
+Verified on 26 November 2026 using workspace Node **24.22.3**, npm **11.19.1** and the exact direct versions in [TRD](TRD.md#phase-1-implemented-foundation).
+
+Story: a developer starts the local Next.js foundation → requests `/` → Next serves the Server Component HTML and compiled Tailwind CSS → the browser renders the minimal page; an unknown path returns 404 and its recovery link navigates home. There is intentionally no API/data/CMS/email boundary in this phase.
+
+| Check | Observed result |
+| --- | --- |
+| Stable versions, engines and peers | Metadata rechecked; clean install with strict engines/peers succeeded; `npm ls --depth=0` has the expected versions and no extraneous dependencies |
+| TypeScript decision | TypeScript 6.0.3 selected because typescript-eslint 8.74.0 requires `<6.1.0`; TypeScript 7 is deferred, with no peer/type-check bypass |
+| Lint setup | Supported ESLint 10.15.0 with direct Next 16.4.6, TypeScript and Hooks rules; deprecated ESLint 9 and the bundled React plugin constraint removed from the active install |
+| Lint | `npm run lint` passed, zero warnings/errors |
+| Route types / strict compiler | `npm run typecheck` passed; Next types generated and `tsc --noEmit` succeeded |
+| Production build | `npm run build` passed on Node 24.22.3; static routes `/`, `/_not-found` and `/robots.txt` generated. Initial sandbox worker `spawn EPERM` resolved by rerunning with process permission, without weakening checks |
+| Dependency audit | npm full active-tree audit reported **0 known vulnerabilities**, most recently after pruning; official Node archive checksum also verified |
+| Environment validator | Default/normalized valid origin accepted; seven malformed/HTTP/credential/path/query/fragment cases rejected. Build reads validated optional public origin; no secrets required |
+| Production HTTP | `/` 200, stylesheet 200 with compiled Tailwind utility; HTML `en-NZ`, one H1 and noindex meta; all tested responses include noindex header and omit X-Powered-By |
+| Missing/future routes | `/foundation-missing/`, `/studio/`, `/api/contact/` return genuine 404; no redirects masking missing work |
+| Robots | `/robots.txt` 200 with all-path Disallow; no sitemap or production indexing implemented |
+| Browser | Built root page visually rendered; custom 404 and return-home link verified; no warnings/errors in the observed browser flow |
+| Runtime scripts | `npm run start -- --port 3100` ready in 252 ms; `npm run dev -- --port 3101` ready in 540 ms and served the expected root with HTTP 200. Both loopback-only verification servers stopped |
+| Source/instruction preservation | Original reference hashes unchanged; eight authored Markdown documents and all 55 local file/heading links checked successfully. Permanent AGENTS rules preserved; Next dev appended its managed version-matched documentation block without replacing project instructions |
+| Scope | No Phase 2 shared/product design, Sanity package/schema/dataset connection, form/email/analytics integration, Git repository initialisation, remote repository, live-site change or deployment |
+
+Limits: the error boundary compiled but was not exercised through an artificial runtime fault. The browser check covered the foundation and 404 recovery, not full responsive/accessibility/product QA. CMS, forms, media migration, redirects and production SEO checks are pending their feature phases. Version compatibility here proves the installed foundation, not the uninstalled Sanity stack. Generated cache/tooling files remain local/ignored; no additional authored Markdown documents were introduced.
+
+## Phase 2–3 implementation and verification record
+
+Executed on 26 November 2026 with the existing Node 24.22.3/npm 11.19.1 toolchain. Phase 1 was reverified before development. The complete Phase 2 system was recovered in this checkout, checked through the local design preview, and then reused throughout the Phase 3 homepage. No new dependencies were needed.
+
+The tested customer flow is browser → local server-rendered homepage/typed public content → service/quote navigation → accessible local field validation → explicit unsent notice and alternative phone/email. There is no email/CMS/data-write boundary in this phase. No personal enquiry was entered or submitted to the live website.
+
+| Area | Status | Executed result / limit |
+| --- | --- | --- |
+| Phase 1 prerequisite | Complete | Existing foundation preserved; lint/types/build reverified before UI work |
+| Full Phase 2 | Complete | Tokens, local font, grids/spacing/type, original logo, header/footer/breadcrumbs, buttons, forms/all feedback states, six service icons, water/drain/temperature motifs and development preview implemented and reviewed |
+| Homepage structure | Complete | Header; split hero; open services; About; trust differentiators; justified detailed service band; Wellington area; quote UI; footer. Conditional real-work showcase implemented separately |
+| Real-work/owner photography | Partial | No genuine project entries or portrait verified. Work section is omitted until approved assets exist, per DESIGN/D08; existing installation detail is not presented as Richard or a completed project |
+| Visual comparison | Complete | Two passes compared actual rendering to the reference. Preserved spacious navy/blue/white composition, split fixture hero, water boundary, open service row and landscape band. Refined tablet form and corrected ripple overflow; no repeated card-grid sections |
+| Responsive | Complete | Production build inspected at 320, 375, 390, 768, 1024, 1280, 1440 and 1920px. Document scroll width equals client width at every size; no observed text/control overlap. Desktop/tablet/mobile image/section composition visually reviewed |
+| Navigation | Complete | Desktop Services disclosure/overview; nested mobile services; Escape closes disclosures and returns focus; outside-pointer dismissal; quote/services hash destinations; skip link focuses main; error-summary link focuses its field. Native disclosures are retained for no-JavaScript navigation. Shared 404 recovery wording/control updated and browser-retested after final review |
+| Phone/email | Complete | Inspected visible labels and `tel:+6449796576` / `mailto:richard@cpg.kiwi`; no call/email was initiated. Conflicting mobile numbers are withheld pending confirmation |
+| Form UI | Complete | Empty submission gives three linked required-field errors, summary focus and invalid attributes. Valid synthetic input shows unsent notice, clears errors and retains values. Optional service/phone selection checked. SSR disables fields until hydration. No fake success or delivery request |
+| Production form processing | Pending | Server validation, provider delivery, abuse controls, retention/privacy and real submission states belong to Phase 7. `/api/contact/` returns 404 |
+| Inner destinations | Pending | All ten documented paths return real 404; links preserve their intended routes/anchors for Phase 4. No placeholder pages or unrelated redirects introduced |
+| Project/gallery links | Partial | `/gallery/` remains in navigation for Phase 4; conditional work component links only to that approved route. No fabricated project-detail paths |
+| Images | Complete | After scrolling, all six rendered image instances loaded. Hero preload, lazy lower images, reserved dimensions, factual alt and visible panorama credits checked. Source-photo rights/final quality remain approval items |
+| Homepage SEO | Complete | Local production HTTP 200; correct title/description, one H1, self canonical on production origin, OG/Twitter, parsed Organization/WebSite/WebPage graph, safe JSON output and inherited noindex |
+| Preview indexing | Complete | HTML noindex and `X-Robots-Tag: noindex, nofollow, noarchive`; robots all-path Disallow. Production `/design-preview/` is 404. Future production indexing/sitemap remains Phase 8 |
+| Accessibility | Partial | Manual keyboard, focus return, skip target, labels, error linking, semantic headings, hidden decorative SVGs, touch controls and chosen contrast pairings checked. WCAG 2.2 AA remains target; no full screen-reader/automated axe/cross-browser certification claimed |
+| Motion | Partial | No continuous animation or animation dependency; static water; CSS transitions and reduced-motion override reviewed. Browser capability did not expose OS/media reduced-motion emulation, so preference activation was not browser-emulated |
+| Performance | Partial | Modern JS 146.6 KiB gzip; CSS 7.7 KiB gzip; font 24.3 KiB; 640px hero WebP 13.7 KiB and 1920px 97.6 KiB. Artifact budgets pass; no Lighthouse/field CWV or full mobile aggregate-transfer claim |
+| Console | Complete | No browser errors/warnings observed in final production homepage/menu/form flow or rebuilt 404 recovery |
+| TypeScript | Complete | Final `npm run typecheck`: Next route generation and strict no-emit compiler passed |
+| ESLint | Complete | Final `npm run lint`: zero warnings/errors |
+| Automated tests | Complete | Final `npm run test`: 8 passed, 0 failed; required/valid/Unicode/email/phone/service/limits/error-privacy cases |
+| Production build | Complete | Final `npm run build` passed with static Home, not-found, design-preview build entry and robots. HTTP smoke verifies the preview entry itself returns 404 |
+| Documentation | Complete | All eight existing authored Markdown files updated/reconciled; original references preserved; 59 local file/heading links checked |
+| Production/remote scope | Complete | No complete inner pages, remote CMS/data changes, live email setup, live-site edit, Git initialisation/remote creation/push or Vercel deployment |
+
+Responsive measurement includes the browser's 15px scrollbar: tested client/scroll pairs were 305/305, 360/360, 375/375, 753/753, 1009/1009, 1265/1265, 1425/1425 and 1905/1905. This is a browser viewport simulation, not physical-device testing. Current browser coverage is the Chromium-based in-app browser; Safari/Firefox/real-device and full screen-reader/Lighthouse checks remain Phase 9. Call/mail links were inspected rather than invoking external apps.
+
+### Captures and local URLs
+
+Saved from the final production build after the overflow/tablet fixes:
+
+- [Desktop 1440px full page](../.cache/qa/homepage-desktop-1440.jpg) and [desktop viewport](../.cache/qa/homepage-desktop-viewport.jpg).
+- [Tablet 768px](../.cache/qa/homepage-tablet-768.jpg).
+- [Mobile 390px](../.cache/qa/homepage-mobile-390.jpg).
+
+Local QA also records production response/artifact measurements in `.cache/qa/production-checks.json` and all eight responsive widths in `.cache/qa/responsive-checks.json`. These ignored review artifacts are not application assets. All owned verification servers are stopped after QA. Restart using README: development `http://127.0.0.1:3110/`, development-only shared preview `/design-preview/`; local production test `http://127.0.0.1:3111/`. Port 3000's unrelated process was untouched.
+
+### Files created or changed in Phases 2–3
+
+| Kind | Paths |
+| --- | --- |
+| New typed content/validation | `src/lib/content/{types,business,homepage}.ts`; `src/lib/forms/enquiry.ts`; `tests/enquiry.test.ts` |
+| New shared layout | `src/components/layout/{site-header,site-footer,breadcrumbs}.tsx`; `src/app/(website)/layout.tsx` |
+| New shared UI/form/visuals | `src/components/ui/{links,section-heading}.tsx`; `src/components/forms/{form-field,quote-form}.tsx`; `src/components/visuals/{icons,water-flow,industry-details}.tsx` |
+| New homepage/review/font | `src/components/home/home-sections.tsx`; `src/app/(website)/design-preview/page.tsx`; `src/app/fonts/{manrope-latin-variable.woff2,OFL.txt}` |
+| New public assets | `public/brand/chatfield-logo.png`; `public/images/{hero-faucet.jpg,plumbing-fittings.jpg,chrome-fixture.jpeg,wellington-harbour.jpg}` |
+| Modified application/config | `src/app/(website)/page.tsx`; `src/app/layout.tsx`; `src/app/globals.css`; `src/app/{not-found,error}.tsx`; `next.config.ts`; `tsconfig.json`; `package.json` scripts only |
+| Updated existing documentation | `README.md`, `AGENTS.md`, `docs/{PRD,TRD,DESIGN,CONTENT-MIGRATION,SEO,ROADMAP}.md` |
+| Ignored local QA/research | `.cache/qa/` captures/measurements and `.cache/asset-review/` inspected originals; no additional authored Markdown document |
+
+The shared runtime error control compiles and uses the system button; an artificial runtime fault was not injected, so error-boundary runtime behaviour is not marked newly exercised.
+
+Original reference hashes remain unchanged. The existing package lock/dependency versions and foundation architecture are preserved. No Sanity package, motion library, remote resource or production configuration was introduced.
+
+## Phase 4 implementation and verification record
+
+Completed locally on 26 November 2026 after explicit user instruction. The customer flow is Services/navigation → a source-backed inner page → relevant service or quote link → Contact’s local form validation/unsent notice, with working phone/email alternatives and a factual privacy section. The server renders typed local data; there is no CMS, enquiry API, storage or delivery provider boundary to claim as tested.
+
+All ten retained paths are implemented: `/services/`, `/residential-plumbing/`, `/commercial/`, `/bathroom-renovations/`, `/plumbing-maintenance/`, `/new-builds/`, `/gasfitting/`, `/gallery/`, `/about/` and `/contact-us/`. The homepage is preserved. See DESIGN for page-specific compositions and CONTENT-MIGRATION for each capability’s destination and held-for-confirmation facts.
+
+| Check | Status | Observed result |
+| --- | --- | --- |
+| Inner-page scope | Complete | Ten complete local pages reuse original branding, shared system/header/footer, breadcrumbs, related services and CTAs; Gallery has the documented honest empty state |
+| Source preservation | Complete locally | Audited capabilities mapped to real topics/anchors. No invented projects, staff, clients, qualifications, service towns or 24/7 availability. Unconfirmed source statements remain visible in the audit for later approval |
+| TypeScript | Complete | `npm run typecheck` passed after final refinements; route types generated and strict compiler clean |
+| ESLint | Complete | `npm run lint` passed with zero warnings/errors |
+| Existing automated tests | Complete | `npm run test`: 8 passed, 0 failed; no new test/runtime dependencies |
+| Production build | Complete | `npm run build` passed; Home and all ten allowlisted inner routes prerendered. No on-demand arbitrary route exposure |
+| Local production HTTP | Complete | Eleven content routes 200, one H1 each, logical headings, unique title/description, correct production-origin canonical/OG URL, parsed JSON-LD and unique element IDs |
+| Links/anchors | Complete | 496 internal page/fragment links validated across all eleven pages; all six service destinations, service-hub topics and Contact quote/privacy anchors exist |
+| Normalisation/404 | Complete | Ten slashless inner variants return one 308 to their retained trailing-slash path. Seven reserved/unknown/nested/legacy targets return real 404, including production design preview, Studio and contact API. No homepage catch-all |
+| Responsive | Complete | Final build measured at 320/375/390/768/1024/1280/1440/1920px for each of ten pages: 80 cases, zero horizontal overflow, one H1 throughout. Source headings/long CTA labels and real image crops reviewed |
+| Browser visual review | Complete | All ten page compositions inspected, with desktop/tablet/mobile captures. Second pass followed copy, list, hot-water-detail and About-spacing refinements; shared header/footer remain consistent |
+| Navigation/keyboard | Complete | Service-hub drainage jump; mobile nested service navigation into Gasfitting and close-on-navigation; current-service indication; breadcrumb back to Services; desktop disclosure/Escape/focus return; skip link focuses main |
+| Contact UI | Complete | Service enquiry action reaches `/contact-us/#quote`; empty form gives three linked errors and summary focus; valid synthetic input retains values and explicitly says nothing was sent. Editing clears the stale notice. Optional service selection works |
+| Privacy/contact alternatives | Complete locally | Footer link reaches real privacy section; office/email hrefs match central values. Call/email apps were not invoked. No owner retention/provider policy invented |
+| JavaScript-off fallback | Partial | Server HTML contains readable content, native disclosures, contact alternatives and a disabled form fieldset/noscript explanation. Browser JS disabling was not exposed by this review capability, so full JS-off interaction was not emulated |
+| SEO/indexing | Complete locally | WebPage/BreadcrumbList on inner pages, page-specific social copy and original-logo summary image. All local routes remain noindex with blocking robots; production SEO migration remains Phase 8 |
+| Performance | Partial | Initial modern first-party JS is 150,156 bytes gzip (146.6 KiB) across the eleven measured pages; CSS 9,401 bytes gzip (9.2 KiB), within current budgets. Nomodule compatibility alternative excluded from modern transfer. No Lighthouse/field CWV claim |
+| Accessibility/motion | Partial | Semantic hierarchy, breadcrumbs/current-page names, keyboard/focus, labels/errors, existing contrast tokens and hidden decorative SVGs reviewed. Shared reduced-motion CSS retained. No screen-reader certification, axe scan or OS/media motion emulation claimed |
+| Console | Complete | No warnings/errors observed in the reviewed production page, navigation and Contact-form flows |
+| Photography/final claims | Pending | Existing illustration rights, high-resolution logo, real projects/team and final business sign-off still needed; these do not justify fabricating page content |
+| Documentation/scope | Complete | Eight existing Markdown documents updated; all 67 local file/heading links verified and 22 JPEG captures checked; original reference hashes preserved. No new Markdown, dependency install, Sanity setup, remote data change, live email, live-site edit, GitHub push or deployment |
+
+Browser coverage is the Chromium-based in-app browser using viewport simulation, not physical-device coverage. Current/previous Safari, Firefox, iOS/Android hardware, full screen-reader/zoom/forced-colour checks, pathological future CMS data and lab performance remain Phase 9 or later feature QA. Runtime error injection, gallery image/lightbox interactions with genuine records, CMS revalidation and real email receipt were not exercised because their needed content/integrations are absent. The current gallery does not require a lightbox.
+
+### Phase 4 files and captures
+
+Created: `src/lib/content/inner-pages.ts`, `src/components/inner/inner-page.tsx`, `src/app/(website)/[slug]/page.tsx`, `public/images/repair-detail.jpg` and `public/images/installation-pipework.jpg`.
+
+Modified: `src/app/globals.css`, shared header/footer, shared quote form and all eight existing documentation files. Package manifest/lockfile, framework versions, fonts and original references were retained. No unrelated application feature or remote resource was added.
+
+Final local captures include [desktop review](../.cache/qa/phase4-desktop-review.jpg), [Residential desktop](../.cache/qa/phase4-residential-plumbing-desktop.jpg), [Residential mobile](../.cache/qa/phase4-residential-plumbing-mobile.jpg), [Services tablet](../.cache/qa/phase4-services-tablet.jpg) and [Contact mobile](../.cache/qa/phase4-contact-us-mobile.jpg). Every inner page also has `phase4-<slug>-desktop.jpg` and `phase4-<slug>-mobile.jpg` under `.cache/qa/`. These ignored artifacts are local QA evidence, not website assets.
+
+`.cache/qa/phase4-http.json` records the final all-page crawl/metadata/budgets; `.cache/qa/phase4-responsive.json` records the 80 final viewport cases. QA used loopback production `http://127.0.0.1:3111/`; owned verification servers are stopped after review. Restart development at `http://127.0.0.1:3110/` using README’s Node/toolchain command. The unrelated port 3000 process was untouched.
+
+## Local homepage reference revision — verification
+
+Image-quality follow-up: verified local raster dimensions with Sharp. Existing service images now bypass re-compression and use original files; the homepage 384px basin image is capped at its native width. Hero/kitchen/Wellington use allowed quality 90, with hero/area responsive widths corrected. Browser verified original 1349×450 About and installation sources, original 384×466 basin at 384px display width, quality-90 optimized candidates, no broken images and no 390px overflow. Final lint, TypeScript, 8 tests and build passed. Remaining limits are the original 196×98 logo, 384×466 basin and finite-resolution legacy service imagery, especially on high-density screens. No missing detail was fabricated or claimed restored; higher-resolution source assets are still required for consistently crisp high-density rendering.
+
+Latest clarification applied: all eyebrow decorative rules removed; six service names remain borderless links; footer privacy/social/credits return to plain text controls; paired New Builds/Light Commercial and two-link related-service actions use one filled and one outlined button. Inner final quote/call pair also uses those two variants. Browser inspection confirms no eyebrow pseudo-element content, zero service-label/footer-control borders, transparent footer-control backgrounds and correct paired variants. 390/1024px homepage checks show no horizontal overflow. Final lint, TypeScript, 8 validation tests and production build passed. No remote changes.
+
+Latest consistency refinement: solid brand-blue primary buttons, blue-bordered secondary controls and the shared control radius/padding replace the homepage gradient and special call-button radius. Photo headings/captions have no borders or button backgrounds. Browser inspection confirmed every homepage H1/H2/H3 has a zero-width border, primary fills/secondary borders use `#025abb`, and 390/1440px layouts have no horizontal overflow. `npm run check` passed lint, TypeScript, 8 validation tests and production build. All changes remain local.
+
+Follow-up styling request: replaced underlined actions with filled/bordered controls and removed long dashes from all `src` copy and accessible labels. Homepage checks at 320, 390 and 1024px showed no horizontal overflow; secondary actions had borders and no text underline, and visible homepage text contained no em/en dashes. Final `npm run check` passed lint, TypeScript, all 8 validation tests and the production build. Shared link destinations, native disclosure semantics, focus rings and local-only form handling are retained. This is a local style/copy refinement, with no new integration or phase progression.
+
+The later user request authorises a local homepage revision closely following the supplied concept, while preserving all inner pages and stopping before Phase 5. The existing reference-oriented implementation was inspected and refined; DESIGN records the final composition and CONTENT-MIGRATION records the illustrative hero provenance. Original Phase 2 recovery and Phase 3/4 history above remain intact.
+
+| Check | Result |
+| --- | --- |
+| Project checks | Final `npm run check` passed: zero-warning lint, route-aware TypeScript, all 8 enquiry validation tests and production build. Node/Next workers required local process permission after sandbox `spawn EPERM`; no checks were disabled |
+| Production routes | Fresh production server on loopback port 3112: all 11 customer routes 200, one H1 per page, matching production-origin canonicals, parsable structured data and noindex header. 508 internal links/fragments resolve; unknown page, production design preview, Studio and contact API return genuine 404 |
+| Responsive | Homepage at 320/375/390/768/1024/1280/1440/1920px: no horizontal overflow, one H1 and no observed broken images. Desktop, 768px tablet and 390px mobile compositions visually reviewed |
+| Navigation | Homepage quote anchor, service-hub drainage destination, nested mobile Gasfitting navigation/close-on-navigation and desktop Services disclosure Escape/focus return checked. Inner route resumes its full shared header/footer styling |
+| Quote variant | Empty form produces 3 linked errors and focuses the error summary. Valid synthetic details retain inputs and explicitly state nothing was sent. Editing clears the notice. Optional address/service disclosure and service choice work. Contact keeps the full form layout |
+| Brand/content/scope | Original logo/reference hashes retained. Four facts use sourced business statements. Three photographic links are service illustrations, not project claims. Source-backed office/email retained. No dependency install, inner-page rewrite, CMS/remote read or write, live email, GitHub push, deployment or Phase 5 work |
+
+Current HTTP/link/responsive results are in ignored `.cache/qa/homepage-reference-checks.json`; `.cache/qa/homepage-reference-check.mjs` repeats the local production HTTP checks. Earlier screenshots linked above are milestone evidence, not final revision captures; the current revision was inspected in the in-app browser. Owned verification server on 3112 is stopped after QA. Pre-existing servers on 3000 and 3111 are left untouched; the current local review uses `http://127.0.0.1:3000/`.
+
+The generated fixture scene was already in this checkout and is expressly illustrative; real owner/project photography, final branding/media rights and business approval remain open. Browser coverage is Chromium viewport simulation. Full screen-reader/real-device/cross-browser, forced-colour/OS-motion emulation, field performance, production social-image fetches, CMS and real enquiry delivery were not verified or newly authorised. Existing later-phase limits still apply.
+
+## Decisions, open questions and readiness
+
+### Confirmed decisions
+
+- Phase 0 and Phase 1 completed first. The incoming checkout lacked Phase 2; the user explicitly authorised its complete implementation here and automatic continuation through Phase 3, with no additional approval between phases. Those local implementations were verified before the user subsequently authorised Phase 4. All ten inner pages are now implemented and checked. Stop before Phase 5.
+- The user-selected stack is Next.js App Router/React/TypeScript/Tailwind/Sanity/GROQ with GitHub/Vercel planned; server rendering and minimal dependencies are priorities.
+- Original logo and supplied homepage direction are primary visual references; mockup business facts/photography are not evidence.
+- Research identified 11 content pages, two technical aliases and one broken internal target; all are accounted for. Eleven established customer paths are retained in the recommended sitemap.
+- Eight requested Markdown documents and two requested reference images constitute the complete Phase 0 file set.
+- D03 foundation toolchain is resolved: Node 24.22.3/npm 11.19.1, Next 16.4.6, React 19.3.1, TypeScript 6.0.3, Tailwind 4.3.5 and direct-plugin ESLint 10.15.0. Sanity compatibility must still be rechecked before Phase 5.
+
+### Proposed decisions awaiting implementation approval
+
+| ID | Proposal | Decision owner / timing |
+| --- | --- | --- |
+| D01 | Implemented locally: 11 retained customer paths, six service pages and service-hub system anchors | Phase 4 user instruction authorises this local structure; final owner content/release approval remains pending |
+| D02 | One app with embedded Studio, private dev/production datasets, typed GROQ and signed webhook invalidation | Technical/owner review before Phase 5 provisioning |
+| D04 | Original white-on-blue logo treatment, local Manrope, shared tokens and static CSS/SVG details implemented for local review | Owner final visual/media sign-off still pending; no further approval was required between authorised Phases 2 and 3 |
+| D05 | Shared enquiry with existing data concepts plus message, optional phone/address/service and inline feedback | Owner before Phase 7 |
+| D06 | Transactional email provider, sender domain, durable limiter, retention and optional analytics/consent setup | Owner/technical/privacy review before Phase 7 provisioning |
+| D07 | Retire technical template aliases as 404 after historic-link review; maintenance `-2` relevant redirect | Owner/SEO reviewer before Phase 8 |
+| D08 | Keep Gallery path; omit homepage Recent Work until approved assets. Empty Gallery temporarily noindex/excluded from sitemap, or defer launch for assets | Owner/design/SEO reviewer before launch |
+
+### Open questions and missing information
+
+| Item | Required answer/asset | Impact / stage |
+| --- | --- | --- |
+| Contacts | Confirm 022 043 0164, office phone, richard@cpg.kiwi, intended recipient and free-quote limitations | Critical content/form launch gate; mockup email must not be used unverified |
+| Availability/coverage | Resolve 24/7 versus appointment-only after-hours; confirm Wellington/Hutt/Kapiti/Wairarapa limits and hours | Critical urgent-service copy/SEO gate |
+| Business/team | Confirm preferred legal/display name, founder/year, current Tristen/Sam/other roster, roles and credentials | About/trust/certification approval |
+| Service scope | Confirm commercial property examples/scale, roof-leak work, trade coordination and incomplete kitchen/gas wording | Prevent unsupported services and inaccurate page copy |
+| Logo | Original vector/high-resolution master and any approved alternative lockup | Current 196 × 98 PNG is a reference, limits crisp production use |
+| Photos/work | Real owner/team/van and workmanship images; project scope/captions/locations/dates/permissions. A licensed Wellington image is now present; see asset register | Recent Work/real gallery blocked; alternative honest states defined |
+| Media rights | Licence records, especially editorial-only gas-image indicator and theme/stock imagery | Do not migrate uncleared imagery into production |
+| Access | Owner accounts for hosting/domain/CMS/email/GitHub; old content/media export and historical URLs | Provisioning, complete historical migration and recoverable rollback |
+| Search/measurement | Analytics/Search Console/Business Profile ownership, current verification and intended reporting property | Baseline, duplicate-tag review and local SEO consistency |
+| Privacy/operations | Recipient, data use/retention/access, provider/cost/region, limiter plan and consent decisions | Form/integration release gate |
+
+### Risks and blockers
+
+Launch blockers: unresolved critical contact/availability statements, uncleared required images, unverified enquiry delivery/rate limiting, missing production access/backups, failed critical QA, draft/secret exposure or lack of production authorisation. Missing genuine projects blocks a truthful Recent Work section, not every local implementation task; an approved empty-Gallery/noindex approach can avoid inventing content. A high-resolution logo is strongly preferred before final visual approval; use of the small original needs an explicit quality decision.
+
+Risks: hidden historical URLs beyond public discovery; unverified stock licences; stale team/certification claims; observed intermittent old-host 500s; preview indexing; lost SEO/media URLs; duplicate analytics; fresh package/tooling incompatibility; provider/caching misconfiguration; DNS changes affecting email. Mitigations are the evidence limits, approval register, targeted tests, export/backups, exact URL map and separate environment/launch checks in these documents.
+
+### Required approvals and Phase 5 readiness
+
+**Phase 4 local implementation and checks are complete; Phase 5 has not started and requires a new instruction.** The eleven-page experience and typed content are ready for an authorised CMS adapter/schema integration. No Sanity client, Studio, query, dataset connection, token or remote setup was introduced. Recheck current compatible Sanity versions and confirm project ownership, dataset/environment plan and least-privilege access before any future provisioning.
+
+Final business/media confirmation remains separate from code completion: canonical mobile/recipient, exact coverage and after-hours policy, current credentials/team, existing-photo rights, higher-resolution branding and genuine work photography. Gallery’s honest empty state is implemented; launch indexing/content treatment still requires the documented decision. Production email/privacy, redirects/sitemap/indexability and full device/accessibility/performance QA belong to their later phases.
+
+Later required approvals: final business copy/branding/media; selected provider costs/privacy and remote account/dataset/repository provisioning; reviewed migrations/publishing; protected preview deployment; explicit production/domain launch; old-host retirement. Work stops at the completed local Phase 4 boundary. Do not start Phase 5 automatically.

@@ -1,0 +1,113 @@
+# Chatfield Plumbing & Gas — Website Redesign
+
+Existing website: [chatfieldplumbing.co.nz](https://chatfieldplumbing.co.nz/).
+
+**Current inner-page design:** all ten existing pages now follow the latest homepage system: matching header proportions, pale-blue introductions with label icons/water boundary, rounded photography, open detail sections, consistent filled/outline actions and footer water/tap treatment. Services keeps its six-item directory; About, Gallery and Contact retain purpose-specific layouts. Business content data is unchanged, with all 126 expected text blocks present. Forty responsive cases, navigation/form checks, lint/types, eight validation tests and production build passed. Preview: [Services](.cache/qa/latest-inner-services-preview.jpg), [About](.cache/qa/latest-inner-about-preview.jpg). Local only; stop before Phase 5.
+
+Current logos: the user-preferred supplied blue-background PNG is restored in the header; the footer retains its [white transparent SVG](public/brand/chatfield-logo-footer-white.svg). The outline alternative is retained but unused. Footer headings are 18px. Homepage image captions are removed, with required Wellington attribution in the footer photography disclosure.
+
+Latest fixes: smooth-fading Why Choose Us wave, rectangular rounded Service Areas photo without the diagonal cut, arrow-free marketing credit and subtle footer background accents. Existing brightness and new-tab link behaviour retained. Current [section preview](.cache/qa/edge-footer-fixes-sections.jpg) and [footer](.cache/qa/edge-footer-fixes-footer.jpg).
+
+Latest clarification retains the approved element placements and restores subtle decoration intensity. A complete shared footer now shows the supplied logo/quote action, navigation, services, contact details, copyright/privacy and the requested Digital Neighbour marketing credit. The credit was clicked and verified to open the supplied destination in a separate tab. Current [footer preview](.cache/qa/footer-refresh-desktop.jpg).
+
+Latest reference correction strengthens the water ribbons and pipe/bubble highlights, uses circular Process icons on a side-branch pipe, adds a diagonal area-photo crop and a real tap-shaped footer detail. These static SVG/CSS details preserve document copy and interactions. Current previews: [services](.cache/qa/reference-closer-services.jpg), [Process and reasons](.cache/qa/reference-closer-process.jpg), [FAQ and footer](.cache/qa/reference-closer-bottom.jpg). The earlier faint decoration pass is superseded.
+
+Latest refinements: the user's supplied 1860 × 846 logo replaces the earlier SVG recovery in shared header/footer branding; all original assets are retained. Process now pairs a faucet/valve illustration with pipe-connected water, flame and tools icons beside three unchanged steps. Common Questions allows one open answer at a time, and Service Areas retains its shorter landscape photograph. Images remain relevant service/location illustrations; none is presented as a verified team portrait or project.
+
+**Current homepage, 27 November 2026:** replaced completely using the user-supplied [Word content](references/homepage-content.docx). Its nine sections are Hero, Local Specialists, Our Services, Common Problems, Our Process, Why Choose Us, Service Areas, Common Questions (five FAQs) and Get Started. This supersedes the earlier homepage compositions described below; those notes retain implementation history. Existing colours, typography, buttons, original logo and responsive system are reused. Ten inner pages and their content remain unchanged by this replacement.
+
+Copy lives in `src/lib/content/homepage-document.ts`; server-rendered sections live in `src/components/home/document-home-sections.tsx`. All 73 source paragraphs were matched in rendered homepage content. Lint, TypeScript, eight validation tests, production build, all eleven routes and 507 internal links passed. Six viewport widths from 320 to 1440px have no horizontal overflow or clipped visible text. Local captures: [desktop](.cache/qa/document-home-desktop.jpg), [mobile](.cache/qa/document-home-mobile.jpg). New document claims remain subject to final business approval before launch. Forms remain explicitly local-only; no upload, delivery, remote change or Phase 5 work was added.
+
+A custom, spacious blue-and-white experience for Chatfield's Wellington-region plumbing, drainage and gasfitting business, preserving original branding, useful service content and established URLs. The supplied homepage image guides composition; its generated people, projects and contact copy are not business evidence.
+
+**Status: Phases 1–4 implemented and locally verified on 26 November 2026, including all ten inner pages. Stop before Phase 5.** Recent Work is conditional and currently omitted because no genuine project photographs were verified. Final owner/media approval and broader launch QA remain open.
+
+The separately authorised **local homepage reference revision** is also implemented: diagonal tap hero, layered water boundary, open six-service row, four sourced business facts, three illustrative service links, compact quote panel and homepage-only header/footer styling. Original branding and inner-page content are retained. The fixture hero is an AI-generated illustration already present in this checkout; no generated person or fictional project is used. See DESIGN and ROADMAP for the current revision and checks.
+
+Installed: Next.js App Router 16.4.6, React 19.3.1, TypeScript 6.0.3, Tailwind CSS 4.3.5, ESLint 10.15.0, Node 24.22.3 and npm 11.19.1. No dependencies were added for Phases 2–4. Sanity/GROQ, live enquiry processing, GitHub and Vercel remain future integrations.
+
+The 27 November homepage follow-up rechecked the live homepage and restores its substantive service descriptions and full meaningful capability lists directly on Home, alongside the supplied visual direction. The subsequent same-content redesign brings the header proportions, diagonal hero/About crops, six-service row and photographic strip closer to the reference. Long content remains visible in an open two-column editorial layout below the Wellington banner, stacking on mobile. Stale staff/credentials, conflicting contacts/after-hours statements and the ambiguous “Gas water” item remain documented review exceptions. All ten inner pages are unchanged; no Phase 5 or remote work was started.
+
+## Project contents
+
+The latest user request extends the homepage design to all ten existing inner pages. Their local presentation now reuses the same heading/card/button tokens, pale-blue introductions, rounded photography and native logo/header. Services has a six-card directory; detailed service pages keep readable topics; About/Gallery/Contact retain their factual content and honest states. Contact now uses the same compact local-only enquiry panel as Home. The homepage and inner-page typed business content files remain byte-identical; no routes or dependencies were added. See DESIGN/ROADMAP for the superseding visual and QA record.
+
+The latest attached UI reference supersedes the earlier open-row homepage styling. Home now has a centred six-card service grid, rounded About photograph, three photo cards, four capability cards with native expandable full descriptions, a retained maintenance row and a compact quote panel. Existing typed copy remains unchanged. Final local previews: [desktop](.cache/qa/homepage-latest-reference-desktop.jpg), [mobile](.cache/qa/homepage-latest-reference-mobile.jpg). Native service details preserve the complete meaningful source content while matching the compact reference layout; see DESIGN/ROADMAP for the current record.
+
+```text
+README.md / AGENTS.md
+docs/                         # Six existing specifications and verification records
+references/                   # Original logo and approved conceptual homepage
+public/brand/                 # Byte-identical original logo
+public/images/                # Local service and licensed location/hero photographs
+src/app/
+  (website)/page.tsx           # Homepage
+  (website)/[slug]/page.tsx    # Ten allowlisted, statically generated inner pages
+  (website)/layout.tsx         # Shared header, skip link and footer
+  (website)/design-preview/   # Development-only Phase 2 review; production returns 404
+  fonts/                      # Self-hosted Manrope Latin variable font and OFL licence
+  layout.tsx / globals.css / error.tsx / not-found.tsx / robots.ts
+src/components/               # Shared layout, UI, forms, visuals and homepage sections
+src/lib/content/              # Typed local homepage, business and navigation content
+src/lib/forms/enquiry.ts       # Local preview validation; no delivery handler
+src/lib/env.ts
+tests/enquiry.test.ts          # Eight meaningful validation tests
+package.json / package-lock.json
+next.config.ts / tsconfig.json / postcss.config.mjs / eslint.config.mjs
+.env.example / .node-version / .npmrc / .gitignore
+```
+
+`node_modules/`, `.next/`, `.cache/`, `.tools/` and compiler output are generated/ignored. Next manages `next-env.d.ts`. No Git repository has been initialised.
+
+## Local review and checks
+
+Use Node **24.22.3 or a newer Node 24 patch** and npm 11. The existing checksum-verified portable toolchain leaves the system installation untouched. From this root in PowerShell:
+
+```powershell
+$env:PATH = (Join-Path (Get-Location) '.tools/node-v24.22.3-win-x64') + [IO.Path]::PathSeparator + $env:PATH
+$env:NEXT_TELEMETRY_DISABLED = '1'
+$env:TEMP = Join-Path (Get-Location) '.cache/tmp'
+$env:TMP = $env:TEMP
+New-Item -ItemType Directory -Force -Path $env:TEMP | Out-Null
+npm run dev -- --port 3110
+```
+
+Review [homepage](http://127.0.0.1:3110/) and [shared design preview](http://127.0.0.1:3110/design-preview/). Verification servers are stopped after QA; run the command above to review locally. Port 3000 was occupied, so these checks used 3110 for development and 3111 for the production build; the unrelated process was left alone. No credentials are required. On a fresh checkout, use `npm ci` after selecting the required toolchain.
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev -- --port 3110` | Loopback-only local review, including shared design preview |
+| `npm run lint` | ESLint with zero warnings allowed |
+| `npm run typecheck` | Next route types and strict TypeScript |
+| `npm run test` | Eight local enquiry-validation tests |
+| `npm run build` | Local production build |
+| `npm run check` | Lint → typecheck → tests → production build |
+| `npm run start -- --port 3111` | Serve the completed production build on loopback |
+
+The form checks inputs **only on this device**. It sends/stores nothing and never claims an enquiry was delivered. Phone/email links use sourced office details; conflicting mobile variants are omitted pending confirmation. All eleven customer pages now return 200 at their retained paths. Services includes the plumbing, drainage, hot-water and spouting anchors. Gallery uses the documented honest empty state; Contact includes quote/privacy anchors. Unknown/reserved paths return genuine 404s.
+
+Noindex metadata, `X-Robots-Tag` and blocking robots remain unconditional at this local stage. Phase 8 must deliberately replace that policy before any authorised launch. Windows sandbox worker `spawn EPERM` requires appropriate local process permission, not disabled checks.
+
+## Documentation index
+
+| Document | Purpose |
+| --- | --- |
+| [Agent instructions](AGENTS.md) | Permanent rules and stop boundary |
+| [Product requirements](docs/PRD.md) | Sitemap, journeys, functionality and acceptance |
+| [Technical requirements](docs/TRD.md) | Installed stack, local architecture and future CMS/integrations |
+| [Design specification](docs/DESIGN.md) | Shared system and implemented homepage composition |
+| [Content migration](docs/CONTENT-MIGRATION.md) | Verified evidence, content destinations, assets and remaining rights |
+| [SEO](docs/SEO.md) | Homepage implementation and future URL/indexing migration |
+| [Roadmap](docs/ROADMAP.md) | Executed QA, file inventory, screenshots and Phase 5 handoff |
+
+## References and screenshots
+
+- [Original logo](references/logo.png): unmodified 196 × 98 PNG; higher-resolution master still requested.
+- [Homepage direction](references/homepage-design.png): conceptual reference only.
+- Local QA captures: [desktop](.cache/qa/homepage-desktop-1440.jpg), [tablet](.cache/qa/homepage-tablet-768.jpg), [mobile](.cache/qa/homepage-mobile-390.jpg). These ignored local artifacts are available in this workspace and are not source assets. Phase 4 adds [inner-page desktop](.cache/qa/phase4-desktop-review.jpg), [Services tablet](.cache/qa/phase4-services-tablet.jpg) and [Contact mobile](.cache/qa/phase4-contact-us-mobile.jpg) captures, plus all-page crawl/80-width results under `.cache/qa/phase4-*`; see ROADMAP for the current verification record.
+
+## Development sequence
+
+0 research → 1 foundation → 2 shared system → 3 homepage → 4 inner pages → **5 Sanity, awaiting instruction** → 6 migration → 7 forms → 8 SEO → 9 QA → 10 authorised preview deployment → 11 authorised production launch.
+
+All ten inner pages are implemented locally. No remote CMS changes, live email, live-site modification, remote repository, GitHub push or deployment were performed. See [readiness and decisions](docs/ROADMAP.md#decisions-open-questions-and-readiness) before the next phase.
