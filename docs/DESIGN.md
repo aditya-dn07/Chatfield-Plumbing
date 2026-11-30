@@ -1,5 +1,21 @@
 # Design System and UI/UX Specification
 
+**Latest footer social preference (30 November 2026):** user explicitly requests a white filled Facebook circle with a blue f in the shared footer. Applied to the existing 44px footer link only, superseding the plain white icon preference. Get Started keeps its blue circle/white f. No other homepage or inner-page presentation changed.
+
+
+## Relevant image in every inner section — 30 November 2026
+
+The user clarified that image repetition is prohibited within each page; relevant images may be reused across different pages. Added a typed, explicit section-to-image manifest for all 301 inner DOCX sections and the two retained privacy/spouting sections. Each page retains its own hero, followed by unique section images. A source-file SHA-256 audit also catches identical images stored under different filenames; those duplicates were replaced. `inner-section-images.json` records each image, source/provenance, subject and presentation role. All 37 pages have no repeated photo source/file within the page.
+
+Service/detail headers pair complete source copy with a compact rounded topic image, keeping the icon topic rows below. Process headings use a tools/work-planning photograph above the unchanged outlined five-step timeline. FAQs pair a question/enquiry planning visual with the exclusive accordion. Pricing uses quote-planning scenes; enquiry/coverage sections use contact/local-property scenes. Contact's form and privacy section, Gallery's conceptual content and the retained spouting section also have distinct relevant images. Specialised continuous-flow, electric-cylinder, gas-fireplace, heater and LPG pages were manually refined to avoid unrelated appliance types. Gallery's no-verified-project notice and all conceptual-image provenance remain.
+
+Five new images were generated with built-in ImageGen: `spouting`, `enquiry-privacy`, `gas-connection-detail`, `fireplace-detail`, `lpg-connection-detail`. WebP quality-90 assets are in `public/images/pages/`; originals and exact prompts are archived under `references/full-page-images/` (`section-support-prompts.json`). They are conceptual illustrations, not evidence of actual staff, premises, completed work or regulatory compliance. Remaining images reuse relevant existing concepts.
+
+Home remains unchanged: main HTML and full-page PNG hashes match the locked baseline exactly at 390/1440px. All new layout selectors are `.inner-page` scoped; optional Process/FAQ visual slots retain the exact original Home output when omitted. Lint/types and production build pass. Full checks cover 114 page/viewport cases, zero missing source paragraphs, 4,907 internal links/fragments, four true 404s and every inner section's photo presence/uniqueness. Ten intermediate layout cases and FAQ/Contact controls pass with no browser errors or POSTs. After the final specialised image assignments, sixteen affected-page cases passed again, plus the final file-hash audit across all 37 pages and repeated homepage comparison. Desktop service-section and generated assets visually reviewed.
+
+Evidence: `.cache/qa/inner-section-image-verification.json`, `inner-section-image-final-targets.json`, `inner-section-image-controls.json`, `inner-section-image-audit.json`; preview `.cache/qa/section-images-service-preview.png`. No source copy, URL, contact/pricing claim, shared chrome or form behavior changed. No performance remeasurement, integration, remote work, deployment or Phase 5.
+
+
 ## All inner pages aligned with Home; Home locked — 30 November 2026
 
 Updated all 37 inner pages only. Each uses the Home spacing scale (40–56px section padding, 14px label-to-heading gap, 16px introductory-copy gap), existing pale-blue/white surfaces, rounded conceptual photos, blue outline symbols and filled/outline CTAs. Removed the repeated left-heading/right-long-copy layout that left a large empty column. Detail headings and introductions now span the reading area above a two-column grid of open icon/text rows, stacking on phones. Topic icons reflect drainage, hot water, gas, bathroom work, planning, property work, repairs or water systems. Complete source paragraphs/lists/actions remain in order.

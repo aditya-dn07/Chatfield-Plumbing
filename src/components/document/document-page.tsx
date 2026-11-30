@@ -1,3 +1,4 @@
+import { innerSectionImage } from "@/lib/content/inner-section-images";
 import { HeroServiceCollage } from "@/components/home/hero-service-collage";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
@@ -77,14 +78,14 @@ const legacyIds: Record<string,Record<string,number>> = {
 function LegacyAnchors({page,index}: {page:DocumentPage;index:number}) {
   return <>{Object.entries(legacyIds[page.slug]??{}).filter(([,position])=>position===index).map(([id])=><span id={id} className="source-anchor" key={id}/>)}</>;
 }
-function Process({section,home=false,inner=false}: {section:DocumentSection;home?:boolean;inner?:boolean}) {
-  return <div id={section.id} className={inner?"inner-process-shell":undefined}><DocumentProcess enhanced={home||inner} content={{eyebrow:section.eyebrow,heading:section.heading,steps:sectionItems(section).map(item=>({title:item.title.replace(/^\d+\.\s*/,""),description:item.paragraphs.join(" ")}))}}/></div>;
+function Process({section,home=false,inner=false,image}: {section:DocumentSection;home?:boolean;inner?:boolean;image?:ContentImage}) {
+  return <div id={section.id} className={inner?"inner-process-shell":undefined}><DocumentProcess enhanced={home||inner} visual={image?<div className="inner-section-visual"><Photo image={image}/></div>:undefined} content={{eyebrow:section.eyebrow,heading:section.heading,steps:sectionItems(section).map(item=>({title:item.title.replace(/^\d+\.\s*/,""),description:item.paragraphs.join(" ")}))}}/></div>;
 }
-function FAQ({section,home=false}: {section:DocumentSection;home?:boolean}) {
-  return <div id={home?undefined:section.id}><DocumentFAQ content={{eyebrow:section.eyebrow,heading:section.heading,items:sectionItems(section).map(item=>({question:item.title,answer:item.paragraphs.join(" ")}))}}/></div>;
+function FAQ({section,home=false,image}: {section:DocumentSection;home?:boolean;image?:ContentImage}) {
+  return <div id={home?undefined:section.id}><DocumentFAQ visual={image?<div className="inner-section-visual"><Photo image={image}/></div>:undefined} content={{eyebrow:section.eyebrow,heading:section.heading,items:sectionItems(section).map(item=>({question:item.title,answer:item.paragraphs.join(" ")}))}}/></div>;
 }
 function ContactForm({section}: {section:DocumentSection}) {
-  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm/></div></div><QuoteForm notice={retained.quote.previewNotice} phone={business.phone.label} email={business.email.label} compact labels={{name:"Your name",phone:"Phone number",email:"Email address",address:"Property address or suburb",service:"Service needed",message:"Tell us about the job"}}/></div></section>;
+  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us",section.id)}/></div></div><QuoteForm notice={retained.quote.previewNotice} phone={business.phone.label} email={business.email.label} compact labels={{name:"Your name",phone:"Phone number",email:"Email address",address:"Property address or suburb",service:"Service needed",message:"Tell us about the job"}}/></div></section>;
 }
 function topicIcon(text: string, page: DocumentPage): ServiceIconName {
   const title=text.toLowerCase();
@@ -108,29 +109,25 @@ function InnerContentSection({section,page,index}: {section:DocumentSection;page
     if(block.kind==="h3") topics.push({heading:block,blocks:[]});
     else topics.at(-1)!.blocks.push(block);
   }
-  const feature=index===0 && topics.length===0 && page.slug!=="contact-us" && page.slug!=="pricing-faqs";
-  const supportSlug=page.group==="gas"?"gas-safety-certification":page.group==="hot-water"?"hot-water-repairs-replacements":page.group==="maintenance"?"home-plumbing-maintenance":page.slug==="about"?"services":"about";
-  const support=getDocumentPage(supportSlug)!;
+  const image=innerSectionImage(page.slug,section.id);
   const sectionSymbol=section.eyebrow==="Why Choose Us" || index===0 ? <SectionEmblem label="Why Choose Us"/> : /booking|warning|before/i.test(section.eyebrow) ? <SectionEmblem label="Common Problems"/> : <ServiceIcon name={topicIcon(`${section.eyebrow} ${section.heading}`,page)}/>;
   const heading=<SectionHeading eyebrow={section.eyebrow} heading={section.heading} icon={sectionSymbol}/>;
   const intro=<div className="source-section-copy inner-section-intro"><CopyBlocks blocks={firstTopic>=0?blocks.slice(0,firstTopic):blocks} directory={page.slug==="services"}/></div>;
   const ctas=actions.length>0&&<div className="inner-section-actions"><CopyBlocks blocks={actions}/></div>;
-  return <section className={`document-section source-section inner-content-section${feature?" inner-content-section--feature":""}${section.eyebrow==="Why Choose Us"?" inner-content-section--reasons":""}`} id={section.id}>
+  return <section className={`document-section source-section inner-content-section${section.eyebrow==="Why Choose Us"?" inner-content-section--reasons":""}`} id={section.id}>
     <div className="container inner-content-container"><LegacyAnchors page={page} index={index}/>
-      {feature?<div className="inner-feature-layout"><div>{heading}{intro}{ctas}</div><Photo image={support.image}/></div>:<>
-        <div className="inner-section-heading">{heading}{intro}</div>
-        {topics.length>0&&<div className="inner-topic-grid">{topics.map(topic=><article className="inner-topic-row" key={topic.heading.sourceIndex}>
-          <span className="inner-topic-icon" aria-hidden="true"><ServiceIcon name={topicIcon(topic.heading.text,page)}/></span>
-          <div className="source-section-copy"><CopyBlocks blocks={[topic.heading,...topic.blocks]} directory={page.slug==="services"}/></div>
-        </article>)}</div>}
-        {ctas}
-      </>}
+      <div className="inner-section-media-layout"><div>{heading}{intro}{topics.length===0&&ctas}</div><div className="inner-section-visual"><Photo image={image}/></div></div>
+      {topics.length>0&&<><div className="inner-topic-grid">{topics.map(topic=><article className="inner-topic-row" key={topic.heading.sourceIndex}>
+        <span className="inner-topic-icon" aria-hidden="true"><ServiceIcon name={topicIcon(topic.heading.text,page)}/></span>
+        <div className="source-section-copy"><CopyBlocks blocks={[topic.heading,...topic.blocks]} directory={page.slug==="services"}/></div>
+      </article>)}</div>{ctas}</>}
+
     </div>
   </section>;
 }
 function StandardSection({section,page,index}: {section:DocumentSection;page:DocumentPage;index:number}) {
-  if(section.kind==="process") return <Process section={section} inner={!!page.slug}/>;
-  if(section.kind==="faq") return <FAQ section={section}/>;
+  if(section.kind==="process") return <Process section={section} inner={!!page.slug} image={page.slug?innerSectionImage(page.slug,section.id):undefined}/>;
+  if(section.kind==="faq") return <FAQ section={section} image={page.slug?innerSectionImage(page.slug,section.id):undefined}/>;
   if(page.slug==="contact-us" && section.blocks.some(block=>block.text==="Your name")) return <ContactForm section={section}/>;
   if(page.slug) return <InnerContentSection section={section} page={page} index={index}/>;
   const reasons=section.eyebrow==="Why Choose Us";
@@ -151,9 +148,9 @@ function InnerIntro({page}: {page:DocumentPage}) {
 export function FullDocumentInnerPage({page}: {page:DocumentPage}) {
   const spouting=retainedPages.find(page=>page.slug==="services")?.topics.find(topic=>topic.id==="spouting");
   return <><InnerIntro page={page}/><div id="details" className="source-sections">{page.sections.map((section,index)=><StandardSection section={section} page={page} index={index} key={section.id}/>)}</div>
-    {page.slug==="services"&&spouting&&<section id="spouting" className="document-section inner-content-section"><div className="container inner-section-heading"><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div></section>}
+    {page.slug==="services"&&spouting&&<section id="spouting" className="document-section inner-content-section"><div className="container inner-section-media-layout"><div><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div><div className="inner-section-visual"><Photo image={innerSectionImage("services","spouting")}/></div></div></section>}
     {page.slug==="gallery"&&<div className="container source-concept-notice"><p>The images on this page are illustrative concepts. No verified Chatfield project photographs are currently published here.</p></div>}
-    {page.slug==="contact-us"&&<section className="document-section" id="privacy"><div className="container source-section-copy"><h2>Privacy and this enquiry form.</h2>{retainedPages.find(page=>page.slug==="contact-us")?.topics[0].paragraphs.map(text=><p key={text}>{text}</p>)}<PhotoCredits/></div></section>}
+    {page.slug==="contact-us"&&<section className="document-section" id="privacy"><div className="container inner-section-media-layout"><div className="source-section-copy"><h2>Privacy and this enquiry form.</h2>{retainedPages.find(page=>page.slug==="contact-us")?.topics[0].paragraphs.map(text=><p key={text}>{text}</p>)}<PhotoCredits/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us","privacy")}/></div></div></section>}
     <nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ButtonLink href={quoteHref}>Get a Quote</ButtonLink></nav>
     <div className="inner-footer-waterline" aria-hidden="true"><WaterFlow idPrefix={`document-footer-${page.slug}`}/><FooterTap/></div>
   </>;

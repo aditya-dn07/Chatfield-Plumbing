@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/links";
@@ -67,16 +68,16 @@ function ProcessStepIcon({ index }: { index: number }) {
   return <svg className="process-step-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d={paths[index % paths.length]}/></svg>;
 }
 
-export function DocumentProcess({ content, enhanced = false }: { content: DocumentContent["process"]; enhanced?: boolean }) {
+export function DocumentProcess({ content, enhanced = false, visual }: { content: DocumentContent["process"]; enhanced?: boolean; visual?: ReactNode }) {
   return <section className="document-process document-section" aria-label={content.heading}><div className="container document-process-layout">
     <div className="document-process-intro"><DocumentHeading content={content} />
-      <svg className="process-pipe-illustration" viewBox="0 0 280 160" fill="none" aria-hidden="true" focusable="false">
+      {visual ?? <svg className="process-pipe-illustration" viewBox="0 0 280 160" fill="none" aria-hidden="true" focusable="false">
         <path d="M20 94h115a28 28 0 0 0 28-28V48a22 22 0 0 1 22-22h33a22 22 0 0 1 22 22v36" stroke="#87b8df" strokeWidth="16" />
         <path d="M20 94h115a28 28 0 0 0 28-28V48a22 22 0 0 1 22-22h33a22 22 0 0 1 22 22v36" stroke="#e7f3fc" strokeWidth="10" />
         <g stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M41 84v20m8-20v20M128 84v20m8-20v20M230 79h20v8h-20zM78 84V66m-15 0h30m-15-6v12" /><circle cx="78" cy="66" r="4" fill="currentColor" />
         <path d="M240 103c-4 6-9 12-9 18a9 9 0 0 0 18 0c0-6-5-12-9-18Z" fill="#d9efff" />
         <path d="M106 121c1 9-9 11-9 20a9 9 0 0 0 17 3c4-8-2-13-4-16 0 5-3 6-4 8 2-6 1-11 0-15Z" fill="#e7f3fc" /></g>
-      </svg>
+      </svg>}
     </div>
     <ol className="document-process-list">{content.steps.map((step, index) => <li key={step.title}>
       <span className="document-step" aria-hidden="true">{enhanced ? <ProcessStepIcon index={index}/> : <SectionEmblem label={index === 0 ? "Common Questions" : index === 1 ? "Get Started" : "Local Specialists"} />}</span><div className="document-step-copy"><span className="document-step-number" aria-hidden="true">0{index + 1}</span><h3>{step.title}</h3><p>{step.description}</p></div>
@@ -106,9 +107,9 @@ export function DocumentAreas({ content }: { content: DocumentContent["areas"] }
   </div></section>;
 }
 
-export function DocumentFAQ({ content }: { content: DocumentContent["faq"] }) {
+export function DocumentFAQ({ content, visual }: { content: DocumentContent["faq"]; visual?: ReactNode }) {
   return <section className="document-faq document-section" id="faqs" aria-label={content.heading}><WaterRibbon /><Bubbles /><Bubbles className="water-bubbles--left" /><div className="container">
-    <DocumentHeading content={content} centered />
+    {visual ? <div className="inner-faq-heading"><DocumentHeading content={content}/>{visual}</div> : <DocumentHeading content={content} centered />}
     <div className="document-faq-list">{content.items.map((item) => <details name="homepage-common-questions" className="document-faq-item" key={item.question}>
       <summary><h3>{item.question}</h3><Chevron /></summary><div className="document-faq-answer"><p>{item.answer}</p></div>
     </details>)}</div>

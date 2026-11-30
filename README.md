@@ -1,5 +1,8 @@
 # Chatfield Plumbing & Gas — Website Redesign
 
+**Latest section-image update (30 November 2026):** all 37 inner pages now have topic-matched photos in all 301 DOCX sections plus the retained spouting/privacy sections (303 placements). As explicitly clarified, photos may be reused on other pages but never repeat within one page, including its hero. Source-file hash audit passes. Five new conceptual assets cover spouting, privacy, gas connections, fireplace planning and LPG connections; existing relevant images cover the other subjects. Homepage main HTML and full-page screenshots remain identical at 390/1440px. Build, all-page content/link/responsive checks, final targeted image checks and controls pass. No deployment or Phase 5.
+
+
 **Latest inner-page refresh, 30 November 2026:** all 37 inner pages now match Home's spacing and visual language, with full-width section introductions, open icon rows, balanced supporting photos, outlined horizontal desktop processes and consistent CTAs. Homepage is unchanged: before/after desktop/mobile main HTML and full-page PNG hashes are identical. All source copy/URLs remain. Lint/types/build, 114 page/viewport checks, 4,907 internal links/four real 404s and ten additional layout/control checks pass. Evidence: `.cache/qa/inner-refresh-verification.json`, `inner-refresh-controls.json`, `home-unchanged-proof.json`. Local only, before Phase 5.
 
 

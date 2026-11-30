@@ -1,5 +1,12 @@
 # Website Audit and Content Migration
 
+## Section-image mapping and repetition clarification — 30 November 2026
+
+User explicitly chose “Har page ke andar repeat na ho”: the same relevant visual may be reused across different pages, but not twice within one page, including its hero. All 301 inner DOCX sections plus retained spouting/privacy now have dedicated entries in `src/lib/content/inner-section-images.json` (303 placements). The mapping records semantic subject, role, alt, dimensions and conceptual provenance. Hash checking removed identical files under different filenames. Every page passes source/file uniqueness.
+
+Five new conceptual originals/prompts are archived in `references/full-page-images/`; WebP delivery is in `public/images/pages/` for spouting, enquiry privacy, gas-connection detail, fireplace planning and LPG connection detail. Existing generated concepts are reused where appropriate. The Gallery/Contact honesty and attribution disclosures remain. No illustration is claimed as real Chatfield work, staff or premises; no compliance claim is inferred from generated pipework. All substantive copy/URLs remain, and the exact Home desktop/mobile baseline is unchanged.
+
+
 ## Inner-page design alignment with homepage protected — 30 November 2026
 
 The user authorises presentation/spacing changes across all 37 inner pages and explicitly prohibits changes to Home. Inner content is now grouped into balanced heading/copy, contextual icon rows and occasional supporting photo compositions. No document data, business copy, subject, price/contact detail, route or metadata was altered. All substantive source paragraphs are present in the rendered 38-page crawl at three widths (zero missing). The four retained unknown-route probes still return real 404s; 4,907 links/fragments resolve. Legacy service anchors and full menu inventory remain.

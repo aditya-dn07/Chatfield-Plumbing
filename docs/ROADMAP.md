@@ -1,5 +1,8 @@
 # Implementation, Testing and Deployment Roadmap
 
+**Latest inner-section images (30 November 2026):** completed all 303 inner section photo placements, with user-confirmed per-page non-repetition and all hero/section sources/file hashes unique within each of 37 pages. Five built-in ImageGen assets supplement existing relevant imagery. Build/lint/types, 114 broad responsive/content cases, 4,907 links/four 404s and inner controls pass; sixteen final targeted image cases and all-page static hash audit pass after specialised refinements. Home's final main HTML/full PNG match baseline at 390/1440px. Evidence: `.cache/qa/inner-section-image-*.json`. Local only; no Phase 5 or deployment.
+
+
 ## All 37 inner pages refreshed; homepage unchanged — 30 November 2026
 
 Completed the latest inner-only request: consistent spacing, contextual icon topic rows, balanced supporting conceptual photographs, compact explanatory sections and Home-style outlined desktop process steps. The empty heading-side column pattern has been removed from every inner content page. Source copy, all 38 routes, service anchors, original branding, form semantics and phase limits remain.

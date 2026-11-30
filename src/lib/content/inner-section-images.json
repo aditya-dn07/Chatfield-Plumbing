@@ -1,0 +1,3712 @@
+{
+  "residential-plumbing": {
+    "experienced-plumbers-for-homes-and-rental-properties": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "plumbing-repairs-installations-across-wellington": {
+      "image": {
+        "src": "/images/pages/tap-sink-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a chrome kitchen sink mixer and an adjustable spanner laid on a folded blue cloth beside the sink, a single droplet at the spout",
+        "sourceUrl": "references/full-page-images/tap-sink-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "tap-sink-repairs",
+      "role": "service-detail"
+    },
+    "signs-of-a-plumbing-leak-or-drainage-problem": {
+      "image": {
+        "src": "/images/pages/leaks-pipes-water-mains.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a domestic brass water meter connection and water supply pipe beside a garden path, a small wet patch nearby, no labels",
+        "sourceUrl": "references/full-page-images/leaks-pipes-water-mains.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "leaks-pipes-water-mains",
+      "role": "service-detail"
+    },
+    "when-to-repair-or-replace-older-pipes": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "our-plumbing-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "plumbing-call-out-charges-and-project-quotes": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "plumbing-faqs-about-repairs-rentals-and-renovations": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-plumbing-repairs-or-installation": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "drainlaying-drainage": {
+    "experienced-drainlayers-for-existing-homes-and-new-builds": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "residential-drainage-in-wellington-for-repairs-and-new-installations": {
+      "image": {
+        "src": "/images/pages/leaks-pipes-water-mains.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a domestic brass water meter connection and water supply pipe beside a garden path, a small wet patch nearby, no labels",
+        "sourceUrl": "references/full-page-images/leaks-pipes-water-mains.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "leaks-pipes-water-mains",
+      "role": "service-detail"
+    },
+    "signs-of-a-blocked-or-damaged-drain": {
+      "image": {
+        "src": "/images/pages/dux-quest-pipe-replacement.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative an accessible open utility wall with older dark plastic water pipes beside a neatly prepared replacement pipe run, neutral fittings, no branding, no product identification claim",
+        "sourceUrl": "references/full-page-images/dux-quest-pipe-replacement.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "dux-quest-pipe-replacement",
+      "role": "service-detail"
+    },
+    "when-to-clear-repair-or-replace-a-drain": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "service-detail"
+    },
+    "our-drainlaying-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-quote-drain-repairs-and-new-drainlaying": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-blocked-drains-stormwater-and-new-builds": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-drainlaying-drainage-in-wellington": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "leaks-pipes-water-mains": {
+    "local-plumbers-for-leaks-and-water-supply-faults": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "water-leak-repair-services-in-wellington-for-homes-and-rentals": {
+      "image": {
+        "src": "/images/pages/drainlaying-drainage.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy shallow domestic garden drainage trench with a single underground wastewater pipe and a separate surface stormwater grate, no people, no machinery",
+        "sourceUrl": "references/full-page-images/drainlaying-drainage.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "drainlaying-drainage",
+      "role": "service-detail"
+    },
+    "signs-of-a-leak-inside-or-outside-your-home": {
+      "image": {
+        "src": "/images/pages/dux-quest-pipe-replacement.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative an accessible open utility wall with older dark plastic water pipes beside a neatly prepared replacement pipe run, neutral fittings, no branding, no product identification claim",
+        "sourceUrl": "references/full-page-images/dux-quest-pipe-replacement.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "dux-quest-pipe-replacement",
+      "role": "service-detail"
+    },
+    "when-a-pipe-needs-repair-or-replacement": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "service-detail"
+    },
+    "our-leak-repair-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "call-out-charges-and-quotes-for-water-main-replacement": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-hidden-leaks-and-private-water-mains": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-leak-repairs-or-a-new-water-main": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "dux-quest-pipe-replacement": {
+    "local-plumbers-for-older-dux-quest-pipework": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "dux-quest-pipe-replacement-in-wellington": {
+      "image": {
+        "src": "/images/pages/drainlaying-drainage.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy shallow domestic garden drainage trench with a single underground wastewater pipe and a separate surface stormwater grate, no people, no machinery",
+        "sourceUrl": "references/full-page-images/drainlaying-drainage.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "drainlaying-drainage",
+      "role": "service-detail"
+    },
+    "when-older-pipes-merit-a-closer-look": {
+      "image": {
+        "src": "/images/pages/leaks-pipes-water-mains.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a domestic brass water meter connection and water supply pipe beside a garden path, a small wet patch nearby, no labels",
+        "sourceUrl": "references/full-page-images/leaks-pipes-water-mains.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "leaks-pipes-water-mains",
+      "role": "service-detail"
+    },
+    "when-to-replace-one-run-or-repipe-more-of-the-house": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "service-detail"
+    },
+    "our-pipe-replacement-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "what-affects-the-cost-of-replacing-dux-quest-pipes": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-identifying-and-replacing-dux-quest-pipes": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "request-a-quote-for-older-pipe-replacement": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "tap-sink-repairs": {
+    "local-plumbers-for-kitchen-bathroom-and-laundry-fixtures": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "tap-repairs-in-wellington-for-kitchens-bathrooms-and-laundries": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "service-detail"
+    },
+    "signs-your-tap-or-sink-needs-repair": {
+      "image": {
+        "src": "/images/pages/leaks-pipes-water-mains.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a domestic brass water meter connection and water supply pipe beside a garden path, a small wet patch nearby, no labels",
+        "sourceUrl": "references/full-page-images/leaks-pipes-water-mains.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "leaks-pipes-water-mains",
+      "role": "service-detail"
+    },
+    "when-to-repair-a-tap-or-replace-the-fitting": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "our-tap-and-sink-repair-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "call-out-charges-for-tap-and-sink-repairs": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-dripping-taps-and-leaking-sinks": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-tap-or-sink-repairs": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "shower-bath-repairs": {
+    "local-plumbers-for-leaking-showers-and-baths": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "shower-repairs-in-wellington-for-leaks-and-faulty-fittings": {
+      "image": {
+        "src": "/images/pages/bathroom-renovations.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative modest contemporary bathroom with basin bath and shower",
+        "sourceUrl": "references/full-page-images/bathroom-renovations.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "bathroom-renovations",
+      "role": "service-detail"
+    },
+    "signs-a-shower-or-bath-leak-needs-checking": {
+      "image": {
+        "src": "/images/pages/toilet-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean domestic white toilet cistern with its lid safely resting beside it, clearly visible ordinary fill and flush components, soft daylight",
+        "sourceUrl": "references/full-page-images/toilet-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "toilet-repairs",
+      "role": "service-detail"
+    },
+    "when-resealing-will-help-and-when-to-check-the-pipework": {
+      "image": {
+        "src": "/images/pages/tap-sink-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a chrome kitchen sink mixer and an adjustable spanner laid on a folded blue cloth beside the sink, a single droplet at the spout",
+        "sourceUrl": "references/full-page-images/tap-sink-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "tap-sink-repairs",
+      "role": "service-detail"
+    },
+    "our-shower-and-bath-repair-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "call-out-charges-for-shower-and-bath-repairs": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-shower-leaks-bath-wastes-and-resealing": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-a-shower-or-bath-leak": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "toilet-repairs": {
+    "local-plumbers-for-toilet-and-cistern-faults": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "toilet-repairs-in-wellington-for-leaks-and-flushing-problems": {
+      "image": {
+        "src": "/images/pages/bathroom-renovations.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative modest contemporary bathroom with basin bath and shower",
+        "sourceUrl": "references/full-page-images/bathroom-renovations.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "bathroom-renovations",
+      "role": "service-detail"
+    },
+    "signs-of-a-faulty-toilet-or-cistern": {
+      "image": {
+        "src": "/images/pages/shower-bath-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative detail of a modest white bathtub, chrome bath waste and shower mixer, clean pale bathroom tiles and a folded blue towel",
+        "sourceUrl": "references/full-page-images/shower-bath-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "shower-bath-repairs",
+      "role": "service-detail"
+    },
+    "when-to-repair-the-cistern-or-replace-the-toilet": {
+      "image": {
+        "src": "/images/pages/tap-sink-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a chrome kitchen sink mixer and an adjustable spanner laid on a folded blue cloth beside the sink, a single droplet at the spout",
+        "sourceUrl": "references/full-page-images/tap-sink-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "tap-sink-repairs",
+      "role": "service-detail"
+    },
+    "our-toilet-repair-process-from-enquiry-to-completion": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "call-out-charges-for-toilet-repairs": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-running-toilets-leaks-and-replacement": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-a-toilet-or-cistern-repair": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "bathroom-renovations": {
+    "bathroom-plumbing-coordinated-with-your-builder": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "plumbing-work-for-wellington-bathroom-renovations": {
+      "image": {
+        "src": "/images/pages/shower-bath-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative detail of a modest white bathtub, chrome bath waste and shower mixer, clean pale bathroom tiles and a folded blue towel",
+        "sourceUrl": "references/full-page-images/shower-bath-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "shower-bath-repairs",
+      "role": "service-detail"
+    },
+    "what-to-check-before-ordering-bathroom-fixtures": {
+      "image": {
+        "src": "/images/pages/toilet-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean domestic white toilet cistern with its lid safely resting beside it, clearly visible ordinary fill and flush components, soft daylight",
+        "sourceUrl": "references/full-page-images/toilet-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "toilet-repairs",
+      "role": "service-detail"
+    },
+    "when-to-retain-or-move-bathroom-pipework": {
+      "image": {
+        "src": "/images/pages/tap-sink-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a chrome kitchen sink mixer and an adjustable spanner laid on a folded blue cloth beside the sink, a single droplet at the spout",
+        "sourceUrl": "references/full-page-images/tap-sink-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "tap-sink-repairs",
+      "role": "service-detail"
+    },
+    "our-bathroom-plumbing-process-from-plans-to-fit-off": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-quote-bathroom-renovation-plumbing": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "what-to-ask-before-renovating-your-bathroom": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-your-bathroom-plumbing": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "kitchen-renovation-plumbing": {
+    "kitchen-plumbing-that-fits-your-renovation-schedule": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "kitchen-plumbing-from-disconnection-to-fit-off": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "service-detail"
+    },
+    "what-to-check-before-the-cabinets-go-in": {
+      "image": {
+        "src": "/images/pages/tap-sink-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a chrome kitchen sink mixer and an adjustable spanner laid on a folded blue cloth beside the sink, a single droplet at the spout",
+        "sourceUrl": "references/full-page-images/tap-sink-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "tap-sink-repairs",
+      "role": "service-detail"
+    },
+    "when-a-new-layout-needs-new-pipework": {
+      "image": {
+        "src": "/images/pages/leaks-pipes-water-mains.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a domestic brass water meter connection and water supply pipe beside a garden path, a small wet patch nearby, no labels",
+        "sourceUrl": "references/full-page-images/leaks-pipes-water-mains.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "leaks-pipes-water-mains",
+      "role": "service-detail"
+    },
+    "our-kitchen-plumbing-process-from-removal-to-fit-off": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "what-affects-the-cost-of-kitchen-renovation-plumbing": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-kitchen-disconnection-and-final-fit-off": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-kitchen-plumbing": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "water-quality-filters": {
+    "help-choosing-a-filter-for-your-water-supply": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "water-quality-and-filters-in-wellington": {
+      "image": {
+        "src": "/images/pages/water-filter-installation.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a professionally arranged compact under-sink drinking-water filter housing with coherent inlet and outlet tubes, kitchen cabinet open, small drinking-water tap above",
+        "sourceUrl": "references/full-page-images/water-filter-installation.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-filter-installation",
+      "role": "service-detail"
+    },
+    "what-to-check-before-selecting-a-filter": {
+      "image": {
+        "src": "/images/pages/water-filter-servicing-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a replaceable household water-filter cartridge beside its opened filter housing and a filter wrench on a clean utility bench, no text",
+        "sourceUrl": "references/full-page-images/water-filter-servicing-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-filter-servicing-repairs",
+      "role": "service-detail"
+    },
+    "choosing-between-under-bench-and-whole-house-filtration": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "service-detail"
+    },
+    "our-water-filtration-process-from-selection-to-installation": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "what-affects-the-cost-of-a-home-filtration-system": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-filter-types-and-cartridge-changes": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-home-water-filtration": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "water-filter-installation": {
+    "filter-installation-with-room-for-future-servicing": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "installing-under-bench-whole-house-and-tank-water-filters": {
+      "image": {
+        "src": "/images/pages/water-filter-servicing-repairs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a replaceable household water-filter cartridge beside its opened filter housing and a filter wrench on a clean utility bench, no text",
+        "sourceUrl": "references/full-page-images/water-filter-servicing-repairs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-filter-servicing-repairs",
+      "role": "service-detail"
+    },
+    "what-to-check-before-buying-a-water-filter": {
+      "image": {
+        "src": "/images/pages/water-quality-filters.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clear glass of drinking water beside a chrome kitchen mixer and an understated under-bench filter housing visible through an open cabinet",
+        "sourceUrl": "references/full-page-images/water-quality-filters.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-quality-filters",
+      "role": "service-detail"
+    },
+    "where-to-install-a-filter-and-how-to-keep-it-accessible": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "service-detail"
+    },
+    "our-filter-installation-process-from-product-check-to-fit-off": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-a-water-filter-installation": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-fitting-and-accessing-your-filter": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-your-filter-installation": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "water-filter-servicing-repairs": {
+    "care-for-under-bench-and-whole-house-filters": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "water-filter-repairs-in-wellington-for-leaks-and-poor-flow": {
+      "image": {
+        "src": "/images/pages/water-filter-installation.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a professionally arranged compact under-sink drinking-water filter housing with coherent inlet and outlet tubes, kitchen cabinet open, small drinking-water tap above",
+        "sourceUrl": "references/full-page-images/water-filter-installation.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-filter-installation",
+      "role": "service-detail"
+    },
+    "signs-your-water-filter-needs-attention": {
+      "image": {
+        "src": "/images/pages/water-quality-filters.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clear glass of drinking water beside a chrome kitchen mixer and an understated under-bench filter housing visible through an open cabinet",
+        "sourceUrl": "references/full-page-images/water-quality-filters.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "water-quality-filters",
+      "role": "service-detail"
+    },
+    "when-to-change-a-cartridge-or-repair-the-housing": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "service-detail"
+    },
+    "our-filter-servicing-process-from-model-check-to-repair": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "what-affects-the-cost-of-filter-servicing-and-repairs": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-cartridges-leaks-and-slow-flow": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "book-a-filter-service-or-request-a-repair-quote": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "new-builds": {
+    "plumbing-planned-around-your-builder-s-programme": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "plumbing-for-new-builds-in-wellington-from-slab-to-fit-off": {
+      "image": {
+        "src": "/images/pages/kitchen-renovation-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a home kitchen being fitted with a new sink, lower cabinet doors open to show simple tidy water and waste connections, no people",
+        "sourceUrl": "references/full-page-images/kitchen-renovation-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "kitchen-renovation-plumbing",
+      "role": "service-detail"
+    },
+    "what-to-check-before-the-slab-and-walls-are-closed": {
+      "image": {
+        "src": "/images/pages/light-commercial-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small workplace washroom with two simple white basins and chrome taps, clean practical materials, tool bag safely resting away from the fixtures, no people",
+        "sourceUrl": "references/full-page-images/light-commercial-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "light-commercial-maintenance",
+      "role": "service-detail"
+    },
+    "which-plumbing-decisions-need-to-be-made-at-each-stage": {
+      "image": {
+        "src": "/images/pages/dux-quest-pipe-replacement.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative an accessible open utility wall with older dark plastic water pipes beside a neatly prepared replacement pipe run, neutral fittings, no branding, no product identification claim",
+        "sourceUrl": "references/full-page-images/dux-quest-pipe-replacement.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "dux-quest-pipe-replacement",
+      "role": "service-detail"
+    },
+    "our-new-build-plumbing-process-from-plans-to-fit-off": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-quote-plumbing-for-a-new-home": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-plans-pipework-and-final-fit-off": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-plumbing-quote-for-your-new-build": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "commercial": {
+    "plumbing-for-small-workplaces-planned-around-access": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "commercial-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/light-commercial-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small workplace washroom with two simple white basins and chrome taps, clean practical materials, tool bag safely resting away from the fixtures, no people",
+        "sourceUrl": "references/full-page-images/light-commercial-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "light-commercial-maintenance",
+      "role": "service-detail"
+    },
+    "when-to-book-a-check-or-plan-a-visit": {
+      "image": {
+        "src": "/images/pages/kitchen-renovation-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a home kitchen being fitted with a new sink, lower cabinet doors open to show simple tidy water and waste connections, no people",
+        "sourceUrl": "references/full-page-images/kitchen-renovation-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "kitchen-renovation-plumbing",
+      "role": "service-detail"
+    },
+    "what-to-prioritise-before-booking-the-work": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "our-process-for-commercial-maintenance-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-light-commercial-plumbing": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-light-commercial-plumbing": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "questions"
+    },
+    "get-a-quote-for-light-commercial-plumbing": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "hot-water": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "hot-water-systems-in-wellington": {
+      "image": {
+        "src": "/images/pages/electric-hot-water-cylinders.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a plain white electric hot-water storage cylinder in an accessible home laundry cupboard, insulated copper connections and clean surroundings, no exposed wiring",
+        "sourceUrl": "references/full-page-images/electric-hot-water-cylinders.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "electric-hot-water-cylinders",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/hot-water-repairs-replacements.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a domestic hot-water cylinder valve and connection in close focus, adjustable wrench and blue cloth resting safely nearby, no water spilling or exposed wires",
+        "sourceUrl": "references/full-page-images/hot-water-repairs-replacements.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water-repairs-replacements",
+      "role": "service-detail"
+    },
+    "when-to-repair-replace-or-change-the-system": {
+      "image": {
+        "src": "/images/pages/gas-storage-water-heaters.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a generic domestic outdoor gas storage water heater with closed casing and tidy water connections, neutral house wall, daylight, no flames",
+        "sourceUrl": "references/full-page-images/gas-storage-water-heaters.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-storage-water-heaters",
+      "role": "service-detail"
+    },
+    "our-process-for-hot-water-overview": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-hot-water-overview": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-hot-water-overview": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-hot-water-overview": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "heat-pump-hot-water": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "heat-pump-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/hot-water.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat domestic utility cupboard with a plain unbranded white hot-water storage cylinder and tidy insulated water connections, no electrical internals",
+        "sourceUrl": "references/full-page-images/hot-water.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/electric-hot-water-cylinders.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a plain white electric hot-water storage cylinder in an accessible home laundry cupboard, insulated copper connections and clean surroundings, no exposed wiring",
+        "sourceUrl": "references/full-page-images/electric-hot-water-cylinders.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "electric-hot-water-cylinders",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/hot-water-repairs-replacements.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a domestic hot-water cylinder valve and connection in close focus, adjustable wrench and blue cloth resting safely nearby, no water spilling or exposed wires",
+        "sourceUrl": "references/full-page-images/hot-water-repairs-replacements.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water-repairs-replacements",
+      "role": "service-detail"
+    },
+    "our-process-for-heat-pump-hot-water-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-heat-pump-hot-water": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-heat-pump-hot-water": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-heat-pump-hot-water": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "continuous-flow-hot-water": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "continuous-flow-hot-water-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/gasfitting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean residential utility area with neat copper gas supply connections and accessible shut-off valve beside a closed unbranded appliance, no exposed flame or people",
+        "sourceUrl": "references/full-page-images/gasfitting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gasfitting",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/hot-water-repairs-replacements.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a domestic hot-water cylinder valve and connection in close focus, adjustable wrench and blue cloth resting safely nearby, no water spilling or exposed wires",
+        "sourceUrl": "references/full-page-images/hot-water-repairs-replacements.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water-repairs-replacements",
+      "role": "service-detail"
+    },
+    "our-process-for-continuous-flow-hot-water-system-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-continuous-flow-hot-water": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-continuous-flow-hot-water": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-continuous-flow-hot-water": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "electric-hot-water-cylinders": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "hot-water-cylinders-in-wellington": {
+      "image": {
+        "src": "/images/pages/hot-water.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat domestic utility cupboard with a plain unbranded white hot-water storage cylinder and tidy insulated water connections, no electrical internals",
+        "sourceUrl": "references/full-page-images/hot-water.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/hot-water-repairs-replacements.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a domestic hot-water cylinder valve and connection in close focus, adjustable wrench and blue cloth resting safely nearby, no water spilling or exposed wires",
+        "sourceUrl": "references/full-page-images/hot-water-repairs-replacements.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water-repairs-replacements",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/new-builds.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative timber-framed build pipework",
+        "sourceUrl": "references/full-page-images/new-builds.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "new-builds",
+      "role": "service-detail"
+    },
+    "our-process-for-hot-water-cylinder-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-electric-hot-water-cylinders": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-electric-hot-water-cylinders": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-electric-hot-water-cylinders": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-storage-water-heaters": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-storage-water-heaters-in-wellington": {
+      "image": {
+        "src": "/images/pages/hot-water.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat domestic utility cupboard with a plain unbranded white hot-water storage cylinder and tidy insulated water connections, no electrical internals",
+        "sourceUrl": "references/full-page-images/hot-water.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/electric-hot-water-cylinders.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a plain white electric hot-water storage cylinder in an accessible home laundry cupboard, insulated copper connections and clean surroundings, no exposed wiring",
+        "sourceUrl": "references/full-page-images/electric-hot-water-cylinders.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "electric-hot-water-cylinders",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/hot-water-repairs-replacements.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a domestic hot-water cylinder valve and connection in close focus, adjustable wrench and blue cloth resting safely nearby, no water spilling or exposed wires",
+        "sourceUrl": "references/full-page-images/hot-water-repairs-replacements.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water-repairs-replacements",
+      "role": "service-detail"
+    },
+    "our-process-for-gas-storage-water-heater-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-storage-water-heaters": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-storage-water-heaters": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-storage-water-heaters": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "hot-water-repairs-replacements": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "hot-water-cylinder-repairs-in-wellington": {
+      "image": {
+        "src": "/images/pages/hot-water.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat domestic utility cupboard with a plain unbranded white hot-water storage cylinder and tidy insulated water connections, no electrical internals",
+        "sourceUrl": "references/full-page-images/hot-water.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water",
+      "role": "service-detail"
+    },
+    "when-to-get-the-system-checked": {
+      "image": {
+        "src": "/images/pages/electric-hot-water-cylinders.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a plain white electric hot-water storage cylinder in an accessible home laundry cupboard, insulated copper connections and clean surroundings, no exposed wiring",
+        "sourceUrl": "references/full-page-images/electric-hot-water-cylinders.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "electric-hot-water-cylinders",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/gas-storage-water-heaters.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a generic domestic outdoor gas storage water heater with closed casing and tidy water connections, neutral house wall, daylight, no flames",
+        "sourceUrl": "references/full-page-images/gas-storage-water-heaters.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-storage-water-heaters",
+      "role": "service-detail"
+    },
+    "our-process-for-hot-water-cylinder-replacement-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-hot-water-repairs-replacements": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-hot-water-repairs-replacements": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-hot-water-repairs-replacements": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gasfitting": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "residential-and-commercial-gas-fitting-in-wellington": {
+      "image": {
+        "src": "/images/pages/gas-appliance-installation.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a new unbranded gas hob seated in a pale kitchen benchtop, its knobs off, installation tools resting on a protective blue cloth nearby",
+        "sourceUrl": "references/full-page-images/gas-appliance-installation.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-appliance-installation",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/services/gas-concept.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas plumbing service illustration",
+        "sourceUrl": "references/generated-service-images/gas-concept.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "concept-gas",
+      "role": "service-detail"
+    },
+    "our-process-for-residential-light-commercial-gas-fitting": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-residential-light-commercial-gas-fitting": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-residential-light-commercial-gas-fitting": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-residential-light-commercial-gas-fitting": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-appliance-installation": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-appliance-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/gasfitting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean residential utility area with neat copper gas supply connections and accessible shut-off valve beside a closed unbranded appliance, no exposed flame or people",
+        "sourceUrl": "references/full-page-images/gasfitting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gasfitting",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/services/gas-concept.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas plumbing service illustration",
+        "sourceUrl": "references/generated-service-images/gas-concept.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "concept-gas",
+      "role": "service-detail"
+    },
+    "how-we-plan-gas-appliance-installation-and-referrals-for-gas-appliance-servicing-in-wellin": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-appliance-installation": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-appliance-installation": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-appliance-installation": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "lpg-gas-bottle-installation": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "lpg-gas-bottle-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/lpg-connection-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual lpg connection detail service illustration",
+        "sourceUrl": "references/full-page-images/lpg-connection-detail.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "lpg-connection-detail",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/gas-connection-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas connection detail service illustration",
+        "sourceUrl": "references/full-page-images/gas-connection-detail.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-connection-detail",
+      "role": "service-detail"
+    },
+    "our-process-for-lpg-gas-bottle-installation": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-lpg-gas-bottle-installation": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-lpg-gas-bottle-installation": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-lpg-gas-bottle-installation": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-safety-certification": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-safety-certificate-in-wellington": {
+      "image": {
+        "src": "/images/pages/gasfitting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean residential utility area with neat copper gas supply connections and accessible shut-off valve beside a closed unbranded appliance, no exposed flame or people",
+        "sourceUrl": "references/full-page-images/gasfitting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gasfitting",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-appliance-installation.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a new unbranded gas hob seated in a pale kitchen benchtop, its knobs off, installation tools resting on a protective blue cloth nearby",
+        "sourceUrl": "references/full-page-images/gas-appliance-installation.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-appliance-installation",
+      "role": "service-detail"
+    },
+    "what-to-have-ready-for-a-gas-safety-check": {
+      "image": {
+        "src": "/images/services/gas-concept.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas plumbing service illustration",
+        "sourceUrl": "references/generated-service-images/gas-concept.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "concept-gas",
+      "role": "service-detail"
+    },
+    "our-process-for-gas-safety-certification": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-safety-certification": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-safety-certification": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-safety-certification": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-fireplaces": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-fireplace-in-wellington": {
+      "image": {
+        "src": "/images/pages/fireplace-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual fireplace detail service illustration",
+        "sourceUrl": "references/full-page-images/fireplace-detail.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "fireplace-detail",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-connection-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas connection detail service illustration",
+        "sourceUrl": "references/full-page-images/gas-connection-detail.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-connection-detail",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "our-process-for-gas-fireplace-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-fireplaces": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-fireplaces": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-fireplaces": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-space-heaters": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-space-heaters-in-wellington": {
+      "image": {
+        "src": "/images/pages/gas-connection-detail.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual gas connection detail service illustration",
+        "sourceUrl": "references/full-page-images/gas-connection-detail.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-connection-detail",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/enquiry-privacy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual enquiry privacy service illustration",
+        "sourceUrl": "references/full-page-images/enquiry-privacy.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "enquiry-privacy",
+      "role": "service-detail"
+    },
+    "our-process-for-gas-space-heater-installation-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-space-heaters": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-space-heaters": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-space-heaters": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "gas-cooking-appliances": {
+    "gas-work-planned-around-the-property": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "gas-cooking-appliances-in-wellington": {
+      "image": {
+        "src": "/images/pages/gasfitting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean residential utility area with neat copper gas supply connections and accessible shut-off valve beside a closed unbranded appliance, no exposed flame or people",
+        "sourceUrl": "references/full-page-images/gasfitting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gasfitting",
+      "role": "service-detail"
+    },
+    "when-to-contact-us-about-the-installation": {
+      "image": {
+        "src": "/images/pages/gas-appliance-installation.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a new unbranded gas hob seated in a pale kitchen benchtop, its knobs off, installation tools resting on a protective blue cloth nearby",
+        "sourceUrl": "references/full-page-images/gas-appliance-installation.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-appliance-installation",
+      "role": "service-detail"
+    },
+    "what-to-check-before-you-choose-the-work": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "our-process-for-gas-cooking-appliances": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-gas-cooking-appliances": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-gas-cooking-appliances": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "questions"
+    },
+    "get-a-quote-for-gas-cooking-appliances": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "plumbing-maintenance": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "plumbing-repairs-in-wellington": {
+      "image": {
+        "src": "/images/pages/home-plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy home laundry basin and accessible tap connections, a compact tool bag and blue cloth on the bench, a calm everyday maintenance scene",
+        "sourceUrl": "references/full-page-images/home-plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "when-to-book-a-check-or-plan-a-visit": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "service-detail"
+    },
+    "what-to-prioritise-before-booking-the-work": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "our-process-for-plumbing-maintenance-in-wellington": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/light-commercial-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small workplace washroom with two simple white basins and chrome taps, clean practical materials, tool bag safely resting away from the fixtures, no people",
+        "sourceUrl": "references/full-page-images/light-commercial-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "light-commercial-maintenance",
+      "role": "questions"
+    },
+    "get-a-quote-for-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "home-plumbing-maintenance": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "plumbing-maintenance-plans-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "when-to-book-a-check-or-plan-a-visit": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "service-detail"
+    },
+    "what-to-prioritise-before-booking-the-work": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "our-process-for-home-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-home-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-home-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/light-commercial-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small workplace washroom with two simple white basins and chrome taps, clean practical materials, tool bag safely resting away from the fixtures, no people",
+        "sourceUrl": "references/full-page-images/light-commercial-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "light-commercial-maintenance",
+      "role": "questions"
+    },
+    "get-a-quote-for-home-plumbing-maintenance": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "plumbing-landlords-property-managers": {
+    "local-experience-for-residential-plumbing-work": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "rental-property-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/home-plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy home laundry basin and accessible tap connections, a compact tool bag and blue cloth on the bench, a calm everyday maintenance scene",
+        "sourceUrl": "references/full-page-images/home-plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "when-to-book-a-check-or-plan-a-visit": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "what-to-prioritise-before-booking-the-work": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "our-process-for-plumbing-for-landlords-property-managers": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-plumbing-for-landlords-property-managers": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/home-common-problems.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual illustration of a leaking basin waste pipe and water droplets",
+        "sourceUrl": "references/full-page-images/home-common-problems.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-common-problems",
+      "role": "aftercare"
+    },
+    "questions-about-plumbing-for-landlords-property-managers": {
+      "image": {
+        "src": "/images/pages/light-commercial-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small workplace washroom with two simple white basins and chrome taps, clean practical materials, tool bag safely resting away from the fixtures, no people",
+        "sourceUrl": "references/full-page-images/light-commercial-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "light-commercial-maintenance",
+      "role": "questions"
+    },
+    "get-a-quote-for-plumbing-for-landlords-property-managers": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "light-commercial-maintenance": {
+    "plumbing-for-small-workplaces-planned-around-access": {
+      "image": {
+        "src": "/images/pages/about.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "about",
+      "role": "introduction"
+    },
+    "commercial-maintenance-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/commercial.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative small-business kitchenette",
+        "sourceUrl": "references/full-page-images/commercial.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "commercial",
+      "role": "service-detail"
+    },
+    "when-to-book-a-check-or-plan-a-visit": {
+      "image": {
+        "src": "/images/pages/kitchen-renovation-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a home kitchen being fitted with a new sink, lower cabinet doors open to show simple tidy water and waste connections, no people",
+        "sourceUrl": "references/full-page-images/kitchen-renovation-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "kitchen-renovation-plumbing",
+      "role": "service-detail"
+    },
+    "what-to-prioritise-before-booking-the-work": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "our-process-for-light-commercial-maintenance": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "process"
+    },
+    "how-we-price-light-commercial-maintenance": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "pricing"
+    },
+    "why-choose-chatfield-plumbing-in-wellington": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "aftercare"
+    },
+    "questions-about-light-commercial-maintenance": {
+      "image": {
+        "src": "/images/pages/plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative basin waste connection and adjustable wrench",
+        "sourceUrl": "references/full-page-images/plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-maintenance",
+      "role": "questions"
+    },
+    "get-a-quote-for-light-commercial-maintenance": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  },
+  "about": {
+    "from-a-lower-hutt-apprenticeship-to-a-local-plumbing-business": {
+      "image": {
+        "src": "/images/pages/services.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat plumbing workshop still life with a chrome mixer, copper elbow fittings, a compact filter housing and hand tools on a clean pale bench, no collage or text",
+        "sourceUrl": "references/full-page-images/services.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "services",
+      "role": "introduction"
+    },
+    "richard-oversees-and-signs-off-the-team-s-work": {
+      "image": {
+        "src": "/images/pages/gas-safety-certification.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative close view of a closed gas-appliance supply valve and a generic unlabelled professional testing instrument on a clean work surface, no certificates, no numbers or compliance badges",
+        "sourceUrl": "references/full-page-images/gas-safety-certification.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gas-safety-certification",
+      "role": "service-detail"
+    },
+    "repairs-for-existing-homes-and-plumbing-for-new-builds": {
+      "image": {
+        "src": "/images/pages/new-builds.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative timber-framed build pipework",
+        "sourceUrl": "references/full-page-images/new-builds.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "new-builds",
+      "role": "service-detail"
+    },
+    "who-to-contact-after-the-job": {
+      "image": {
+        "src": "/images/pages/home-plumbing-maintenance.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy home laundry basin and accessible tap connections, a compact tool bag and blue cloth on the bench, a calm everyday maintenance scene",
+        "sourceUrl": "references/full-page-images/home-plumbing-maintenance.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "home-plumbing-maintenance",
+      "role": "service-detail"
+    },
+    "talk-to-us-about-your-property": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    }
+  },
+  "contact-us": {
+    "talk-to-the-team": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "introduction"
+    },
+    "tell-us-what-needs-doing": {
+      "image": {
+        "src": "/images/pages/pricing-faqs.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy quotation-planning desk with a blank paper sheet, calculator with no readable digits, tape measure and copper pipe fitting, natural daylight, no currency signs or writing",
+        "sourceUrl": "references/full-page-images/pricing-faqs.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "pricing-faqs",
+      "role": "enquiry"
+    },
+    "booking-for-a-rental-or-a-building-project": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "service-detail"
+    },
+    "privacy": {
+      "image": {
+        "src": "/images/pages/enquiry-privacy.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual closed enquiry folder and blank notebook on a desk",
+        "sourceUrl": "references/full-page-images/enquiry-privacy.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "enquiry-privacy",
+      "role": "privacy"
+    }
+  },
+  "service-areas": {
+    "wellington-city-lower-hutt-and-upper-hutt": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "introduction"
+    },
+    "how-to-check-availability-for-your-property": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    }
+  },
+  "gallery": {
+    "plumbing-projects-around-the-home": {
+      "image": {
+        "src": "/images/pages/bathroom-renovations.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative modest contemporary bathroom with basin bath and shower",
+        "sourceUrl": "references/full-page-images/bathroom-renovations.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "bathroom-renovations",
+      "role": "introduction"
+    },
+    "plumbing-for-a-retail-premises-refurbishment": {
+      "image": {
+        "src": "/images/pages/commercial.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative small-business kitchenette",
+        "sourceUrl": "references/full-page-images/commercial.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "commercial",
+      "role": "service-detail"
+    },
+    "discuss-the-work-you-have-planned": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    }
+  },
+  "services": {
+    "plumbing-repairs-renovations-and-new-builds": {
+      "image": {
+        "src": "/images/pages/drainlaying-drainage.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a tidy shallow domestic garden drainage trench with a single underground wastewater pipe and a separate surface stormwater grate, no people, no machinery",
+        "sourceUrl": "references/full-page-images/drainlaying-drainage.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "drainlaying-drainage",
+      "role": "directory"
+    },
+    "hot-water-systems-repairs-and-replacements": {
+      "image": {
+        "src": "/images/pages/hot-water.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neat domestic utility cupboard with a plain unbranded white hot-water storage cylinder and tidy insulated water connections, no electrical internals",
+        "sourceUrl": "references/full-page-images/hot-water.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "hot-water",
+      "role": "directory"
+    },
+    "gas-appliance-supply-and-certification-services": {
+      "image": {
+        "src": "/images/pages/gasfitting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a clean residential utility area with neat copper gas supply connections and accessible shut-off valve beside a closed unbranded appliance, no exposed flame or people",
+        "sourceUrl": "references/full-page-images/gasfitting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "gasfitting",
+      "role": "directory"
+    },
+    "plumbing-maintenance-for-homes-rentals-and-small-workplaces": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "directory"
+    },
+    "tell-us-what-needs-fixing-or-installing": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "enquiry"
+    },
+    "spouting": {
+      "image": {
+        "src": "/images/pages/spouting.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Conceptual house rain gutter and connected downpipe in light rain",
+        "sourceUrl": "references/full-page-images/spouting.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "spouting",
+      "role": "spouting"
+    }
+  },
+  "pricing-faqs": {
+    "150-minimum-call-out-including-the-first-hour": {
+      "image": {
+        "src": "/images/pages/contact-us.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
+        "sourceUrl": "references/full-page-images/contact-us.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "contact-us",
+      "role": "pricing"
+    },
+    "when-we-price-the-work-separately": {
+      "image": {
+        "src": "/images/pages/plumbing-landlords-property-managers.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a neutral rental-home kitchen sink with keys and a closed blank maintenance notebook on the bench, chrome fittings, natural daylight, no writing",
+        "sourceUrl": "references/full-page-images/plumbing-landlords-property-managers.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "plumbing-landlords-property-managers",
+      "role": "pricing"
+    },
+    "questions-about-charges-parts-and-booking": {
+      "image": {
+        "src": "/images/pages/residential-plumbing.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative home kitchen chrome mixer and sink",
+        "sourceUrl": "references/full-page-images/residential-plumbing.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "residential-plumbing",
+      "role": "questions"
+    },
+    "ask-for-a-price-or-book-a-repair-visit": {
+      "image": {
+        "src": "/images/pages/service-areas.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": "Illustrative a modest residential street with New Zealand-style timber houses and green hills in the distance, a small unbranded blue work van parked safely, conceptual regional service illustration, no claim of a real address",
+        "sourceUrl": "references/full-page-images/service-areas.png",
+        "provenance": "conceptual-service-image"
+      },
+      "subject": "service-areas",
+      "role": "enquiry"
+    }
+  }
+}

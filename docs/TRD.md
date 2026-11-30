@@ -1,5 +1,8 @@
 # Technical Requirements Document
 
+**Inner section media (30 November 2026):** `inner-section-images.json` explicitly maps 303 inner section IDs across 37 pages to typed ContentImage records, including semantic subject/role metadata. `innerSectionImage` fails on missing mappings. Inner-only rendering supplies the mapped image to normal sections, Contact form/privacy, retained spouting and optional ReactNode visual slots in DocumentProcess/DocumentFAQ. Omitting visual preserves Home's exact DOM/output. All photos retain responsive lazy loading, dimensions/alt/provenance and current quality. Manifest/file-hash and rendered DOM audits verify one photo per section and no repeated hero/section source within a page. No client bundle, dependency, source-copy or routing change.
+
+
 **Latest inner-only presentation refresh (30 November 2026):** StandardSection now dispatches nonempty-slug pages to the server-side InnerContentSection layout; Home keeps its existing rendering path. The helper separates leading copy, H3 topic groups and trailing actions without mutating imported blocks, preserves legacy anchors and reuses existing Photo/CopyBlocks. Topic groups use semantic articles with contextual SVG icons; introductory sections reuse archived concept photos. Inner Process opts into existing distinct icons and uses inner-scoped horizontal desktop CSS. Contact and retained spouting copy get inner-specific wrappers. All added styling is `.inner-page` scoped. Data, route/metadata generation, shared chrome and form behavior remain unchanged. Home's HTML/full PNG are identical at two widths; 114 full-page checks plus ten intermediate layout cases and inner control tests pass.
 
 
