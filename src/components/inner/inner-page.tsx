@@ -72,7 +72,7 @@ function Intro({ page }: { page: InnerPageContent }) {
             {page.kind === "maintenance" && <p className="availability-note">Office hours · {business.hours}</p>}
           </div>
           {split && <PagePhoto page={{ ...page, image: introImage }} priority />}
-          {page.kind === "gas" && <div className="gas-intro-mark"><ServiceIcon name="flame" /></div>}
+          {page.kind === "gas" && !split && <div className="gas-intro-mark"><ServiceIcon name="flame" /></div>}
         </div>
       </div>
       <WaterFlow idPrefix={`inner-intro-${page.slug}`} />

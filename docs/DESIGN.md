@@ -1,5 +1,121 @@
 # Design System and UI/UX Specification
 
+## All inner pages aligned with Home; Home locked — 30 November 2026
+
+Updated all 37 inner pages only. Each uses the Home spacing scale (40–56px section padding, 14px label-to-heading gap, 16px introductory-copy gap), existing pale-blue/white surfaces, rounded conceptual photos, blue outline symbols and filled/outline CTAs. Removed the repeated left-heading/right-long-copy layout that left a large empty column. Detail headings and introductions now span the reading area above a two-column grid of open icon/text rows, stacking on phones. Topic icons reflect drainage, hot water, gas, bathroom work, planning, property work, repairs or water systems. Complete source paragraphs/lists/actions remain in order.
+
+Introductory trust/story sections pair source heading/copy with an existing relevant supporting concept image instead of an empty side column. Reused the archived About/workbench, gas safety, hot-water repairs, home-maintenance and services imagery; all remain conceptual, with their original provenance. Short explanatory/pricing/enquiry sections use compact heading/copy layouts rather than stretched columns; lists may share two balanced columns on desktop. The Services directory retains every subject/anchor with icon rows, and Contact retains all form/attribution/privacy content. Gallery remains an explicitly conceptual illustration state, without invented project photos.
+
+Inner Process sections reuse Home's horizontal five-step composition on desktop, distinct symbols and outlined circles; narrower screens retain the readable vertical sequence. FAQs retain native exclusive opening. Contact text/form columns now align and use consistent copy spacing. All new CSS is scoped under `.inner-page`; header/footer, form components, Home sections and assets are untouched by this refresh.
+
+Home protection is verified: main HTML and full-page PNG hashes match exactly before/after at 390px and 1440px (`.cache/qa/home-unchanged-proof.json`). Lint, TypeScript and production build pass. Complete verification covers 38 routes at 320/768/1440px (114 cases), every substantive DOCX paragraph (zero missing), 4,907 internal links/fragments, metadata/JSON-LD/unique IDs and four genuine unknown-route 404s. Ten more 1024/1280px cases verify horizontal process alignment and responsive forms; four FAQ interaction cases, Contact multi-select/no-send validation, attribution disclosure and honest Gallery state pass. No browser errors or form POSTs.
+
+Desktop service details/process and mobile detail captures were visually inspected. Evidence: `.cache/qa/inner-refresh-verification.json`, `inner-refresh-controls.json`, `inner-refresh-desktop-detail.png`, `inner-process-desktop.png` and `full-pages/inner-refresh-*.png`. No new imagery generation, dependency, business claim, URL, integration, deployment or Phase 5 work. Speed was not remeasured.
+
+
+**Latest selected-service display (30 November 2026):** the dropdown trigger now shows selected service names separated by commas, matching the supplied reference, instead of a numeric count. Long lists stay on one line with an ellipsis, while the full text remains in the accessible value and hover title. Blue theme, native checkbox/text toggling, no-Done behavior and local-only validation remain. Production build and eight Home/Contact responsive interaction cases pass; evidence `.cache/qa/service-selected-names-checks.json`.
+
+
+## Local Team points and dropdown text toggling — 30 November 2026
+
+Home's three Local Team points now use open icon/text rows with small blue shield, clock and document symbols, consistent heading/body gaps and subtle horizontal dividers. All three titles/descriptions, introduction, photo and quote action remain. No new claims or business copy were added.
+
+Removed the service dropdown's Done action and exclusive CSS. Selecting or deselecting through the option text/row or checkbox keeps the dropdown open; close via its trigger, outside click, focus movement or Escape. Explicit label/checkbox associations preserve native semantics. Label pointer-down focuses its checkbox before native activation, preventing the page's focusable main container from dismissing the panel before the text click completes. Native Tab/Space controls and multi-value form serialization remain.
+
+Lint/types and production build pass. Eight Home/Contact cases at 320/390/768/1440px verify text-based check/uncheck (including the final Other option), no Done action, persistent multiple selections, keyboard operation, Escape/outside dismissal, valid local review and no POSTs/browser errors. Three Local Team rows render at all Home widths. Desktop team/dropdown screenshots visually inspected; evidence `.cache/qa/team-service-text-checks.json`, `local-team-points-1440.png`, `service-text-toggle-desktop.png`. Local only, before Phase 5.
+
+
+## Multiple services inside the enquiry dropdown — 30 November 2026
+
+The shared Home/Contact service field remains a closed dropdown by default and now offers multiple choices through native checkboxes inside its floating panel. Selecting/deselecting does not close the panel. The field shows the sole selected service or “N services selected”; reopening preserves selections. Done, Escape, moving focus outside and outside clicks close it. Labels remain above the field, and the compact form layout/theme are preserved. The optional default label is now “Services”; Contact keeps its supplied “Service needed” label.
+
+The trigger exposes expanded state, controls/group association, external label, current value and keyboard guidance. Arrow Down opens/focuses the first option; Tab and Space use native checkbox behavior; Escape/Done return focus to the trigger. Panel height is capped with internal scrolling, and a sticky Done action remains visible. No external component library or dependency was added.
+
+Lint/types, ten validation tests and production build pass. Eight browser cases cover Home/Contact at 320/390/768/1440px: multiple serialized values, open-on-selection, persistence, deselection, keyboard operation, outside dismissal, valid local review and clearing stale review state after changes. No form POSTs or browser errors; dropdown stays inside viewport width. Desktop/mobile screenshots visually inspected. Evidence `.cache/qa/service-multi-checks.json`, `service-multi-desktop.png`, `service-multi-mobile.png`. Local only; no delivery/integration/deployment.
+
+
+**Latest hero-label spacing (30 November 2026):** reduced only the four collage badges’ internal padding and icon/text gap for a more compact appearance, including desktop/tablet/mobile variants. Font sizes, wording, image geometry and link destinations remain. Local only.
+
+
+## Four-category hero reference — 30 November 2026
+
+The latest supplied hero image supersedes the carousel with a static, responsive four-photo composition. Existing homepage heading, introduction, three complete trust facts and quote/call actions remain on the left; Plumbing and drainage, Hot water systems, Gasfitting and Property maintenance are all visible together on the right. Native service links have white labels, blue outline icons, organic outer photo corners, white gutters and a restrained blue perimeter curve. Existing pale-blue background and water boundary remain. Desktop trust facts sit in three columns with light separators; tablet/mobile stack copy above the complete collage, with vertical facts on phones. The original supplied header logo is unchanged.
+
+Uses existing conceptual assets `services.webp`, `hot-water.webp`, `gas-cooking-appliances.webp`, and `plumbing-maintenance.webp`; no generated person is presented as actual staff and no new raster assets were needed. The four destinations remain `/services/#plumbing`, `/services/#hot-water`, `/gasfitting/`, `/plumbing-maintenance/`. The first panel's preload matches its responsive image sizes; all four visible images load eagerly with only the first assigned high fetch priority. Metadata imagery remains unchanged. Removed unused carousel code/CSS, archiving its exact component under `references/retired-components/hero-carousel.tsx.txt`.
+
+Lint, types and production build pass. Seven viewport widths (320/390/768/1024/1280/1440/1920px) verify four loaded images/labels, correct destinations, no content overlap or horizontal overflow, one H1 and all 82 substantive DOCX paragraphs. Keyboard activation reaches Gasfitting; browser errors are empty. Desktop/mobile hero captures were visually inspected: `.cache/qa/hero-collage-1440.png`, `hero-collage-390.png`; evidence `.cache/qa/hero-collage-checks.json`. Performance was not remeasured. Local only; no Phase 5 or deployment.
+
+
+## Consistent homepage spacing — 30 November 2026
+
+Applied a shared 40–56px responsive section-padding scale across all eight homepage content sections; the specialist section reserves an additional 24px for its full-width decorative wave. Section labels have a consistent 14px gap before headings, and headings have 16px before introductory copy. Local Team/Common Problems previously had no margin between their heading wrapper and source-copy wrapper; both now follow the same spacing as Services, Service Areas, Why Choose Us and Get Started. Subheadings use consistent paragraph gaps, and list-to-CTA spacing no longer accumulates unnecessary bottom margins.
+
+Removed forced minimum heights from process titles and service labels so short headings do not leave empty space above descriptions. Process descriptions now have a 12px heading gap; heading-to-timeline spacing is 32px and icon-to-copy spacing 20px on wider screens. The horizontal process, outlined circles, distinct icons, supplied copy, current imagery, forms and interactions remain.
+
+Production build and seven viewport checks (320/390/768/1024/1280/1440/1920px) pass. Verified all eight section padding values, label/intro/process gaps, no horizontal overflow/browser errors and all 82 substantive DOCX paragraphs. Desktop Local Team/Process and mobile Common Problems screenshots were visually inspected. Evidence: `.cache/qa/section-spacing-checks.json`, `.cache/qa/spacing-*.png`. Local only; no Phase 5 or deployment.
+
+
+**Latest Process icon preference (30 November 2026):** retained the round process nodes and distinct blue icons, replacing their solid blue fill with a white centre and subtle blue outline. Horizontal layout, connecting pipe, number labels and all step copy remain. This supersedes the filled-node treatment below. Local only.
+
+
+## Homepage problem image, quote balance and enhanced process — 30 November 2026
+
+Common Problems now shows a newly generated leaking basin waste-pipe concept with visible droplets/puddle, replacing the completed-maintenance scene in this homepage section only. It retains the existing rounded photo geometry, responsive WebP delivery and conceptual provenance. Original and exact built-in ImageGen prompt are archived in `references/full-page-images/home-common-problems.png` and `home-common-problems-prompt.json`; the delivered image is `public/images/pages/home-common-problems.webp` (1536×1024). No actual project or staff claim is made.
+
+The quote form pairs Email and Service above the full-width Address row, retains all six external labels and mobile stacking, and slightly reduces field gaps. Desktop Home copy is vertically centred beside the shorter form with a 2.5rem column gap. No business copy, form validation or delivery behaviour changed. Home's five horizontal process steps now have unique conversation, inspection, approval, tools and final-check symbols, solid blue nodes with pale rims, compact number labels and a finer connecting pipe. Source step wording/order remains; inner pages retain their existing process treatment.
+
+Lint/types and production build pass. Seven browser widths from 320 to 1920px show no overflow, the full-width wave remains intact, and all five process headings/descriptions remain in their original responsive order. Checks also verify five distinct SVG paths, the new problem-image URL, six form labels and centred desktop quote columns. Desktop screenshots were visually inspected (`.cache/qa/common-problems-new-1440.png`, `quote-balanced-1440.png`, `process-enhanced-1440.png`); evidence is `.cache/qa/problem-quote-process-checks.json`. Local only; no deployment or Phase 5.
+
+
+**Latest Get Started social refinement (30 November 2026):** user requests a filled circle for the Get Started Facebook link only. It now uses a brand-blue 44px circle with a white f mark and darker-blue hover; the plain white footer icon is retained. Production build and 390px/1440px browser checks pass for the circle, colours and unchanged footer (`.cache/qa/get-started-facebook-circle-checks.json`). Local only.
+
+
+## Homepage wave and landscape process — 30 November 2026
+
+Fixed the specialist-to-services wave by removing its negative horizontal offset and giving the decorative SVG the full section width with no max-width clamp. This removes the abrupt right-hand ending while preserving subtle colours and geometry. Home's Process heading now sits above five horizontally connected steps at 1024px and wider. At tablet widths the steps use two columns, and below 768px the original readable vertical process remains. Source wording, step order, semantic ordered list, static decorative pipes and inner-page layouts are preserved.
+
+Production build and seven browser sizes (320/390/768/1024/1280/1440/1920px) pass: wave spans both viewport edges, all five original step headings/descriptions remain, desktop steps share one horizontal row, mobile ordering is vertical, and no horizontal overflow or browser errors occurs. Desktop wave/process screenshots were visually inspected. Evidence: `.cache/qa/wave-process-checks.json`, `.cache/qa/wave-fixed-1440.png`, `.cache/qa/process-landscape-1440.png`. Local presentation only, before Phase 5; no remote action or deployment.
+
+
+**Latest main-menu size adjustment (30 November 2026):** increased desktop main navigation labels from 14px to 15px only. Dropdown labels remain 14px; mobile sizes, current/hover states, menu destinations and dropdown geometry are preserved. Production build passes. Browser checks at 1280/1366/1440/1920px confirm the requested sizes and no header overlap or horizontal overflow (`.cache/qa/menu-font-checks.json`). Local only.
+
+
+## Main navigation active category — 30 November 2026
+
+Main navigation now identifies the active category from the documented page group, including while mobile disclosures are closed. The server layout passes only small route lists to the existing header; full document content stays server-side. Exact destinations use aria-current="page"; category overview links and mobile summaries use aria-current="location" for related child pages. Home, About and Contact retain their own exact active state. Removed descendant-based category matching so shared submenu destinations cannot activate multiple main categories (for example residential plumbing belongs to Plumbing despite also being linked from Gas, and gas hot-water pages belong to Hot Water). Each page has one active main item. Hover, focus and current states use brand blue without underline/background fill; dropdown design and destinations are retained.
+
+Lint, types and production build pass. Browser verification covers all 38 pages at 390px/1440px (76 cases), eight main-link hover states, and client-side navigation to About in the persistent header; no browser errors. Evidence: `.cache/qa/main-menu-highlight-checks.json`, screenshot `.cache/qa/main-menu-active-desktop.png`. Local only; no publishing or Phase 5.
+
+
+## Footer/social simplification and dropdown restoration — 30 November 2026
+
+Latest feedback shortens the footer description to 22 words, replaces the circular Facebook artwork/outer border with a plain f icon, and adds the same accessible icon link under Get Started contact details. Both links retain a 44px hit area and the existing verified destination. Restored the previous simple grouped dropdown panels by removing the added category banner/icons, divider accents, pale quote strip and related override CSS; original 880px geometry, labels, destinations and disclosure interactions remain. External form labels and corrected spacing are retained. Lint, TypeScript, production build and desktop/mobile checks pass, including both social links, no circle, and all five dropdowns with exclusive keyboard opening/Escape. Evidence: `.cache/qa/footer-simple-checks.json`. Local only.
+
+
+## Form labels and footer about refinement — 30 November 2026
+
+All six quote fields now use visible external labels with consistent label/control gaps, input heights and vertical spacing. Removed the compact form’s absolute in-field label rules and extra top padding. Address and service each use a full-width row, avoiding unequal label heights; name/phone remain paired where space allows. Shared footer description now expands the existing owner-led/local scope using supplied homepage facts. Its Facebook link is icon-only, directly after the description, with a 44px target and accessible name. The Contact column no longer contains the social link. Lint, types, production build and eight responsive checks (Home/Contact at 320/390/768/1440px) pass; six labels are associated with their fields and sit above controls without overlap. Desktop form/footer screenshots were visually reviewed. Evidence: `.cache/qa/form-footer-checks.json`. Local only; no Phase 5 or deployment.
+
+
+## Homepage and shared menu refinement — 30 November 2026
+
+The service carousel preserves the hero's existing copy, curved photo boundary and water details. Four existing conceptual images cover Plumbing and drainage (`services.webp`), Hot water systems (`hot-water.webp`), Gasfitting (`gas-cooking-appliances.webp`) and Property maintenance (`plumbing-maintenance.webp`). Category links use the requested local destinations. Only the first image is high priority; subsequent images use lazy loading. The small client carousel rotates every seven seconds, skips hidden documents, pauses during hover/focus, supports explicit play/pause and manual category/previous/next controls, and suppresses automatic rotation under reduced motion. Manual selection stops automatic rotation. These images remain illustrative concepts, with the existing Contact provenance disclosure.
+
+Shared desktop/mobile menus retain every destination and blue-only text hover/active states, adding category icons, clear headings, fine list dividers and a pale quote strip. The maximum desktop width remains 880px; native disclosures, exclusive opening, Escape dismissal and focus styles remain. The quote form directly renders optional address and service fields; exclusive disclosure CSS was removed. Get Started no longer labels the phone “Office”. Shared hours use uppercase AM/PM, and the footer uses a Facebook SVG icon with text plus the “Useful Links” heading.
+
+QA: rendered copy matches all 82 substantive supplied paragraphs; five widths 320/390/768/1280/1440 have no overflow; all four slide images load; all five dropdowns open exclusively with keyboard and dismiss via Escape at each width; local form validation and no-send notice pass. Desktop/menu/mobile captures were visually inspected. Automatic slide advancement and reduced-motion suppression also passed a separate browser check (`.cache/qa/check-carousel-motion.mjs`). No new design system, dependencies, remote action or deployment.
+
+
+## Current full-document page system
+
+All 38 DOCX pages reuse the approved homepage identity and composition rules. Inner introductions pair source headings/facts/actions with a rounded 3:2 subject illustration on pale blue and a subtle water boundary. Detail sections use open heading/copy columns, lists and linked service subjects; Process uses the existing pipe-connected five-step treatment; FAQs reuse the existing native exclusive disclosures. Home retains its hero/specialist/services/problems/process/reasons/coverage/FAQ/quote composition with revised source wording. The specialist section now includes all three titled explanations; trust/coverage lines are retained beneath the hero. No testimonial cards are invented for empty placeholders.
+
+The same supplied header logo, white footer logo, menu geometry/interaction, restrained blue/white palette, type scale, buttons, static water/pipe decoration and complete shared footer remain. All pages have relevant conceptual imagery, including purpose-specific About/Contact/coverage/quote-planning scenes rather than invented people or project records. Gallery copy is displayed with an explicit conceptual-image notice. All images/prompts are archived with provenance; the actual licensed Wellington panorama remains credited where reused on Home.
+
+## DOCX/page alignment, 28 November 2026
+
+All ten inner pages now have clear subject-led headings matching the homepage's descriptive wording, using the retained website scope. Six existing service introductions use new natural-light conceptual photographs: home kitchen plumbing, modest bathroom, small-business kitchenette, basin waste repair, timber-framed build pipework and an unlit gas cooktop. They share restrained blue/white details and rounded 3:2 presentation within the existing system. Gas now uses the same split photo layout without the overlapping flame. Home copy/images, About/Services imagery, Contact layout and Gallery empty state remain. Generated concepts do not depict verified work, staff or qualifications; provenance is recorded in data and Contact's existing disclosure. Existing logo, footer, menu, subtle accents and interactions remain.
+
 Latest footer bottom shows only copyright and Digital Neighbour credit: two columns on desktop/tablet, stacked on mobile. Enquiry privacy and Photography credits are removed from the footer. The existing image-source disclosure is now in Contact's privacy area, using readable blue controls on white; authors/licences/source links are unchanged. Prior footer-credit placements below are historical.
 
 Latest refinement removes the footer-brand “Request a quote” button, leaving its white logo and short description. Main/footer navigation, contact details, credits and header/page quote actions are retained. No replacement CTA or extra spacer is introduced.

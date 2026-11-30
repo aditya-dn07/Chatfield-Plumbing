@@ -11,13 +11,14 @@ interface HeaderProps {
   name: string;
   logo: { src: string; width: number; height: number };
   phone: { label: string; href: string };
-  menus: (ContentLink & { content: ReactNode })[];
+  menus: (ContentLink & { content: ReactNode; activePaths: string[] })[];
 }
 
 export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
   const header = useRef<HTMLElement>(null);
   const pathname = usePathname();
   const current = (href: string) => pathname === href || (href !== "/" && pathname === href.slice(0, -1));
+  const activeCategory = (menu: HeaderProps["menus"][number]) => menu.activePaths.some(current);
   const primaryMenus = menus.filter((menu) => menu.label !== "More");
   const moreMenu = menus.find((menu) => menu.label === "More");
 
@@ -81,8 +82,8 @@ export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
 
   function desktopMenu(menu: HeaderProps["menus"][number]) {
     const id = `desktop-menu-${menu.label.toLowerCase().replaceAll(" ", "-")}`;
-    return <div className="menu-category" key={menu.label} onPointerEnter={openOnHover} onPointerLeave={closeOnLeave} onBlur={closeOnBlur}>
-      <Link prefetch={false} href={menu.href} aria-current={current(menu.href) ? "page" : undefined}>{menu.label}</Link>
+    return <div className={`menu-category${activeCategory(menu) ? " menu-category--active" : ""}`} key={menu.label} onPointerEnter={openOnHover} onPointerLeave={closeOnLeave} onBlur={closeOnBlur}>
+      <Link prefetch={false} href={menu.href} aria-current={current(menu.href) ? "page" : activeCategory(menu) ? "location" : undefined}>{menu.label}</Link>
       <details className="menu-disclosure" name="desktop-service-menus" data-menu-disclosure onToggle={openExclusively}>
         <summary aria-label={`${menu.label} submenu`} aria-controls={id}><Chevron /></summary>
         <div className="mega-menu" id={id} aria-label={`${menu.label} menu`}>{menu.content}</div>
@@ -91,8 +92,8 @@ export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
   }
 
   function mobileMenu(menu: HeaderProps["menus"][number]) {
-    return <details className="mobile-mega-disclosure" name="mobile-service-menus" data-menu-disclosure onToggle={openExclusively} key={menu.label}>
-      <summary>{menu.label}<Chevron /></summary>
+    return <details className={`mobile-mega-disclosure${activeCategory(menu) ? " mobile-mega-disclosure--active" : ""}`} name="mobile-service-menus" data-menu-disclosure onToggle={openExclusively} key={menu.label}>
+      <summary aria-current={activeCategory(menu) ? "location" : undefined}>{menu.label}<Chevron /></summary>
       <div className="mobile-menu-panel"><Link prefetch={false} className="mobile-category-overview" href={menu.href}>Explore {menu.label === "More" ? "all services" : menu.label}</Link>{menu.content}</div>
     </details>;
   }

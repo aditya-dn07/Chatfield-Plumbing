@@ -1,3 +1,5 @@
+import { FacebookLink } from "@/components/ui/facebook-link";
+import type { ReactNode } from "react";
 import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -13,15 +15,15 @@ function CircleArrow() {
   return <span className="home-link-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M6 12h12m-5-5 5 5-5 5" /></svg></span>;
 }
 
-export function Hero({ content }: { content: HomeContent["hero"] }) {
+export function Hero({ content, media }: { content: HomeContent["hero"]; media?: ReactNode }) {
   const facts = content.facts ?? [{ label: "Owner-led", icon: "owner" as const }, { label: `Established ${business.foundedYear}`, icon: "calendar" as const }, { label: "Wellington based", icon: "location" as const }];
   return <section className="hero" aria-labelledby="hero-title">
     <svg className="hero-clip-definitions" width="0" height="0" aria-hidden="true" focusable="false"><defs>
       <clipPath id="homepage-hero-curve" clipPathUnits="objectBoundingBox"><path d="M.34 0H1V1H0C.045 .69 .19 .22 .34 0Z" /></clipPath>
       <clipPath id="homepage-hero-curve-inset" clipPathUnits="objectBoundingBox"><path d="M.346 0H1V1H.006C.051 .69 .196 .22 .346 0Z" /></clipPath>
     </defs></svg>
-    <div className="hero-image"><Image src={content.image.src} alt={content.image.alt} fill loading="eager" fetchPriority="high" decoding="async" quality={90} sizes="(max-width: 767px) 100vw, 56vw" style={{ objectPosition: content.image.position }} /></div>
-    <div className="container hero-inner"><div className="hero-copy"><p className="eyebrow hero-identifier">{content.facts && <SectionEmblem label="Local Plumbers" />}{content.identifier}</p><h1 id="hero-title">{content.heading.split("\n").map((line) => <span className="hero-heading-line" key={line}>{line.split(/(Wellington)/).map((part, index) => part === "Wellington" ? <span className="hero-place" key={index}>{part}</span> : part)}</span>)}</h1><p className="hero-description">{content.description}</p><div className="hero-actions"><ButtonLink href={content.primary.href}>{content.primary.label}</ButtonLink><ButtonLink href={content.secondary.href} variant="secondary">{content.secondary.label}</ButtonLink></div></div><ul className="hero-facts">{facts.map((fact) => <li key={fact.label}>{fact.icon === "plans" ? <ServiceIcon name="plans" /> : <BusinessFactIcon name={fact.icon} />}{fact.label}</li>)}</ul></div>
+    {!media && <div className="hero-image"><Image src={content.image.src} alt={content.image.alt} fill loading="eager" fetchPriority="high" decoding="async" quality={90} sizes="(max-width: 767px) 100vw, 56vw" style={{ objectPosition: content.image.position }} /></div>}
+    <div className={`container hero-inner${media ? " hero-inner--collage" : ""}`}><div className="hero-copy"><p className="eyebrow hero-identifier">{content.facts && <SectionEmblem label="Local Plumbers" />}{content.identifier}</p><h1 id="hero-title">{content.heading.split("\n").map((line) => <span className="hero-heading-line" key={line}>{line.split(/(Wellington)/).map((part, index) => part === "Wellington" ? <span className="hero-place" key={index}>{part}</span> : part)}</span>)}</h1><p className="hero-description">{content.description}</p><div className="hero-actions"><ButtonLink href={content.primary.href}>{content.primary.label}</ButtonLink><ButtonLink href={content.secondary.href} variant="secondary">{content.secondary.label}</ButtonLink></div></div><ul className="hero-facts">{facts.map((fact) => <li key={fact.label}>{fact.icon === "plans" ? <ServiceIcon name="plans" /> : <BusinessFactIcon name={fact.icon} />}{fact.label}</li>)}</ul>{media}</div>
     <WaterFlow idPrefix="hero-water" />
   </section>;
 }
@@ -92,5 +94,5 @@ export function ServiceArea({ content }: { content: HomeContent["areas"] }) {
 }
 
 export function QuoteSection({ content, compact = false }: { content: HomeContent["quote"]; compact?: boolean }) {
-  return <section className="quote section" id="quote"><div className="container quote-grid"><div className="quote-copy"><SectionHeading eyebrow={content.eyebrow} heading={content.heading} icon={content.eyebrow === "Get Started" ? <SectionEmblem label="Get Started" /> : undefined} /><p>{content.introduction}</p><address className="quote-contacts"><a href={business.phone.href}><ContactIcon name="phone" /><span>{business.phone.label}<small>Office</small></span></a><a href={business.email.href}><ContactIcon name="email" /><span>{business.email.label}</span></a></address><p className="quote-hours"><span className="contact-hour-line"><ContactIcon name="clock" /><span>{business.hours}</span></span><span className="contact-hour-line"><ContactIcon name="location" /><span>{business.region}, New Zealand</span></span></p></div><QuoteForm notice={compact ? "Local preview only. Check your details here; please call or email to send an enquiry." : content.previewNotice} phone={business.phone.label} email={business.email.label} compact={compact} /></div></section>;
+  return <section className="quote section" id="quote"><div className="container quote-grid"><div className="quote-copy"><SectionHeading eyebrow={content.eyebrow} heading={content.heading} icon={content.eyebrow === "Get Started" ? <SectionEmblem label="Get Started" /> : undefined} /><p>{content.introduction}</p><address className="quote-contacts"><a href={business.phone.href}><ContactIcon name="phone" /><span>{business.phone.label}</span></a><a href={business.email.href}><ContactIcon name="email" /><span>{business.email.label}</span></a></address><p className="quote-hours"><span className="contact-hour-line"><ContactIcon name="clock" /><span>{business.hours}</span></span><span className="contact-hour-line"><ContactIcon name="location" /><span>{business.region}, New Zealand</span></span></p>{content.eyebrow === "Get Started" && <FacebookLink className="quote-social"/>}</div><QuoteForm notice={compact ? "Local preview only. Check your details here; please call or email to send an enquiry." : content.previewNotice} phone={business.phone.label} email={business.email.label} compact={compact} /></div></section>;
 }

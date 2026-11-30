@@ -1,0 +1,45 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { ResponsiveImage } from "@/components/ui/responsive-image";
+import { heroServices } from "@/lib/content/hero-services";
+
+export function HeroCarousel() {
+  const [active, setActive] = useState(0);
+  const [playing, setPlaying] = useState(true);
+  const [interacting, setInteracting] = useState(false);
+
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    if (!playing || interacting || motion.matches) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden) setActive((value) => (value + 1) % heroServices.length);
+    }, 7000);
+    return () => window.clearInterval(timer);
+  }, [playing, interacting]);
+
+  function select(index: number) {
+    setActive((index + heroServices.length) % heroServices.length);
+    setPlaying(false);
+  }
+
+  return <div className="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Our service categories"
+    onMouseEnter={() => setInteracting(true)} onMouseLeave={() => setInteracting(false)}
+    onFocusCapture={() => setInteracting(true)} onBlurCapture={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
+    <div className="hero-image">
+      {heroServices.map((service, index) => <div className="hero-slide" role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${heroServices.length}: ${service.label}`} hidden={active !== index} key={service.label}>
+        <ResponsiveImage src={service.image.src} alt={service.image.alt} fill loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "low"} quality={90} sizes="(max-width: 767px) 100vw, 56vw" />
+      </div>)}
+    </div>
+    <div className="hero-carousel-panel">
+      <p className="hero-carousel-kicker">Our expertise <span>{String(active + 1).padStart(2, "0")} / 04</span></p>
+      <a className="hero-carousel-service" href={heroServices[active].href}>{heroServices[active].label}</a>
+      <div className="hero-carousel-controls">
+        <button type="button" aria-label="Previous service" onClick={() => select(active - 1)}>‹</button>
+        <div className="hero-carousel-dots" aria-label="Choose a service">{heroServices.map((service, index) => <button type="button" key={service.label} aria-label={`Show ${service.label}`} aria-pressed={active === index} onClick={() => select(index)}><span/></button>)}</div>
+        <button type="button" aria-label="Next service" onClick={() => select(active + 1)}>›</button>
+        <button type="button" className="hero-carousel-play" aria-label={playing ? "Pause slideshow" : "Play slideshow"} onClick={() => setPlaying((value) => !value)}>{playing ? "Ⅱ" : "▷"}</button>
+      </div>
+    </div>
+  </div>;
+}

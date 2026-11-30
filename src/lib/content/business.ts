@@ -11,7 +11,7 @@ export const business = {
   phone: { label: "04 979 6576", href: "tel:+6449796576", kind: "office" },
   email: { label: "richard@cpg.kiwi", href: "mailto:richard@cpg.kiwi" },
   region: "Wellington region",
-  hours: "Monday to Friday, 7:30 am to 4:30 pm",
+  hours: "Monday to Friday, 7:30 AM to 4:30 PM",
   facebook: "https://www.facebook.com/Chatfield2016/",
   founder: "Richard Chatfield",
   foundedYear: 2016,

@@ -16,6 +16,17 @@ test("malformed and header-injected email addresses are rejected", () => {
 });
 test("optional phone cannot consist only of punctuation", () => assert.ok(validateEnquiry(enquiry({ phone: "-------" })).phone));
 test("unknown service is rejected", () => assert.ok(validateEnquiry(enquiry({ service: "Unverified service" })).service));
+test("multiple known services are accepted", () => {
+  const data = enquiry({ service: "Plumbing" });
+  data.append("service", "Drainage");
+  data.append("service", "Gasfitting");
+  assert.deepEqual(validateEnquiry(data), {});
+});
+test("an unknown additional service is rejected", () => {
+  const data = enquiry({ service: "Plumbing" });
+  data.append("service", "Unverified service");
+  assert.ok(validateEnquiry(data).service);
+});
 test("upper bounds protect every free-text input", () => {
   for (const [field, length] of [["name", 101], ["email", 255], ["phone", 26], ["address", 201], ["message", 4001]] as const) assert.ok(validateEnquiry(enquiry({ [field]: "a".repeat(length) }))[field], field);
 });

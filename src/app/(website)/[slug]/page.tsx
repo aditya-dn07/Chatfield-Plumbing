@@ -1,19 +1,19 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { InnerPage, pageBreadcrumbs } from "@/components/inner/inner-page";
+import { FullDocumentInnerPage } from "@/components/document/document-page";
 import { business } from "@/lib/content/business";
-import { getInnerPage, innerPages } from "@/lib/content/inner-pages";
+import { getDocumentPage, documentPages, documentBreadcrumbs } from "@/lib/content/document-pages";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return innerPages.map((page) => ({ slug: page.slug }));
+  return documentPages.filter(page => page.slug).map((page) => ({ slug: page.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const page = getInnerPage((await params).slug);
+  const page = getDocumentPage((await params).slug);
   if (!page) notFound();
   const url = `${business.canonicalOrigin}/${page.slug}/`;
   const logo = { url: `${business.canonicalOrigin}${business.logo.src}`, width: business.logo.width, height: business.logo.height, alt: business.name };
@@ -27,18 +27,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function ContentPage({ params }: Props) {
-  const page = getInnerPage((await params).slug);
+  const page = getDocumentPage((await params).slug);
   if (!page) notFound();
   const url = `${business.canonicalOrigin}/${page.slug}/`;
-  const breadcrumbs = pageBreadcrumbs(page);
+  const breadcrumbs = documentBreadcrumbs(page);
   const graph = {
     "@context": "https://schema.org", "@graph": [
       { "@type": "WebPage", "@id": `${url}#webpage`, url, name: page.seo.title, description: page.seo.description, inLanguage: "en-NZ", isPartOf: { "@id": `${business.canonicalOrigin}/#website` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
       { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: breadcrumbs.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.label, item: `${business.canonicalOrigin}${item.href}` })) },
     ],
   };
-  return <main id="main-content" tabIndex={-1} className={`inner-page inner-page--${page.kind}`}>
+  return <main id="main-content" tabIndex={-1} className={`inner-page inner-page--${page.group}`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\u003c") }} />
-    <InnerPage page={page} />
+    <FullDocumentInnerPage page={page} />
   </main>;
 }

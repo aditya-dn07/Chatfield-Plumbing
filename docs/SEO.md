@@ -1,5 +1,15 @@
 # SEO Preservation and URL Migration
 
+## Current 38-page local URL expansion
+
+The latest explicit request authorises the 27 additional document-subject paths listed in CONTENT-MIGRATION while preserving every one of the eleven established URLs. Each of the 38 pages has its supplied H1, source-based unique title/description, production-basis self canonical and WebPage identity; inner pages retain visible/structured breadcrumbs. Existing useful fragment targets are preserved as relevant aliases, including Home `#service-areas`, `#faqs`, `#quote`, Contact `#quote`/`#privacy` and legacy service topics. The previous spouting explanation remains on All Services at `#spouting`.
+
+All menu subjects now have relevant content destinations; Gas's continuous-flow and storage entries share their Hot Water pages, and Gas/general plumbing reuses Plumbing. Do not create duplicate indexable copies for these labels. Generated images have descriptive conceptual alternatives, with no fake work/staff/review claims. All routes remain unconditionally local-stage noindex; no sitemap, redirect, indexing, Search Console or remote publishing change. Old eleven-page/old-homepage checks below are historical.
+
+## DOCX/page review, 28 November 2026
+
+All eleven customer paths remain. The ten inner-page H1s now state their actual subject and use the existing Wellington scope where relevant. Detailed copy, topic anchors, title/description values, canonicals, structured-data identities and unconditional local noindex are retained. Six service-image alternatives describe conceptual scenes; none claims a real project or team member. The supplied DOCX contains complete homepage copy only; no unsupported service routes or numerical pricing were inferred. Full menu/source coverage is recorded in CONTENT-MIGRATION. No redirects, sitemap, indexing, publishing or remote changes.
+
 Footer's Enquiry privacy/Photography credits items are removed by latest instruction. Existing Contact privacy content and `#privacy` anchor remain; image attribution is now in that section. All eleven customer paths, metadata/noindex and header links remain. Current internal-link crawl passes 1,398 links/fragments and four true 404s; no redirect/indexing change.
 
 Latest conditional page-cleanup audit found every customer path still referenced by current menu/dropdown links. All eleven paths and their useful copy, anchors, canonicals and structured data remain. Only the unlinked development-only `/design-preview/` implementation was removed; it was already production-404 and remains real 404, so no customer redirect was introduced. Current development instructions no longer link to it; historical Phase 2 evidence is retained through the source archive. The updated footer exposes the same represented-page/section and clearly labelled enquiry destinations as the header. Final crawl: eleven pages, 1,805 internal links/fragments and four real reserved/unknown 404s pass. No indexing or remote change.

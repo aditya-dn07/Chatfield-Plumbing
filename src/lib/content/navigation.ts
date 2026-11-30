@@ -10,40 +10,40 @@ export const footerExploreLinks: ContentLink[] = [
   { label: "Contact", href: "/contact-us/" },
 ];
 
-// Reference labels are user-approved navigation. Destinations use existing
-// pages/sections; unrepresented subjects are explicitly enquiry links.
+// User-approved labels resolve to the full DOCX page inventory. Shared subjects
+// reuse one relevant page; no enquiry fallback substitutes for supplied content.
 export const navigationMenus: NavigationMenu[] = [
   {
     label: "Plumbing", href: "/residential-plumbing/", groups: [
       { heading: "Plumbing and repairs", links: [
-        { label: "Drainlaying and Drainage", href: "/services/#drainage" },
-        { label: "Leaks, Pipes and Water Mains", href: "/plumbing-maintenance/#leaks" },
-        { label: "Dux Quest Pipe Replacement", href: "/contact-us/#quote", enquiry: true },
-        { label: "Tap and Sink Repairs", href: "/residential-plumbing/#fixtures" },
-        { label: "Shower and Bath Repairs", href: "/residential-plumbing/#bathrooms" },
-        { label: "Toilet Repairs", href: "/residential-plumbing/#fixtures" },
+        { label: "Drainlaying and Drainage", href: "/drainlaying-drainage/" },
+        { label: "Leaks, Pipes and Water Mains", href: "/leaks-pipes-water-mains/" },
+        { label: "Dux Quest Pipe Replacement", href: "/dux-quest-pipe-replacement/" },
+        { label: "Tap and Sink Repairs", href: "/tap-sink-repairs/" },
+        { label: "Shower and Bath Repairs", href: "/shower-bath-repairs/" },
+        { label: "Toilet Repairs", href: "/toilet-repairs/" },
       ] },
       { heading: "Installations and projects", links: [
         { label: "Bathroom Renovations", href: "/bathroom-renovations/" },
-        { label: "Kitchen Renovation Plumbing", href: "/residential-plumbing/#kitchens" },
-        { label: "Water Quality and Filters", href: "/contact-us/#quote", enquiry: true },
-        { label: "Water Filter Installation", href: "/contact-us/#quote", enquiry: true },
-        { label: "Water Filter Servicing and Repairs", href: "/contact-us/#quote", enquiry: true },
+        { label: "Kitchen Renovation Plumbing", href: "/kitchen-renovation-plumbing/" },
+        { label: "Water Quality and Filters", href: "/water-quality-filters/" },
+        { label: "Water Filter Installation", href: "/water-filter-installation/" },
+        { label: "Water Filter Servicing and Repairs", href: "/water-filter-servicing-repairs/" },
         { label: "New Build Plumbing", href: "/new-builds/" },
         { label: "Light Commercial Plumbing", href: "/commercial/" },
       ] },
     ],
   },
   {
-    label: "Hot Water", href: "/services/#hot-water", groups: [
+    label: "Hot Water", href: "/hot-water/", groups: [
       { heading: "Hot water systems", links: [
-        { label: "Heat Pump Hot Water", href: "/contact-us/#quote", enquiry: true },
-        { label: "Continuous Flow Hot Water", href: "/gasfitting/#hot-water" },
-        { label: "Electric Hot Water Cylinders", href: "/services/#hot-water" },
-        { label: "Gas Storage Water Heaters", href: "/contact-us/#quote", enquiry: true },
+        { label: "Heat Pump Hot Water", href: "/heat-pump-hot-water/" },
+        { label: "Continuous Flow Hot Water", href: "/continuous-flow-hot-water/" },
+        { label: "Electric Hot Water Cylinders", href: "/electric-hot-water-cylinders/" },
+        { label: "Gas Storage Water Heaters", href: "/gas-storage-water-heaters/" },
       ] },
       { heading: "Repairs and replacements", links: [
-        { label: "Hot Water Repairs and Replacements", href: "/plumbing-maintenance/#cylinders" },
+        { label: "Hot Water Repairs and Replacements", href: "/hot-water-repairs-replacements/" },
       ] },
     ],
   },
@@ -51,43 +51,43 @@ export const navigationMenus: NavigationMenu[] = [
     label: "Gas", href: "/gasfitting/", groups: [
       { heading: "Gasfitting", links: [
         { label: "Residential and Light Commercial Gasfitting", href: "/gasfitting/" },
-        { label: "Gas Appliance Installation", href: "/gasfitting/#appliances" },
-        { label: "LPG and Gas Bottle Installation", href: "/contact-us/#quote", enquiry: true },
-        { label: "Gas Safety and Certification", href: "/contact-us/#quote", enquiry: true },
+        { label: "Gas Appliance Installation", href: "/gas-appliance-installation/" },
+        { label: "LPG and Gas Bottle Installation", href: "/lpg-gas-bottle-installation/" },
+        { label: "Gas Safety and Certification", href: "/gas-safety-certification/" },
         { label: "Gas and General Plumbing", href: "/residential-plumbing/" },
       ] },
       { heading: "Gas cooking", links: [
-        { label: "Gas Cooking Appliances", href: "/gasfitting/#appliances" },
+        { label: "Gas Cooking Appliances", href: "/gas-cooking-appliances/" },
       ] },
       { heading: "Gas heating", links: [
-        { label: "Gas Fireplaces", href: "/contact-us/#quote", enquiry: true },
-        { label: "Gas Space Heaters", href: "/gasfitting/#appliances" },
+        { label: "Gas Fireplaces", href: "/gas-fireplaces/" },
+        { label: "Gas Space Heaters", href: "/gas-space-heaters/" },
       ] },
       { heading: "Gas hot water", links: [
-        { label: "Gas Continuous Flow Water Heaters", href: "/gasfitting/#hot-water" },
-        { label: "Gas Storage Water Heaters", href: "/contact-us/#quote", enquiry: true },
+        { label: "Gas Continuous Flow Water Heaters", href: "/continuous-flow-hot-water/" },
+        { label: "Gas Storage Water Heaters", href: "/gas-storage-water-heaters/" },
       ] },
     ],
   },
   {
     label: "Maintenance", href: "/plumbing-maintenance/", groups: [
       { heading: "Home repairs", links: [
-        { label: "Home Plumbing Maintenance", href: "/plumbing-maintenance/" },
+        { label: "Home Plumbing Maintenance", href: "/home-plumbing-maintenance/" },
       ] },
       { heading: "Rental and commercial properties", links: [
-        { label: "Plumbing for Landlords and Property Managers", href: "/plumbing-maintenance/#upkeep" },
-        { label: "Light Commercial Maintenance", href: "/commercial/#maintenance" },
+        { label: "Plumbing for Landlords and Property Managers", href: "/plumbing-landlords-property-managers/" },
+        { label: "Light Commercial Maintenance", href: "/light-commercial-maintenance/" },
       ] },
     ],
   },
   {
     label: "More", href: "/services/", groups: [
       { heading: "Explore Chatfield", links: [
-        { label: "Service Areas", href: "/#service-areas" },
+        { label: "Service Areas", href: "/service-areas/" },
         { label: "Our Work", href: "/gallery/" },
         { label: "Light Commercial", href: "/commercial/" },
         { label: "New Builds", href: "/new-builds/" },
-        { label: "Pricing and FAQs", href: "/#faqs" },
+        { label: "Pricing and FAQs", href: "/pricing-faqs/" },
         { label: "All Services", href: "/services/" },
       ] },
     ],

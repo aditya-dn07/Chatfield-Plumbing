@@ -1,0 +1,38 @@
+{
+  "mode": "Built-in image_gen",
+  "common": "Photorealistic natural editorial landscape service illustration, 3:2 composition, blue/white plumbing website. No text, logos, people, certificates or project signs. Generic concept; never a completed Chatfield project. Keep subject visible in landscape and square crops.",
+  "subjects": [
+    [
+      "residential",
+      "A clean lived-in contemporary New Zealand home kitchen, polished chrome mixer tap above white sink, subtle blue tile accent, natural daylight, medium close view of functional plumbing fixtures."
+    ],
+    [
+      "bathroom",
+      "A realistic modest contemporary bathroom with white basin, chrome mixer, bath and shower, pale tiles, a restrained blue accent, natural daylight, no luxury exaggeration."
+    ],
+    [
+      "commercial",
+      "A small light-commercial kitchenette with stainless steel sink, simple chrome mixer, practical clean fittings, bright natural daylight, modest New Zealand small-business premises."
+    ],
+    [
+      "maintenance",
+      "Close detail of a chrome basin waste trap and adjustable wrench beside it under an open vanity, mechanically coherent fittings, dry clean pipe connection, soft daylight, no person."
+    ],
+    [
+      "new-builds",
+      "A tidy timber-framed new house interior under construction with neatly routed water pipes and waste connections in one bathroom wall, mechanically plausible layout, daylight, no workers."
+    ],
+    [
+      "gas",
+      "A contemporary kitchen gas cooktop with four unlit burners, stainless steel details, pale surface and subtle blue tiled backdrop, natural daylight, no open flames."
+    ]
+  ],
+  "finalPrompts": [
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: A clean lived-in contemporary New Zealand home kitchen, polished chrome mixer tap above white sink, subtle blue tile accent, natural daylight, medium close view of functional plumbing fixtures. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops.",
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: A realistic modest contemporary bathroom with white basin, chrome mixer, bath and shower, pale tiles, a restrained blue accent, natural daylight, no luxury exaggeration. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops.",
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: A small light-commercial kitchenette with stainless steel sink, simple chrome mixer, practical clean fittings, bright natural daylight, modest New Zealand small-business premises. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops.",
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: Close detail of a chrome basin waste trap and adjustable wrench beside it under an open vanity, mechanically coherent fittings, dry clean pipe connection, soft daylight, no person. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops.",
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: A tidy timber-framed new house interior under construction with neatly routed water pipes and waste connections in one bathroom wall, mechanically plausible layout, daylight, no workers. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops.",
+    "Use case: photorealistic-natural. Asset type: landscape website service illustration, 3:2 composition. Primary request: A contemporary kitchen gas cooktop with four unlit burners, stainless steel details, pale surface and subtle blue tiled backdrop, natural daylight, no open flames. Style: editorial architectural photography, natural materials, restrained clean composition matching a blue and white plumbing website. Constraints: no text, logo, branding, watermark, people, certificates or project signage. This is a generic conceptual service illustration, never a real completed Chatfield project. Keep central subject visible in landscape and square crops."
+  ]
+}

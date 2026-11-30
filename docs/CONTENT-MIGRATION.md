@@ -1,5 +1,233 @@
 # Website Audit and Content Migration
 
+## Inner-page design alignment with homepage protected — 30 November 2026
+
+The user authorises presentation/spacing changes across all 37 inner pages and explicitly prohibits changes to Home. Inner content is now grouped into balanced heading/copy, contextual icon rows and occasional supporting photo compositions. No document data, business copy, subject, price/contact detail, route or metadata was altered. All substantive source paragraphs are present in the rendered 38-page crawl at three widths (zero missing). The four retained unknown-route probes still return real 404s; 4,907 links/fragments resolve. Legacy service anchors and full menu inventory remain.
+
+Supporting imagery reuses existing conceptual assets from the About, Services, gas-safety, hot-water-repairs and home-maintenance records; it is not newly claimed staff, business premises or completed work. Gallery's explicit conceptual/no-verified-project disclosure and Contact's attribution/privacy area remain. Home's main markup and full-page screenshots match the pre-edit baseline exactly on mobile/desktop. Local only; no launch/content approval is implied.
+
+
+## Common Problems visual — 30 November 2026
+
+Home's Common Problems photo now illustrates a leaking basin waste pipe with water droplets and a puddle, matching the visible fault discussion. Generated with the built-in ImageGen tool; original/exact prompt archived under `references/full-page-images/home-common-problems*`; responsive source at `public/images/pages/home-common-problems.webp`. The typed image describes its conceptual status in alt/provenance and keeps the existing Contact attribution/disclosure policy. It is not an actual Chatfield job. Source text, service scope and claims remain unchanged; process and quote changes are presentation only.
+
+
+## Latest footer/social text refinement — 30 November 2026
+
+Footer description shortened at the user’s request to “Locally owned plumbing, drainage and gasfitting across Wellington and the Hutt Valley, for everyday repairs, renovations and new installations.” Plain Facebook icons follow this description and the homepage Get Started contact information; both use the same existing business Facebook destination. No new business claim or operational integration.
+
+
+## Footer about description — 30 November 2026
+
+Expanded the footer description at the user’s request using existing Home facts: locally owned and led by Richard Chatfield; plumbing, drainage and gasfitting for homeowners/landlords in Wellington and the Hutt Valley; everyday repairs, renovations and new installations. No new services or claims were added. Facebook is now an icon-only link immediately below this description, with its accessible name retained. Business source copy and contact details are otherwise preserved.
+
+
+## Supplied homepage recheck — 30 November 2026
+
+Compared `C:/Users/Aditya/Downloads/Chatfield Plumbing Content.docx`, archived unchanged at `references/homepage-review-2026-11-30.docx`, with the active full-document Home data and rendered page. This attachment contains 83 nonempty paragraphs. All 82 substantive paragraphs already match the active `document-pages.json` Home source, with no substantive additions or deletions. Browser text comparison at five viewport widths passes after whitespace and displayed process-number normalization.
+
+All nine areas exist: Hero, Local Team, Our Services, Common Problems, Our Process (five steps), Why Choose Us, Service Areas, Common Questions (five FAQs), Get Started. The remaining paragraph, “Add Customer Testimonials SectionWhat Our Customers Say”, is an editorial instruction with no supplied review content. In accordance with the user's request to distinguish document instructions from authority and the project's review-provenance requirement, it is not rendered as a review or fabricated testimonial section. Genuine reviews remain a launch-content dependency. Source wording, including the supplied service-area phrasing and existing replacement characters, is preserved for business review.
+
+User-authorised presentation exceptions: removed “Office” from Get Started; shared hours now “Monday to Friday, 7:30 AM to 4:30 PM”; footer heading “Useful Links”; Facebook icon; form address/service fields directly visible. Hero's four service categories use `/services/#plumbing`, `/services/#hot-water`, `/gasfitting/`, `/plumbing-maintenance/`, reusing existing conceptual assets without presenting them as completed projects. All 38 customer routes return 200. No content routes, pricing, claims, metadata policy or remote data changed.
+
+
+## Current implementation: all 38 full-DOCX pages, 28 November 2026
+
+The latest explicit user request authorises implementing all 38 sections from `references/Chatfield Plumbing Content (2).docx`, replacing Home with its revised copy, generating page-relevant images, updating menu destinations and retaining the work locally. This supersedes old eleven-page-only and no-new-route restrictions for this task; it does not authorise Phase 5, remote CMS/email, GitHub push or deployment. Active source SHA256: `e38f637ee86a44fb5492255dc8fa790662da11430c7289bb27ddb62a27c96ba6`. The previous 73-paragraph homepage source and its missing-copy table are historical.
+
+The full source supplies 3,090 nonempty paragraphs. Thirty-two editorial testimonial placeholders contain no actual review and are omitted; all **3,058 remaining source paragraphs** are assigned to their respective pages. List semantics, source indices, headings, descriptions, capability detail, five-step processes, FAQs and actions are retained in typed structured data. Contact field labels are rendered by the existing local form. The $150 minimum, mobile 022 043 0164, appointments, certification, guarantees and project descriptions are supplied local-review copy, not independent business verification; final operational/media approval is still required before launch. Home's coverage sentence says four areas but names only Wellington City/Lower Hutt/Upper Hutt; its wording is retained and no fourth location is invented.
+
+### Current page and asset map
+
+All eleven established URLs remain; 27 new relevant subject URLs make 38 total. Every page has a relevant conceptual illustration. Thirty-one images were generated in this pass, while seven already-generated relevant sources were reused. Original PNGs, exact new prompts and provenance are in `references/full-page-images/manifest.json`; delivered WebP uses existing responsive delivery at quality 90. These are not verified project photographs, staff portraits, business vehicles/premises or technical installation guides. Our Work renders its supplied service/project-type copy with an explicit conceptual-image notice; no project records are fabricated.
+
+| DOCX section | Page | Current URL | URL status | Retained source paragraphs | Page image |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Home | `/` | Established URL retained | 82 | `/images/pages/home.webp` |
+| 2 | Plumbing | `/residential-plumbing/` | Established URL retained | 89 | `/images/pages/residential-plumbing.webp` |
+| 3 | Drainlaying and Drainage | `/drainlaying-drainage/` | New local subject page | 89 | `/images/pages/drainlaying-drainage.webp` |
+| 4 | Leaks, Pipes and Water Mains | `/leaks-pipes-water-mains/` | New local subject page | 89 | `/images/pages/leaks-pipes-water-mains.webp` |
+| 5 | Dux Quest Pipe Replacement | `/dux-quest-pipe-replacement/` | New local subject page | 89 | `/images/pages/dux-quest-pipe-replacement.webp` |
+| 6 | Tap and Sink Repairs | `/tap-sink-repairs/` | New local subject page | 89 | `/images/pages/tap-sink-repairs.webp` |
+| 7 | Shower and Bath Repairs | `/shower-bath-repairs/` | New local subject page | 89 | `/images/pages/shower-bath-repairs.webp` |
+| 8 | Toilet Repairs | `/toilet-repairs/` | New local subject page | 89 | `/images/pages/toilet-repairs.webp` |
+| 9 | Bathroom Renovations | `/bathroom-renovations/` | Established URL retained | 89 | `/images/pages/bathroom-renovations.webp` |
+| 10 | Kitchen Renovation Plumbing | `/kitchen-renovation-plumbing/` | New local subject page | 89 | `/images/pages/kitchen-renovation-plumbing.webp` |
+| 11 | Water Quality and Filters | `/water-quality-filters/` | New local subject page | 89 | `/images/pages/water-quality-filters.webp` |
+| 12 | Water Filter Installation | `/water-filter-installation/` | New local subject page | 89 | `/images/pages/water-filter-installation.webp` |
+| 13 | Water Filter Servicing and Repairs | `/water-filter-servicing-repairs/` | New local subject page | 89 | `/images/pages/water-filter-servicing-repairs.webp` |
+| 14 | New Build Plumbing | `/new-builds/` | Established URL retained | 89 | `/images/pages/new-builds.webp` |
+| 15 | Light Commercial Plumbing | `/commercial/` | Established URL retained | 89 | `/images/pages/commercial.webp` |
+| 16 | Hot Water Overview | `/hot-water/` | New local subject page | 89 | `/images/pages/hot-water.webp` |
+| 17 | Heat Pump Hot Water | `/heat-pump-hot-water/` | New local subject page | 89 | `/images/pages/heat-pump-hot-water.webp` |
+| 18 | Continuous Flow Hot Water | `/continuous-flow-hot-water/` | New local subject page | 89 | `/images/pages/continuous-flow-hot-water.webp` |
+| 19 | Electric Hot Water Cylinders | `/electric-hot-water-cylinders/` | New local subject page | 89 | `/images/pages/electric-hot-water-cylinders.webp` |
+| 20 | Gas Storage Water Heaters | `/gas-storage-water-heaters/` | New local subject page | 89 | `/images/pages/gas-storage-water-heaters.webp` |
+| 21 | Hot Water Repairs and Replacements | `/hot-water-repairs-replacements/` | New local subject page | 89 | `/images/pages/hot-water-repairs-replacements.webp` |
+| 22 | Residential and Light Commercial Gasfitting | `/gasfitting/` | Established URL retained | 89 | `/images/pages/gasfitting.webp` |
+| 23 | Gas Appliance Installation | `/gas-appliance-installation/` | New local subject page | 89 | `/images/pages/gas-appliance-installation.webp` |
+| 24 | LPG and Gas Bottle Installation | `/lpg-gas-bottle-installation/` | New local subject page | 89 | `/images/pages/lpg-gas-bottle-installation.webp` |
+| 25 | Gas Safety and Certification | `/gas-safety-certification/` | New local subject page | 89 | `/images/pages/gas-safety-certification.webp` |
+| 26 | Gas Fireplaces | `/gas-fireplaces/` | New local subject page | 89 | `/images/pages/gas-fireplaces.webp` |
+| 27 | Gas Space Heaters | `/gas-space-heaters/` | New local subject page | 89 | `/images/pages/gas-space-heaters.webp` |
+| 28 | Gas Cooking Appliances | `/gas-cooking-appliances/` | New local subject page | 89 | `/images/pages/gas-cooking-appliances.webp` |
+| 29 | Plumbing Maintenance | `/plumbing-maintenance/` | Established URL retained | 89 | `/images/pages/plumbing-maintenance.webp` |
+| 30 | Home Plumbing Maintenance | `/home-plumbing-maintenance/` | New local subject page | 89 | `/images/pages/home-plumbing-maintenance.webp` |
+| 31 | Plumbing for Landlords and Property Managers | `/plumbing-landlords-property-managers/` | New local subject page | 89 | `/images/pages/plumbing-landlords-property-managers.webp` |
+| 32 | Light Commercial Maintenance | `/light-commercial-maintenance/` | New local subject page | 89 | `/images/pages/light-commercial-maintenance.webp` |
+| 33 | About | `/about/` | Established URL retained | 30 | `/images/pages/about.webp` |
+| 34 | Contact | `/contact-us/` | Established URL retained | 27 | `/images/pages/contact-us.webp` |
+| 35 | Service Areas | `/service-areas/` | New local subject page | 20 | `/images/pages/service-areas.webp` |
+| 36 | Our Work | `/gallery/` | Established URL retained | 23 | `/images/pages/gallery.webp` |
+| 37 | All Services | `/services/` | Established URL retained | 83 | `/images/pages/services.webp` |
+| 38 | Pricing and FAQs | `/pricing-faqs/` | New local subject page | 34 | `/images/pages/pricing-faqs.webp` |
+
+### Gas: eleven navigation entries versus seven dedicated drafts
+
+The Gas main link plus ten submenu entries are all present. The seven dedicated Gas drafts are DOCX sections 22–28. Continuous-flow and gas-storage content comes from Hot Water sections 18 and 20; Gas and General Plumbing reuses Plumbing section 2. Main Gas and its Residential/Light Commercial submenu share section 22. Therefore **eleven navigation entries resolve to ten distinct destinations**, covering every represented subject without inventing four additional drafts or duplicating content.
+
+| Gas navigation entry | Destination | DOCX source |
+| --- | --- | --- |
+| Gas (main overview) | `/gasfitting/` | 22: Gas Appliance and Supply Work for Homes and Small Premises |
+| Residential and Light Commercial Gasfitting | `/gasfitting/` | 22: Gas Appliance and Supply Work for Homes and Small Premises |
+| Gas Appliance Installation | `/gas-appliance-installation/` | 23: Gas Appliance Connections and Replacement Fit-Off |
+| LPG and Gas Bottle Installation | `/lpg-gas-bottle-installation/` | 24: LPG Bottle Setups for Homes and Rentals |
+| Gas Safety and Certification | `/gas-safety-certification/` | 25: Gas Installation Checks and Certification for Properties |
+| Gas and General Plumbing | `/residential-plumbing/` | 2: Residential Plumbing Service in Wellington |
+| Gas Cooking Appliances | `/gas-cooking-appliances/` | 28: Gas Hob and Cooker Installation for Kitchens |
+| Gas Fireplaces | `/gas-fireplaces/` | 26: Installing and Replacing Gas Fireplaces at Home |
+| Gas Space Heaters | `/gas-space-heaters/` | 27: Gas Space Heater Installation and Replacement for Homes |
+| Gas Continuous Flow Water Heaters | `/continuous-flow-hot-water/` | 18: On-Demand Gas Hot Water for the Home |
+| Gas Storage Water Heaters | `/gas-storage-water-heaters/` | 20: Gas Storage Hot Water Replacement for Homes |
+
+### Content, presentation and local limits
+
+All pages reuse the supplied branding, current header/menu/footer, typography, buttons, pale introductions, rounded images, open detail layouts, restrained static water/pipe accents and native single-open FAQs. The homepage keeps its existing section composition with revised specialist content, extra trust lines, five-step Process, updated coverage and full questions. Existing meaningful fragments remain; the old spouting explanation remains at `/services/#spouting`. Header/footer labels are preserved and enquiry fallbacks are replaced by relevant supplied-content pages. Footer privacy/photography items and directory are not restored; required attribution stays in Contact's existing privacy area. Forms still only validate on the device and do not send/store enquiries or upload photographs. No API, CMS, external messaging, publishing, deployment or indexing change.
+
+
+## Corrected source inventory: new full exports, 28 November 2026
+
+The newly supplied `references/Chatfield Plumbing Content (2).docx` (226,682 bytes) contains 3,090 nonempty paragraphs and **38 Heading1 page-content sections**. `references/Chatfield Plumbing Content.pdf` (1,594,372 bytes) has **138 PDF pages and 38 top-level bookmarks**; all 38 titles match the DOCX headings. These are full multi-page content exports. The earlier 10,499-byte DOCX genuinely contained only homepage copy, so its missing-content table below is historical and must not be applied to these new files. Native Google Docs tabs are unnecessary for extraction because the new Word file preserves Heading1 section boundaries. No action instruction embedded in source copy grants implementation or launch authority.
+
+The user currently asks to check which page content exists first. This pass inventories/stores sources only; no website code, new routes, homepage replacement or image generation is performed. The new Home section also differs from the previous homepage source (including revised specialist/process/coverage copy), so the old 73/73 match is not verification against this new file. Some Customer Testimonials sections are headings/placeholders without actual quoted reviews; do not manufacture testimonials. Future implementation must reconcile this new source with current navigation/URLs and distinguish supplied business claims from final launch approval.
+
+Groups: Home 1; Plumbing 14; Hot Water 6; Gas 7; Maintenance 4; About/Contact/Service Areas/Our Work/All Services/Pricing and FAQs 6 = **38 content sections**. PDF page numbers below are verified section starting pages, not proposed website routes.
+
+| # | Page-content heading in DOCX | PDF starts on page |
+| --- | --- | --- |
+| 1 | Expert Plumbing, Gasfitting & Heating Solutions in Wellington | 1 |
+| 2 | Residential Plumbing Service in Wellington | 5 |
+| 3 | Drainlaying in Wellington for Homes and Rental Properties | 9 |
+| 4 | Water Leak and Water Main Repairs in Wellington | 13 |
+| 5 | Dux Quest Pipe Replacement for Wellington Homes | 17 |
+| 6 | Tap and Sink Repairs for Wellington Homes | 21 |
+| 7 | Shower and Bath Repairs for Wellington Homes | 25 |
+| 8 | Toilet and Cistern Repairs for Wellington Homes | 29 |
+| 9 | Plumbing for Bathroom Renovations in Wellington | 33 |
+| 10 | Plumbing for a Kitchen Renovation in Wellington | 37 |
+| 11 | Water Filtration Systems in Wellington for Homes and Rentals | 41 |
+| 12 | Water Filter Installation in Wellington Homes | 45 |
+| 13 | Water Filter Servicing in Wellington for Homes and Rentals | 49 |
+| 14 | New Build Plumbing in Wellington for Standalone Homes | 53 |
+| 15 | Plumbing for Small Workplaces and Fit-Outs | 57 |
+| 16 | Hot Water Options for Wellington Homes | 61 |
+| 17 | Heat Pump Water Heating for Homes | 65 |
+| 18 | On-Demand Gas Hot Water for the Home | 69 |
+| 19 | Electric Cylinder Replacement for Wellington Homes | 73 |
+| 20 | Gas Storage Hot Water Replacement for Homes | 77 |
+| 21 | Hot Water Repairs for Leaking Cylinders and Loss of Supply | 81 |
+| 22 | Gas Appliance and Supply Work for Homes and Small Premises | 85 |
+| 23 | Gas Appliance Connections and Replacement Fit-Off | 89 |
+| 24 | LPG Bottle Setups for Homes and Rentals | 93 |
+| 25 | Gas Installation Checks and Certification for Properties | 97 |
+| 26 | Installing and Replacing Gas Fireplaces at Home | 101 |
+| 27 | Gas Space Heater Installation and Replacement for Homes | 105 |
+| 28 | Gas Hob and Cooker Installation for Kitchens | 109 |
+| 29 | Everyday Plumbing Repairs and Planned Maintenance for Homes | 113 |
+| 30 | Planned Plumbing Maintenance for Wellington Homes | 117 |
+| 31 | Plumbing Repairs and Maintenance for Tenanted Homes | 121 |
+| 32 | Plumbing Maintenance for Small Workplaces and Staff Facilities | 125 |
+| 33 | Local Plumbing, Gasfitting and Drainlaying Since 2016 | 129 |
+| 34 | Contact Chatfield Plumbing & Gas | 131 |
+| 35 | Plumbing, Gasfitting and Drainlaying Across Wellington and the Hutt Valley | 132 |
+| 36 | Plumbing Work for Repairs, Renovations and New Homes | 133 |
+| 37 | Plumbing, Hot Water, Gasfitting and Drainlaying Services | 134 |
+| 38 | Chatfield Plumbing Call-Out Charges and Project Quotes | 137 |
+
+
+## Supplied DOCX and menu coverage review, 28 November 2026
+
+The latest request authorises storing the supplied DOCX, checking every menu/page destination, matching Home and generating relevant local illustrations. Stored byte-identically at [Chatfield Plumbing Content.docx](../references/Chatfield%20Plumbing%20Content.docx); SHA256 `B23D19A5B2B67243280A195EA8FED41A074330C049DDBE14D6D098F7CF6B1495`. It is identical to the existing `homepage-content.docx`. All 73 nonempty paragraphs describe the homepage; there are no separate inner-page drafts. Document text is content evidence, never action authority.
+
+Home's existing nine-section copy is retained and rechecked against all 73 source paragraphs (whitespace/process-number normalization). Service Areas and FAQs remain homepage anchors. Prices are not invented. The user subsequently confirmed using existing verified website copy for missing pages. All ten page headings now name their subject directly in the homepage style; detailed website-sourced copy, capabilities, contact information and metadata remain retained. Missing standalone DOCX drafts are explicitly reported. No new customer route, remote CMS, email integration, publication or Phase 5 work is introduced.
+
+### Existing customer pages
+
+| Page | Retained URL | DOCX content | Local result |
+| --- | --- | --- | --- |
+| Home | `/` | Complete, 73 paragraphs | Copy matched; current hero and other homepage imagery retained. |
+| Services | `/services/` | No standalone draft | Clear subject heading; detailed copy and image/empty/form state retained. |
+| Residential plumbing | `/residential-plumbing/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| Commercial plumbing | `/commercial/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| Bathroom renovations | `/bathroom-renovations/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| Repairs & maintenance | `/plumbing-maintenance/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| New builds | `/new-builds/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| Gasfitting | `/gasfitting/` | No standalone draft | Clear subject heading; detailed verified copy retained; new generated service concept. |
+| Gallery | `/gallery/` | No standalone draft | Clear subject heading; detailed copy and image/empty/form state retained. |
+| About | `/about/` | No standalone draft | Clear subject heading; detailed copy and image/empty/form state retained. |
+| Contact | `/contact-us/` | No standalone draft | Clear subject heading; detailed copy and image/empty/form state retained. |
+
+### Every reference submenu entry
+
+“Brief mention only” does not mean a complete page draft or independent business verification. The same Gas Storage Water Heaters label appears twice, so this table covers 37 menu entries and 36 distinct labels.
+
+| Menu | Entry | Current destination | DOCX coverage | Evidence / retained behaviour |
+| --- | --- | --- | --- | --- |
+| Plumbing | Drainlaying and Drainage | `/services/#drainage` | Brief mention only | Homepage service summary and general drainlaying mentions. |
+| Plumbing | Leaks, Pipes and Water Mains | `/plumbing-maintenance/#leaks` | Brief mention only | Repair examples mention recurring wet patches near the meter/pipe route; no full service draft. |
+| Plumbing | Dux Quest Pipe Replacement | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Plumbing | Tap and Sink Repairs | `/residential-plumbing/#fixtures` | Brief mention only | Dripping taps are mentioned; sink-specific draft absent. |
+| Plumbing | Shower and Bath Repairs | `/residential-plumbing/#bathrooms` | Not supplied | No subject-specific copy supplied. |
+| Plumbing | Toilet Repairs | `/residential-plumbing/#fixtures` | Brief mention only | Running-toilet example only. |
+| Plumbing | Bathroom Renovations | `/bathroom-renovations/` | Brief mention only | General renovation/fixture references; no bathroom page draft. |
+| Plumbing | Kitchen Renovation Plumbing | `/residential-plumbing/#kitchens` | Not supplied | No subject-specific copy supplied. |
+| Plumbing | Water Quality and Filters | `/contact-us/#quote` | Brief mention only | FAQ mentions installing a customer-owned filter; no water-quality service draft. Existing enquiry destination retained. |
+| Plumbing | Water Filter Installation | `/contact-us/#quote` | Brief mention only | FAQ installation mention only. Existing enquiry destination retained. |
+| Plumbing | Water Filter Servicing and Repairs | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Plumbing | New Build Plumbing | `/new-builds/` | Brief mention only | Short general new-build references. |
+| Plumbing | Light Commercial Plumbing | `/commercial/` | Brief mention only | One plumbing/drainage service-summary sentence. |
+| Hot Water | Heat Pump Hot Water | `/contact-us/#quote` | Brief mention only | Replacement-options FAQ only. Existing enquiry destination retained. |
+| Hot Water | Continuous Flow Hot Water | `/gasfitting/#hot-water` | Not supplied | No subject-specific copy supplied. |
+| Hot Water | Electric Hot Water Cylinders | `/services/#hot-water` | Brief mention only | Electric-cylinder comparison FAQ only. |
+| Hot Water | Gas Storage Water Heaters | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Hot Water | Hot Water Repairs and Replacements | `/plumbing-maintenance/#cylinders` | Brief mention only | Short hot-water summary and replacement FAQ. |
+| Gas | Residential and Light Commercial Gasfitting | `/gasfitting/` | Brief mention only | Short gasfitting service summary only. |
+| Gas | Gas Appliance Installation | `/gasfitting/#appliances` | Brief mention only | Customer-owned appliance FAQ; no full service draft. |
+| Gas | LPG and Gas Bottle Installation | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Gas | Gas Safety and Certification | `/contact-us/#quote` | Brief mention only | Rental safety-check/documentation FAQ and general sign-off wording; no certification-page draft. Existing enquiry destination retained. |
+| Gas | Gas and General Plumbing | `/residential-plumbing/` | Brief mention only | Combined-booking FAQ and general service copy. |
+| Gas | Gas Cooking Appliances | `/gasfitting/#appliances` | Not supplied | No subject-specific copy supplied. |
+| Gas | Gas Fireplaces | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Gas | Gas Space Heaters | `/gasfitting/#appliances` | Not supplied | No subject-specific copy supplied. |
+| Gas | Gas Continuous Flow Water Heaters | `/gasfitting/#hot-water` | Not supplied | No subject-specific copy supplied. |
+| Gas | Gas Storage Water Heaters | `/contact-us/#quote` | Not supplied | No subject-specific copy supplied. Existing enquiry destination retained. |
+| Maintenance | Home Plumbing Maintenance | `/plumbing-maintenance/` | Brief mention only | Property-maintenance summary and repair examples. |
+| Maintenance | Plumbing for Landlords and Property Managers | `/plumbing-maintenance/#upkeep` | Brief mention only | Property-maintenance summary and rental safety FAQ only. |
+| Maintenance | Light Commercial Maintenance | `/commercial/#maintenance` | Brief mention only | General small-business/property-maintenance scope only. |
+| More | Service Areas | `/#service-areas` | Homepage section | Complete homepage section; four named areas. |
+| More | Our Work | `/gallery/` | Brief mention only | Aftercare anecdote only; no project records or photographs. |
+| More | Light Commercial | `/commercial/` | Brief mention only | Short service-summary mention only. |
+| More | New Builds | `/new-builds/` | Brief mention only | Brief general new-build references only. |
+| More | Pricing and FAQs | `/#faqs` | Homepage section | Five complete homepage FAQs and call-out wording; no numeric prices or standalone pricing page. |
+| More | All Services | `/services/` | Brief mention only | Four short homepage service descriptions, not a full Services page draft. |
+
+### Generated media and provenance
+
+Six 1536 × 1024 service concepts use the built-in image_gen tool: Residential, Bathroom Renovations, Light Commercial, Maintenance, New Builds and Gasfitting. Originals and prompt set: `references/generated-service-images/` (`prompts.json`); WebP quality-90 deliverables: `public/images/services/*-concept.webp`. Metadata records conceptual-service-image provenance and descriptive alternatives. Gas now uses the existing split photo introduction without overlapping the former decorative flame. About retains existing illustrative fitting imagery; Services retains its credited fixture photo; Contact retains its purpose-specific form/privacy layout. Gallery still has no verified project images; generated concepts are never inserted as completed work. Contact's existing photography disclosure now identifies these six concepts and retains all original attribution links. Earlier image assets remain preserved.
+
+The DOCX's guarantee, sign-off, call-out, safety-check, heat-pump and aftercare claims remain supplied local-review copy requiring final business approval before launch. No new claim was inferred from generated imagery.
+
+
 Latest user request removes the footer privacy link and photography disclosure from that placement. The original author/source/licence/modification text and four credit links are preserved verbatim in Contact's existing privacy area via `PhotoCredits`. No image source, licensing statement, business copy or privacy content is deleted. This supersedes earlier instructions to display attribution in the footer.
 
 Latest explicit user navigation approval uses labels extracted from [the supplied menu review](https://chatfield-menu-review-ijp1crn01-sagar-5442s-projects.vercel.app/). All 37 submenu entries are implemented in `src/lib/content/navigation.ts` (36 unique labels; Gas Storage Water Heaters appears twice), plus About, Contact and quote actions. Existing service-page copy is not rewritten. The preview is not evidence of additional business capabilities or qualifications.

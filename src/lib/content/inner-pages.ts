@@ -1,4 +1,5 @@
 import type { ContentImage, ContentLink } from "./types";
+import { serviceIllustration } from "./service-illustrations";
 
 export type InnerPageKind = "services" | "residential" | "commercial" | "bathrooms" | "maintenance" | "new-builds" | "gas" | "gallery" | "about" | "contact";
 
@@ -27,24 +28,6 @@ export interface InnerPageContent {
 }
 
 const origin = "https://chatfieldplumbing.co.nz";
-const pipework: InnerPageContent["image"] = {
-  src: "/images/installation-pipework.webp", width: 1349, height: 450,
-  alt: "A tradesperson working on exposed pipework beside a concrete wall", position: "55% 50%",
-  sourceUrl: `${origin}/wp-content/uploads/2022/04/HP_Slider02-1.jpg`,
-  provenance: "existing-service-image", caption: "Illustrative installation imagery from our existing website.",
-};
-const repair: InnerPageContent["image"] = {
-  src: "/images/repair-detail.webp", width: 1349, height: 450,
-  alt: "A wrench being used on a chrome waste-pipe connection beneath a basin", position: "52% 50%",
-  sourceUrl: `${origin}/wp-content/uploads/2022/04/HP_Slider01.jpg`,
-  provenance: "existing-service-image", caption: "Illustrative repair imagery from our existing website.",
-};
-const basin: InnerPageContent["image"] = {
-  src: "/images/chrome-fixture.webp", width: 384, height: 466,
-  alt: "A polished chrome mixer tap beside a white ceramic basin",
-  sourceUrl: `${origin}/wp-content/uploads/2022/03/img-02.jpeg`,
-  provenance: "existing-service-image", caption: "Fixture detail from our existing service imagery; not a project photograph.",
-};
 const fittings: InnerPageContent["image"] = {
   src: "/images/plumbing-fittings.webp", width: 1349, height: 450,
   alt: "Hands adjusting a connection on a polished plumbing fitting", position: "62% 50%",
@@ -57,7 +40,7 @@ const fittings: InnerPageContent["image"] = {
 export const innerPages: InnerPageContent[] = [
   {
     slug: "services", kind: "services", label: "Services", eyebrow: "Plumbing · drainage · gasfitting",
-    heading: "Good plumbing.\nEvery part connected.",
+    heading: "Plumbing, Drainage &\nGasfitting Services in Wellington",
     introduction: "From the fittings in your home to the pipework beneath a new build, Chatfield works on residential and light-commercial plumbing across the Wellington region.",
     seo: { title: "Plumbing & Gas Services | Chatfield Wellington", description: "Explore Chatfield’s Wellington plumbing, drainage, gasfitting, hot-water and spouting services, with repairs, renovations and new-build installations." },
     sourceUrls: [`${origin}/services/`, `${origin}/`], service: false,
@@ -71,10 +54,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "residential-plumbing", kind: "residential", label: "Residential plumbing", eyebrow: "For the place you call home",
-    heading: "Plumbing for\neveryday living.",
+    heading: "Residential Plumbing\nServices in Wellington",
     introduction: "Repairs, fittings and installations for Wellington-region homes. From a dripping tap to a kitchen alteration, we work on the systems you use every day.",
     seo: { title: "Residential Plumbing | Chatfield Wellington", description: "Household plumbing across Wellington: taps, showers, appliance connections, water mains, drainage, kitchens, bathrooms and hot-water systems." },
-    sourceUrls: [`${origin}/residential-plumbing/`, `${origin}/`], service: true, image: basin,
+    sourceUrls: [`${origin}/residential-plumbing/`, `${origin}/`], service: true, image: serviceIllustration("residential", "Illustrative home kitchen with a chrome mixer tap and white sink"),
     topics: [
       { id: "fixtures", heading: "Fixtures, fittings and repairs", paragraphs: ["Tap and fixture repairs, replacements and upgrades, shower repairs or replacements, and help with blocked sinks, toilets, basins and showers."], items: ["Taps, showers, toilets and basins", "Leaking pipework and water-main repair or replacement", "Blocked fixtures and household drainage"], link: { label: "Looking for maintenance?", href: "/plumbing-maintenance/" } },
       { id: "kitchens", heading: "A kitchen that works for you", paragraphs: ["Plumbing for kitchen alterations and upgrades, including dishwasher, washing-machine and fridge-water installations. We also repair and replace waste-disposal units."], items: ["Appliance water and waste connections", "Kitchen taps, sinks and fittings", "Waste-disposal repairs and replacements"] },
@@ -87,10 +70,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "commercial", kind: "commercial", label: "Commercial plumbing", eyebrow: "For Wellington’s working spaces",
-    heading: "Practical plumbing.\nFor your premises.",
+    heading: "Light Commercial\nPlumbing in Wellington",
     introduction: "Plumbing, drainage and gasfitting for light-commercial properties across the Wellington region, from installations and renovations to ongoing maintenance.",
     seo: { title: "Light Commercial Plumbing | Chatfield Wellington", description: "Discuss light-commercial plumbing in Wellington, including installations, renovations, drainage, gasfitting, maintenance, spouting and downpipes." },
-    sourceUrls: [`${origin}/commercial/`, `${origin}/`], service: true, image: pipework,
+    sourceUrls: [`${origin}/commercial/`, `${origin}/`], service: true, image: serviceIllustration("commercial", "Illustrative light-commercial kitchenette with a stainless steel sink"),
     topics: [
       { id: "installations", heading: "Installations and alterations", paragraphs: ["Plumbing for new and altered premises, including fixtures, water connections and drainage. Tell us about your property and the proposed work so we can discuss its suitability and scope."], link: { label: "New-build installations", href: "/new-builds/" } },
       { id: "drainage", heading: "Water, waste and drainage", paragraphs: ["Drainage design and installation for builds and renovations, stormwater systems, sewer repairs and alterations, and improvements to existing drainage."], link: { label: "Drainage service details", href: "/services/#drainage" } },
@@ -102,10 +85,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "bathroom-renovations", kind: "bathrooms", label: "Bathroom renovations", eyebrow: "A space shaped around you",
-    heading: "A fresh start\nfor your bathroom.",
+    heading: "Bathroom Plumbing\nRenovations in Wellington",
     introduction: "Full or partial bathroom plumbing renovations, fixture upgrades and alterations for homes across the Wellington region.",
     seo: { title: "Bathroom Renovations | Chatfield Wellington", description: "Discuss full or partial bathroom plumbing renovations, fixture upgrades and coordination with other trades through Chatfield in Wellington." },
-    sourceUrls: [`${origin}/bathroom-renovations/`, `${origin}/residential-plumbing/`], service: true, image: basin,
+    sourceUrls: [`${origin}/bathroom-renovations/`, `${origin}/residential-plumbing/`], service: true, image: serviceIllustration("bathroom", "Illustrative bathroom with a basin, bath and shower"),
     topics: [
       { id: "renovation", heading: "A full renovation or a focused change", paragraphs: ["You may be changing the whole bathroom or updating selected fittings. Chatfield works on full and partial renovation plumbing, alterations and upgrades."], items: ["Showers, baths and bathroom taps", "Toilets, vanities and basins", "Fixture replacement and plumbing alterations"] },
       { id: "coordination", heading: "Bring the work together", paragraphs: ["Bathroom renovations can involve a tiler, electrician and other trades as well as plumbing. Discuss the coordination needed for your project and agree who is responsible for arranging and contracting each part of the work."], link: { label: "Plumbing for a new build", href: "/new-builds/" } },
@@ -116,10 +99,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "plumbing-maintenance", kind: "maintenance", label: "Repairs & maintenance", eyebrow: "Keep the everyday working",
-    heading: "Small leaks.\nImportant repairs.",
+    heading: "Plumbing Repairs &\nMaintenance in Wellington",
     introduction: "Plumbing repairs and ongoing maintenance for Wellington-region homes and light-commercial properties. Call the office to discuss the problem and availability.",
     seo: { title: "Plumbing Repairs & Maintenance | Chatfield Wellington", description: "Enquire about leaking taps, burst pipes, blocked drains, fixture replacements, cylinder leaks and planned plumbing maintenance in Wellington." },
-    sourceUrls: [`${origin}/plumbing-maintenance/`, `${origin}/`], service: true, image: repair,
+    sourceUrls: [`${origin}/plumbing-maintenance/`, `${origin}/`], service: true, image: serviceIllustration("maintenance", "Illustrative basin waste connection with an adjustable wrench"),
     topics: [
       { id: "leaks", heading: "Leaks and pipework", paragraphs: ["Leaking taps, burst pipes and water-main leaks can all be raised with Chatfield. Repairs and replacements depend on the plumbing issue and the condition of the existing installation."], items: ["Tap and fixture leaks", "Burst pipes and leaking pipework", "Water-main repair and replacement"] },
       { id: "blockages", heading: "Fixtures and blocked drainage", paragraphs: ["Enquiries include blocked sinks, toilets, basins and showers, drainage problems and replacement fixtures. Let us know which fittings are affected and where the issue is occurring."], link: { label: "Drainage and sewer work", href: "/services/#drainage" } },
@@ -131,10 +114,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "new-builds", kind: "new-builds", label: "New builds", eyebrow: "From the ground up",
-    heading: "New-build plumbing.\nFrom the ground up.",
+    heading: "New Build Plumbing &\nDrainage in Wellington",
     introduction: "Plumbing and drainage installations for new homes and light-commercial builds, working with owners, builders and architects across the Wellington region.",
     seo: { title: "New Build Plumbing | Chatfield Wellington", description: "New-build plumbing and drainage in Wellington, including bathroom fixtures, gas connections and coordination with owners, builders and architects." },
-    sourceUrls: [`${origin}/new-builds/`, `${origin}/`], service: true, image: pipework,
+    sourceUrls: [`${origin}/new-builds/`, `${origin}/`], service: true, image: serviceIllustration("new-builds", "Illustrative timber-framed build showing water and waste pipework"),
     topics: [
       { id: "installations", heading: "From pipework to the final fittings", paragraphs: ["New-build plumbing includes the water and waste connections behind the rooms you use, along with bathroom, shower, toilet, vanity and bath installations."], link: { label: "Bathroom plumbing", href: "/bathroom-renovations/" } },
       { id: "drainage", heading: "Plan the systems together", paragraphs: ["Drainage design and installation, stormwater systems and gas connections can form part of the build’s wider plumbing requirements. Discuss the scope alongside the plans and proposed fixtures."], link: { label: "Gas connections and hot water", href: "/gasfitting/" } },
@@ -145,10 +128,10 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "gasfitting", kind: "gas", label: "Gasfitting", eyebrow: "Connections that matter",
-    heading: "Gasfitting.\nHot water. Home.",
+    heading: "Gasfitting & Gas Hot Water\nin Wellington",
     introduction: "Gas connections, appliances and gas hot-water installation and repair for homes and light-commercial properties in the Wellington region.",
     seo: { title: "Gasfitting & Gas Hot Water | Chatfield Wellington", description: "Chatfield gasfitting in Wellington: gas connections, cooktops, heaters and gas hot-water installation and repair, including Rinnai Infinity systems." },
-    sourceUrls: [`${origin}/gasfitting/`, `${origin}/`], service: true,
+    sourceUrls: [`${origin}/gasfitting/`, `${origin}/`], service: true, image: serviceIllustration("gas", "Illustrative kitchen gas cooktop with unlit burners"),
     topics: [
       { id: "hot-water", heading: "Hot water that fits the property", paragraphs: ["Gas hot-water installation and repair includes Rinnai Infinity continuous-flow systems. Discuss system selection, the supply connection, installation and testing as part of the work required for your property."], link: { label: "Cylinder and other hot-water services", href: "/services/#hot-water" } },
       { id: "appliances", heading: "Cooktops, heaters and connections", paragraphs: ["Gasfitting services include gas connections, cooktops and heaters, alongside gas-system fault and leak enquiries. Contact the office to discuss the specific appliance, system and work involved."], link: { label: "Discuss gasfitting requirements", href: "/contact-us/#quote" } },
@@ -159,7 +142,7 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "gallery", kind: "gallery", label: "Gallery", eyebrow: "Chatfield Plumbing & Gas",
-    heading: "Our work,\nin view.",
+    heading: "Our Work: Plumbing,\nDrainage & Gasfitting",
     introduction: "Plumbing, drainage and gasfitting across the Wellington region.",
     seo: { title: "Work Gallery | Chatfield Plumbing & Gas", description: "Chatfield’s work gallery. No project photographs are currently published here; contact the team to discuss your plumbing, drainage or gasfitting requirements." },
     sourceUrls: [`${origin}/gallery/`], service: false, topics: [],
@@ -168,7 +151,7 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "about", kind: "about", label: "About", eyebrow: "Local people. A hands-on approach.",
-    heading: "Wellington based.\nOwner led.",
+    heading: "About Chatfield\nPlumbing & Gas",
     introduction: "Started by Richard Chatfield in 2016, Chatfield Plumbing & Gas works on residential and light-commercial plumbing, drainage and gasfitting throughout the Wellington region.",
     seo: { title: "About Chatfield Plumbing & Gas | Wellington", description: "Meet the owner-led Wellington plumbing business started by Richard Chatfield in 2016, working on repairs, renovations, hot water and new builds." },
     sourceUrls: [`${origin}/about/`, `${origin}/`], service: false, image: fittings,
@@ -182,7 +165,7 @@ export const innerPages: InnerPageContent[] = [
   },
   {
     slug: "contact-us", kind: "contact", label: "Contact", eyebrow: "Let’s get started",
-    heading: "Contact Chatfield.\nTalk about your project.",
+    heading: "Contact Chatfield\nPlumbing & Gas",
     introduction: "A repair, renovation or a new build? Get in touch to discuss your plumbing, drainage or gasfitting requirements in the Wellington region.",
     seo: { title: "Contact Chatfield Plumbing & Gas | Request a Quote", description: "Contact Chatfield’s Wellington office on 04 979 6576 or email richard@cpg.kiwi to discuss plumbing, drainage, gasfitting or a quote." },
     sourceUrls: [`${origin}/contact-us/`], service: false,

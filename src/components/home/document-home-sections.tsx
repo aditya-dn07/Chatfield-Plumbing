@@ -56,7 +56,18 @@ export function DocumentProblems({ content }: { content: DocumentContent["proble
   </div></section>;
 }
 
-export function DocumentProcess({ content }: { content: DocumentContent["process"] }) {
+function ProcessStepIcon({ index }: { index: number }) {
+  const paths = [
+    "M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-7l-6 4v-4H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3ZM7 10h.1m4.9 0h.1m4.9 0h.1",
+    "M15 15l6 6M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM7 10h6m-3-3v6",
+    "M8 4H4v18h16V4h-4M8 2h8v5H8V2Zm-1 12 3 3 6-6",
+    "m5 3 4 4-2 3-3-2-2-4a6 6 0 0 0 7 9l9 9 3-3-9-9a6 6 0 0 0-7-7Zm10 5 4-5 3 3-5 4M3 21l6-6",
+    "M12 2 3 6v6c0 5 5 8 9 10 4-2 9-5 9-10V6l-9-4Zm-4 10 3 3 5-6",
+  ];
+  return <svg className="process-step-icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d={paths[index % paths.length]}/></svg>;
+}
+
+export function DocumentProcess({ content, enhanced = false }: { content: DocumentContent["process"]; enhanced?: boolean }) {
   return <section className="document-process document-section" aria-label={content.heading}><div className="container document-process-layout">
     <div className="document-process-intro"><DocumentHeading content={content} />
       <svg className="process-pipe-illustration" viewBox="0 0 280 160" fill="none" aria-hidden="true" focusable="false">
@@ -68,7 +79,7 @@ export function DocumentProcess({ content }: { content: DocumentContent["process
       </svg>
     </div>
     <ol className="document-process-list">{content.steps.map((step, index) => <li key={step.title}>
-      <span className="document-step" aria-hidden="true"><SectionEmblem label={index === 0 ? "Common Questions" : index === 1 ? "Get Started" : "Local Specialists"} /></span><div className="document-step-copy"><span className="document-step-number" aria-hidden="true">0{index + 1}</span><h3>{step.title}</h3><p>{step.description}</p></div>
+      <span className="document-step" aria-hidden="true">{enhanced ? <ProcessStepIcon index={index}/> : <SectionEmblem label={index === 0 ? "Common Questions" : index === 1 ? "Get Started" : "Local Specialists"} />}</span><div className="document-step-copy"><span className="document-step-number" aria-hidden="true">0{index + 1}</span><h3>{step.title}</h3><p>{step.description}</p></div>
     </li>)}</ol>
   </div></section>;
 }
