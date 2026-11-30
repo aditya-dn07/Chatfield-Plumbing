@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ButtonLink, TextLink } from "@/components/ui/links";
 import { DrainagePattern, TemperatureMarkers } from "@/components/visuals/industry-details";
 import { ServiceIcon } from "@/components/visuals/icons";
-import { Bubbles, EdgePipe, FooterTap, SectionEmblem, WaterRibbon } from "@/components/visuals/section-accents";
+import { Bubbles, EdgePipe, SectionEmblem, WaterRibbon } from "@/components/visuals/section-accents";
 import { WaterFlow } from "@/components/visuals/water-flow";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { PhotoCredits } from "@/components/ui/photo-credits";
@@ -204,6 +204,5 @@ export function InnerPage({ page }: { page: InnerPageContent }) {
       {page.kind !== "gallery" && <RelatedServices links={page.related} />}
       <PageCTA page={page} />
     </>}
-    <div className="inner-footer-waterline" aria-hidden="true"><WaterFlow idPrefix={`inner-footer-${page.slug}`} /><FooterTap /></div>
   </>;
 }

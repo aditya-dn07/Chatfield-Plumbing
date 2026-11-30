@@ -1,3 +1,4 @@
+import { ServiceAreaMap } from "@/components/layout/service-area-map";
 import { documentPages } from "@/lib/content/document-pages";
 import type { ReactNode } from "react";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -14,5 +15,5 @@ export default function WebsiteLayout({ children }: { children: ReactNode }) {
     activePaths: documentPages.filter((page) => page.group === groupForMenu[menu.label] && !["about", "contact-us"].includes(page.slug)).map((page) => `/${page.slug}/`),
     content: <NavigationPanel menu={menu} />,
   }));
-  return <><a className="skip-link" href="#main-content">Skip to main content</a><SiteHeader name={business.name} logo={business.headerLogo} phone={business.phone} menus={menus} />{children}<SiteFooter /></>;
+  return <><a className="skip-link" href="#main-content">Skip to main content</a><SiteHeader name={business.name} logo={business.headerLogo} phone={business.phone} menus={menus} />{children}<ServiceAreaMap/><SiteFooter /></>;
 }

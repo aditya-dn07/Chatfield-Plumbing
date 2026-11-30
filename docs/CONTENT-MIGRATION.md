@@ -1,5 +1,19 @@
 # Website Audit and Content Migration
 
+## Call-button label update — 30 November 2026
+
+Latest user preference replaces the presentation label “Call Now” everywhere with the existing office number **04 979 6576**. Shared CTA pairs, menu contact strips and the mobile menu use the same verified number and unchanged tel destination. Stored source-document copy remains intact. This supersedes the prior approved Call Now action-label exception; no contact facts or routes change.
+
+## Regional map and visual section breaks — 30 November 2026
+
+Added a regional Google Maps view showing the existing named service areas (Wellington, Lower Hutt and Upper Hutt); it uses only fixed region-centre coordinates. No office address, business pin, exact service-radius polygon or extra coverage claim was invented. The iframe uses a public external map and preserves its provider attribution. Initial blank OSM rendering was replaced before completion. Source copy and conceptual photos remain, with no new project/staff claims. Header restores the original office number in an outline call button. Wave/bubble decorations are replaced with trade-style rules and stronger common-section separation. These explicit requests authorise the corresponding Home/shared presentation changes locally, without publishing or later-phase authority.
+
+
+## Approved CTA-label and presentation exceptions — 30 November 2026
+
+The latest request explicitly allows the nine listed Home/shared presentation changes. Stored DOCX body copy, image mapping, routes, phone/email/hours and business claims remain unchanged. Visible call buttons are standardised to “Call Now” with the existing office tel destination; marketing quote/call actions are paired, consecutive source action runs are consolidated, and the Our Services quote action on Home is removed. These are approved action/presentation exceptions to literal source rendering. Menu uppercase and heading/caption capitalisation use CSS; the three trust statements retain their complete original wording. Get Started phone/email remain actionable but lose emphasis, its Facebook is removed, and footer hours gain a clock. No new operational claims or launch authority.
+
+
 ## Section-image mapping and repetition clarification — 30 November 2026
 
 User explicitly chose “Har page ke andar repeat na ho”: the same relevant visual may be reused across different pages, but not twice within one page, including its hero. All 301 inner DOCX sections plus retained spouting/privacy now have dedicated entries in `src/lib/content/inner-section-images.json` (303 placements). The mapping records semantic subject, role, alt, dimensions and conceptual provenance. Hash checking removed identical files under different filenames. Every page passes source/file uniqueness.

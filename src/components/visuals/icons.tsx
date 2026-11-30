@@ -37,3 +37,7 @@ export function BusinessFactIcon({ name }: { name: "owner" | "location" | "home"
     {name === "calendar" && <><rect x="5" y="7" width="22" height="22" rx="3" /><path d="M10 3v8m12-8v8M5 15h22m-16 6h2m6 0h2m-10 4h2" /></>}
   </svg>;
 }
+
+export function QuoteIcon() {
+  return <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-7l-6 4v-4H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"/><path d="M7 10h.1m4.9 0h.1m4.9 0h.1"/></svg>;
+}

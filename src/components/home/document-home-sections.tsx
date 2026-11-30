@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { ResponsiveImage as Image } from "@/components/ui/responsive-image";
 import Link from "next/link";
-import { ButtonLink } from "@/components/ui/links";
+import { ContactActions } from "@/components/ui/contact-actions";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Chevron, ServiceIcon } from "@/components/visuals/icons";
 import { documentHomepage } from "@/lib/content/homepage-document";
@@ -32,7 +32,7 @@ export function DocumentSpecialists({ content }: { content: DocumentContent["spe
     <DocumentPhoto image={content.image} />
     <div className="document-copy"><DocumentHeading content={content} />
       <ul className="document-checklist">{content.points.map((point) => <li key={point}><CheckMark /><span>{point}</span></li>)}</ul>
-      <ButtonLink href={content.cta.href}>{content.cta.label}</ButtonLink>
+      <ContactActions quoteHref={content.cta.href.startsWith("tel:")?"#quote":content.cta.href}/>
     </div>
   </div></section>;
 }
@@ -43,7 +43,7 @@ export function DocumentServices({ content }: { content: DocumentContent["servic
     <ul className="service-list">{content.items.map((service) => <li key={service.label}>
       <Link className="service-link" href={service.href}><ServiceIcon name={service.icon} /><span className="service-name">{service.label}</span><p className="service-summary">{service.description}</p><WaterRibbon /></Link>
     </li>)}</ul>
-    <div className="document-centered-action"><ButtonLink href={content.cta.href}>{content.cta.label}</ButtonLink></div>
+    <div className="document-centered-action"><ContactActions quoteHref={content.cta.href.startsWith("tel:")?"#quote":content.cta.href}/></div>
   </div></section>;
 }
 
@@ -51,7 +51,7 @@ export function DocumentProblems({ content }: { content: DocumentContent["proble
   return <section className="document-problems document-section" aria-label={content.heading}><Bubbles /><div className="container document-split">
     <div className="document-copy"><DocumentHeading content={content} />
       <ul className="document-problem-list">{content.items.map((item) => <li key={item}>{item}</li>)}</ul>
-      <ButtonLink href={content.cta.href}>{content.cta.label}</ButtonLink>
+      <ContactActions quoteHref={content.cta.href.startsWith("tel:")?"#quote":content.cta.href}/>
     </div>
     <DocumentPhoto image={content.image} />
   </div></section>;
@@ -91,7 +91,7 @@ export function DocumentReasons({ content }: { content: DocumentContent["reasons
     <div className="document-reason-list">{content.items.map((item) => <article key={item.title}>
       <ServiceIcon name={item.icon} /><div><h3>{item.title}</h3><p>{item.description}</p></div>
     </article>)}</div>
-    <div className="document-centered-action"><ButtonLink href={content.cta.href}>{content.cta.label}</ButtonLink></div>
+    <div className="document-centered-action"><ContactActions quoteHref={content.cta.href.startsWith("tel:")?"#quote":content.cta.href}/></div>
   </div></section>;
 }
 
@@ -102,7 +102,7 @@ export function DocumentAreas({ content }: { content: DocumentContent["areas"] }
     <div className="document-copy"><DocumentHeading content={content} />
       {content.paragraphs.map((paragraph) => <p className="document-area-paragraph" key={paragraph}>{paragraph}</p>)}
       <ul className="document-area-list" aria-label="Service areas">{content.places.map((place) => <li key={place}><SectionEmblem label="Service Areas" />{place}</li>)}</ul>
-      <ButtonLink href={content.cta.href}>{content.cta.label}</ButtonLink>
+      <ContactActions quoteHref={content.cta.href.startsWith("tel:")?"#quote":content.cta.href}/>
     </div>
   </div></section>;
 }

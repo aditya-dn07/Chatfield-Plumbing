@@ -1,3 +1,4 @@
+import { ContactIcon, QuoteIcon } from "@/components/visuals/icons";
 import Link from "next/link";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 
@@ -9,8 +10,10 @@ interface LinkProps {
 
 export function ButtonLink({ href, children, className = "", variant = "primary" }: LinkProps & { variant?: "primary" | "secondary" }) {
   const classes = `button button--${variant} ${className}`;
-  if (href.startsWith("#") || href.startsWith("tel:") || href.startsWith("mailto:")) return <a href={href} className={classes}>{children}</a>;
-  return <Link href={href} prefetch={false} className={classes}>{children}</Link>;
+  const icon = href.startsWith("tel:") ? <ContactIcon name="phone"/> : typeof children === "string" && /quote/i.test(children) ? <QuoteIcon/> : null;
+  const content = <>{icon}{children}</>;
+  if (href.startsWith("#") || href.startsWith("tel:") || href.startsWith("mailto:")) return <a href={href} className={classes}>{content}</a>;
+  return <Link href={href} prefetch={false} className={classes}>{content}</Link>;
 }
 
 export function TextLink({ href, children, className = "" }: LinkProps) {

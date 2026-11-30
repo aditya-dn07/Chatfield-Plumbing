@@ -1,5 +1,5 @@
 import type { NavigationMenu } from "@/lib/content/navigation";
-import Link from "next/link";
+import { ContactActions } from "@/components/ui/contact-actions";
 
 // Static panel content stays server-rendered. Native links avoid hydrating
 // dozens of closed-menu link components or prefetching unseen destinations.
@@ -13,6 +13,6 @@ export function NavigationPanel({ menu }: { menu: NavigationMenu }) {
         </a></li>)}</ul>
       </section>)}
     </div>
-    <div className="menu-panel-footer"><span>Tell us about your property or project.</span><Link prefetch={false} className="button button--primary" href="/contact-us/#quote">Get a Quote</Link></div>
+    <div className="menu-panel-footer"><span>Tell us about your property or project.</span><ContactActions/></div>
   </>;
 }

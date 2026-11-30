@@ -1,3 +1,4 @@
+import { ContactActions } from "@/components/ui/contact-actions";
 import { innerSectionImage } from "@/lib/content/inner-section-images";
 import { HeroServiceCollage } from "@/components/home/hero-service-collage";
 import Link from "next/link";
@@ -10,7 +11,7 @@ import { QuoteForm } from "@/components/forms/quote-form";
 import { Hero, QuoteSection } from "@/components/home/home-sections";
 import { DocumentAreas, DocumentFAQ, DocumentProcess, DocumentReasons } from "@/components/home/document-home-sections";
 import { WaterFlow } from "@/components/visuals/water-flow";
-import { Bubbles, FooterTap, SectionEmblem, WaterRibbon } from "@/components/visuals/section-accents";
+import { Bubbles, SectionEmblem, WaterRibbon } from "@/components/visuals/section-accents";
 import { ContactIcon, ServiceIcon } from "@/components/visuals/icons";
 import { business } from "@/lib/content/business";
 import { homepage as retained } from "@/lib/content/homepage";
@@ -39,8 +40,8 @@ function subjectHref(label: string) {
 function Photo({image, priority=false}: {image:ContentImage;priority?:boolean}) {
   return <figure className="document-photo source-page-photo"><div><ResponsiveImage src={image.src} alt={image.alt} fill quality={90} preload={priority} sizes="(max-width: 767px) calc(100vw - 2rem), (max-width: 1439px) 46vw, 608px" /></div></figure>;
 }
-function Action({text,home=false}: {text:string;home?:boolean}) {
-  return <ButtonLink href={text.startsWith("Call ")?business.phone.href:home?"#quote":quoteHref} variant={text.startsWith("Call ")?"secondary":"primary"}>{text}</ButtonLink>;
+function Action({home=false}: {home?:boolean}) {
+  return <ContactActions quoteHref={home?"#quote":quoteHref}/>;
 }
 const formLabels = ["Your name","Phone number","Email address","Property address or suburb","Service needed","Tell us about the job"];
 function ContactValue({text}: {text:string}) {
@@ -56,7 +57,10 @@ function CopyBlocks({blocks, directory=false, contactForm=false,home=false}: {bl
       const items=[block];
       while(blocks[index+1]?.kind==="li") items.push(blocks[++index]);
       result.push(<ul className="capability-list" key={block.sourceIndex}>{items.map(item=><li key={item.sourceIndex}><ContactValue text={item.text}/></li>)}</ul>);
-    } else if(block.kind==="action") result.push(<div className="source-inline-action" key={block.sourceIndex}><Action text={block.text} home={home}/></div>);
+    } else if(block.kind==="action") {
+      result.push(<div className="source-inline-action" key={block.sourceIndex}><Action home={home}/></div>);
+      while(blocks[index+1]?.kind==="action") index++;
+    }
     else if(block.kind==="h3") {
       const href=directory?subjectHref(block.text):undefined;
       result.push(<h3 key={block.sourceIndex}>{href?<Link href={href}>{block.text}</Link>:block.text}</h3>);
@@ -142,7 +146,7 @@ function InnerIntro({page}: {page:DocumentPage}) {
     <p className="eyebrow"><ServiceIcon name={iconFor(page)}/>{page.eyebrow}</p><h1 id="page-title">{split>0?<>{page.heading.slice(0,split)}<span className="inner-title-accent">{page.heading.slice(split)}</span></>:page.heading}</h1>
     <p className="page-lead">{page.introduction}</p>
     {page.facts.length>0&&<ul className="source-hero-facts">{page.facts.map(fact=><li key={fact}>{fact}</li>)}</ul>}
-    <div className="page-actions">{(page.heroActions.length?page.heroActions:["Get a Quote"]).map((text,index)=><Action text={text} key={`${text}-${index}`}/>)}</div>
+    <div className="page-actions"><Action/></div>
   </div><Photo image={page.image} priority/></div></div><WaterFlow idPrefix={`document-intro-${page.slug}`}/></section>;
 }
 export function FullDocumentInnerPage({page}: {page:DocumentPage}) {
@@ -151,8 +155,7 @@ export function FullDocumentInnerPage({page}: {page:DocumentPage}) {
     {page.slug==="services"&&spouting&&<section id="spouting" className="document-section inner-content-section"><div className="container inner-section-media-layout"><div><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div><div className="inner-section-visual"><Photo image={innerSectionImage("services","spouting")}/></div></div></section>}
     {page.slug==="gallery"&&<div className="container source-concept-notice"><p>The images on this page are illustrative concepts. No verified Chatfield project photographs are currently published here.</p></div>}
     {page.slug==="contact-us"&&<section className="document-section" id="privacy"><div className="container inner-section-media-layout"><div className="source-section-copy"><h2>Privacy and this enquiry form.</h2>{retainedPages.find(page=>page.slug==="contact-us")?.topics[0].paragraphs.map(text=><p key={text}>{text}</p>)}<PhotoCredits/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us","privacy")}/></div></div></section>}
-    <nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ButtonLink href={quoteHref}>Get a Quote</ButtonLink></nav>
-    <div className="inner-footer-waterline" aria-hidden="true"><WaterFlow idPrefix={`document-footer-${page.slug}`}/><FooterTap/></div>
+    <nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ContactActions/></nav>
   </>;
 }
 function LocalTeamContent({section}: {section:DocumentSection}) {
@@ -176,7 +179,7 @@ function HomeSection({section,index}: {section:DocumentSection;index:number}) {
     const paragraphs=section.blocks.filter(block=>block.kind==="p"||block.kind==="li");
     return <DocumentReasons content={{eyebrow:section.eyebrow,heading:section.heading,description:paragraphs[0].text,items:paragraphs.slice(1).map((block,index)=>{const split=block.text.indexOf(". ");return{title:block.text.slice(0,split+1),description:block.text.slice(split+2),icon:(["building","plans","water","tools"] as const)[index%4]};}),cta:{label:"Get a Quote",href:"#quote"}}}/>;
   }
-  if(section.eyebrow==="Our Services") return <section className="document-services document-section" id="services"><div className="container"><div className="document-heading document-heading--centered"><SourceHeading section={section}/><p className="document-section-description">{section.blocks.find(block=>block.kind==="p")?.text}</p></div><ul className="service-list">{sectionItems(section).map((item,index)=><li key={item.title}><Link className="service-link" href={subjectHref(item.title)??quoteHref}><ServiceIcon name={(["water","hot-water","flame","tools"] as const)[index%4]}/><span className="service-name">{item.title}</span>{item.paragraphs.map(p=><p className="service-summary" key={p}>{p}</p>)}<WaterRibbon/></Link></li>)}</ul><div className="document-centered-action"><Action text="Get a Quote" home/></div></div></section>;
+  if(section.eyebrow==="Our Services") return <section className="document-services document-section" id="services"><div className="container"><div className="document-heading document-heading--centered"><SourceHeading section={section}/><p className="document-section-description">{section.blocks.find(block=>block.kind==="p")?.text}</p></div><ul className="service-list">{sectionItems(section).map((item,index)=><li key={item.title}><Link className="service-link" href={subjectHref(item.title)??quoteHref}><ServiceIcon name={(["water","hot-water","flame","tools"] as const)[index%4]}/><span className="service-name">{item.title}</span>{item.paragraphs.map(p=><p className="service-summary" key={p}>{p}</p>)}<WaterRibbon/></Link></li>)}</ul></div></section>;
   if(section.eyebrow==="Common Problems") return <section className="document-problems document-section"><Bubbles/><div className="container document-split"><div><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} home/></div></div><Photo image={commonProblemsImage}/></div></section>;
   if(index===0) return <section className="document-specialists document-section"><WaterRibbon/><div className="container document-split"><Photo image={getDocumentPage("about")!.image}/><div><SourceHeading section={section}/><LocalTeamContent section={section}/></div></div></section>;
   return <StandardSection section={section} page={home} index={index}/>;
@@ -184,5 +187,5 @@ function HomeSection({section,index}: {section:DocumentSection;index:number}) {
 export function FullDocumentHome() {
   const page=documentHome;
   const hero={identifier:page.eyebrow,heading:page.heading.replace("Gasfitting & Heating","\nGasfitting & Heating\n"),description:page.introduction,primary:{label:"Get a Quote",href:"#quote"},secondary:{label:"Call 04 979 6576",href:business.phone.href},facts:page.facts.slice(0,3).map((label,index)=>({label,icon:(["owner","plans","calendar"] as const)[index]})),image:page.image};
-  return <><Hero content={hero} media={<HeroServiceCollage/>}/><div className="container source-trust-line">{page.facts.slice(3).map(fact=><p key={fact}>{fact}</p>)}</div>{page.sections.map((section,index)=><HomeSection section={section} index={index} key={section.id}/>)}<div className="quote-waterline" aria-hidden="true"><WaterFlow idPrefix="full-document-home-footer"/><FooterTap/></div></>;
+  return <><Hero content={hero} media={<HeroServiceCollage/>}/><div className="container source-trust-line">{page.facts.slice(3).map((fact,index)=><div className="trust-point" key={fact}><span className="trust-point-icon">{index===0?<ContactIcon name="location"/>:index===1?<SectionEmblem label="Why Choose Us"/>:<ContactIcon name="clock"/>}</span><p>{fact}</p></div>)}</div>{page.sections.map((section,index)=><HomeSection section={section} index={index} key={section.id}/>)}</>;
 }

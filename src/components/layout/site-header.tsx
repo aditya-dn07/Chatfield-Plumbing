@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, type ReactNode, type MouseEvent, type PointerEvent as ReactPointerEvent, type FocusEvent, type SyntheticEvent } from "react";
 import type { ContentLink } from "@/lib/content/types";
-import { Chevron, ContactIcon } from "@/components/visuals/icons";
+import { Chevron, ContactIcon, QuoteIcon } from "@/components/visuals/icons";
 
 interface HeaderProps {
   name: string;
@@ -109,8 +109,8 @@ export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
         {moreMenu && desktopMenu(moreMenu)}
       </nav>
       <div className="header-actions">
-        <Link prefetch={false} className="button button--primary header-quote" href="/contact-us/#quote">Get a Quote</Link>
-        <a className="button button--primary header-phone" href={phone.href}><ContactIcon name="phone" /><span className="phone-label">{phone.label}</span><span className="sr-only mobile-call-label">Call {phone.label}</span></a>
+        <Link prefetch={false} className="button button--primary header-quote" href="/contact-us/#quote"><QuoteIcon/>Get a Quote</Link>
+        <a className="button button--secondary header-phone" href={phone.href}><ContactIcon name="phone" /><span className="phone-label">{phone.label}</span><span className="sr-only mobile-call-label">Call {phone.label}</span></a>
         <details className="mobile-navigation">
           <summary aria-label="Navigation menu"><span className="menu-lines" aria-hidden="true" /><span className="sr-only">Menu</span></summary>
           <nav className="mobile-menu" aria-label="Mobile navigation">
@@ -119,7 +119,8 @@ export function SiteHeader({ name, logo, phone, menus }: HeaderProps) {
             <Link prefetch={false} href="/about/" aria-current={current("/about/") ? "page" : undefined}>About</Link>
             <Link prefetch={false} href="/contact-us/" aria-current={current("/contact-us/") ? "page" : undefined}>Contact</Link>
             {moreMenu && mobileMenu(moreMenu)}
-            <Link prefetch={false} className="button button--primary mobile-menu-quote" href="/contact-us/#quote">Get a Quote</Link>
+            <Link prefetch={false} className="button button--primary mobile-menu-quote" href="/contact-us/#quote"><QuoteIcon/>Get a Quote</Link>
+            <a className="button button--secondary mobile-menu-call" href={phone.href}><ContactIcon name="phone"/>{phone.label}</a>
           </nav>
         </details>
       </div>

@@ -1,5 +1,20 @@
 # Chatfield Plumbing & Gas — Website Redesign
 
+**Current UI — latest rollback (30 November 2026):** reversed the last two decorative requests and restored the earlier wave/ribbon/bubble design, Process illustration and hero outline across all 38 pages. Removed technical/metallic pipe breakers. Number-labelled call buttons, typography, CTA pairs, footer clock and exact supplied full-width Google map remain. The decorative implementation entries below are historical and superseded. Local only.
+
+**Latest decorative direction (30 November 2026):** all 38 pages use slim metallic pipe breakers with small brass couplings and gas-valve variants, replacing water decoration and abstract angular rules. Faint pipe elbows, gas flames and threaded fittings support appropriate sections; no text or standalone icons appear inside breakers. Blue/white branding, copy, photos, typography, content geometry, map and controls remain. Static SVG/CSS only; local before Phase 5. See DESIGN for verification evidence.
+
+**Latest call-button update (30 November 2026):** all Call Now actions now show **04 979 6576**, retaining phone icons, outline styling and tel links. Lint/types/build, 38-page rendered-button checks and 15 responsive cases pass. Local only.
+
+**Latest correction (30 November 2026):** reverted the last wave-related UI redesign: original waves, ribbons, bubbles and prior common-section surfaces are restored; trade rules/navy enquiry bands are removed. Kept the outlined header office-number button. The full-width map now uses the user's exact supplied Google Maps embed URL, lazy loading, fullscreen and strict-origin-when-cross-origin referrer policy. Build/lint/types and five responsive/map-render checks pass. Local only.
+
+
+**Latest dividers/map/header update (30 November 2026):** replaced repeated water-wave/bubble decoration with clean trade-style rules and junction details. Common pricing/reasons/FAQ/enquiry areas have clearer section boundaries and contrasting surfaces, including a navy enquiry band. A shared full-width Wellington/Hutt Valley Google Maps view appears above the footer, with no business-address pin. Header call action is outlined and displays 04 979 6576. Build/lint/types, 76 broad page/layout checks, 4,944 links/four 404s and five focused responsive cases pass. Map rendering was visually verified; local only, no deployment or later-phase work.
+
+
+**Latest nine-point presentation refinement (30 November 2026):** header menus and dropdown links display uppercase; headings/hero category captions use consistent capitalisation. Trust points now have bold icon rows. Marketing CTAs are paired Get a Quote/Call Now with icons, except Home's Our Services where the quote action is removed as requested. Desktop split photos match their content-column height; phones retain natural image ratios. Get Started has normal-weight phone/email and no Facebook link. Footer hours include a clock; its white Facebook circle remains. This explicit request supersedes the previous homepage freeze for these changes only. Local only, before Phase 5.
+
+
 **Latest section-image update (30 November 2026):** all 37 inner pages now have topic-matched photos in all 301 DOCX sections plus the retained spouting/privacy sections (303 placements). As explicitly clarified, photos may be reused on other pages but never repeat within one page, including its hero. Source-file hash audit passes. Five new conceptual assets cover spouting, privacy, gas connections, fireplace planning and LPG connections; existing relevant images cover the other subjects. Homepage main HTML and full-page screenshots remain identical at 390/1440px. Build, all-page content/link/responsive checks, final targeted image checks and controls pass. No deployment or Phase 5.
 
 

@@ -1,5 +1,9 @@
 # Product Requirements Document
 
+**Current decorative authority — rollback (30 November 2026):** user explicitly reverses the last two prompts and requests the wave design again. Restore the complete appearance immediately preceding those requests, preserving all earlier content, media, typography, contact buttons, map and functionality. Both technical/pipe-fitting directions below are superseded; local only, no Phase 5.
+
+**Latest decorative authority (30 November 2026):** replace water-themed decoration and abstract angular breakers across all 38 local pages with reusable slim metallic pipe/brass-connector/gas-valve breakers and subtle pipe, flame and fitting backgrounds. Breakers contain no labels, headings or standalone icons. Avoid oversized pipes, clutter and tiled patterns. Preserve existing blue/white branding, content, images, typography, layout and functionality; no remote or Phase 5 authority.
+
 **Latest presentation authority (30 November 2026):** align all 37 inner pages with the current homepage spacing/design while leaving Home completely unchanged. Remove unbalanced empty heading columns using relevant imagery, contextual icons and compact content layouts; preserve complete copy, URLs, branding, all interactions and existing conceptual-image disclosures. Implemented locally with exact mobile/desktop homepage markup/screenshot comparison. This supersedes earlier restrictions on inner-page styling only; no Phase 5, remote or publishing authority.
 
 

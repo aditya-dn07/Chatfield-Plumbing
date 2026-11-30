@@ -1,5 +1,12 @@
 # Implementation, Testing and Deployment Roadmap
 
+**Current rollback (30 November 2026):** restored the wave UI from before the last two prompts; abstract and metallic pipe decorations are removed. Earlier number-button/map/typography/CTA/footer-clock updates remain. The technical-decoration completion notes below are superseded. Local only, no deployment or Phase 5.
+
+**Latest pipe/fitting decoration update (30 November 2026):** reusable slim metallic pipe breakers now have fixed-size brass couplings and gas-valve variants, plus restrained pipe elbows, gas flames and threaded-fitting backgrounds. Earlier abstract dividers/wave restoration are superseded; blue/white content surfaces/layout remain. Lint/types/build, 123 page/viewport comparisons, all 38 content/media/metadata/link/control signatures, 53 exact baseline layout comparisons and six interaction cases pass. Desktop/phone previews with loaded photos reviewed; no browser errors or enquiry POSTs. Evidence: `.cache/qa/trade-fittings-after.json`, `trade-fittings-controls.json`. Local only; no speed remeasurement, deployment or Phase 5 progression.
+
+**Latest map/section breaks (30 November 2026):** implemented neutral trade dividers instead of water waves/bubbles, distinct last-section surfaces, full-width regional Google map and outlined header phone number. Build/lint/types, 76 broad page/viewport cases, 4,944 links/four 404s and five focused responsive checks pass. Initial OSM blank render was resolved by testing and using the Google regional view; final map imagery and all three regional labels were visually reviewed. External map is the only requested integration; no form delivery, CMS, deployment or Phase 5 progression.
+
+
 **Latest inner-section images (30 November 2026):** completed all 303 inner section photo placements, with user-confirmed per-page non-repetition and all hero/section sources/file hashes unique within each of 37 pages. Five built-in ImageGen assets supplement existing relevant imagery. Build/lint/types, 114 broad responsive/content cases, 4,907 links/four 404s and inner controls pass; sixteen final targeted image cases and all-page static hash audit pass after specialised refinements. Home's final main HTML/full PNG match baseline at 390/1440px. Evidence: `.cache/qa/inner-section-image-*.json`. Local only; no Phase 5 or deployment.
 
 
