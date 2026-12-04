@@ -1324,6 +1324,31 @@ main h1,main h2,main h3,.hero-collage-label,.service-name,.site-footer h2 { text
 .document-home :is(.document-services,.document-process,.document-areas,.quote) { background:var(--water-wash); }
 .document-home .quote-panel { background:var(--white); }
 
+/* Mobile footer: balanced brand block, aligned link columns and clear contacts. */
+@media(max-width:767px) {
+ .site-footer.site-footer--complete.site-footer--updated { padding-block:2rem 1.5rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem 1.25rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-grid>* { min-width:0; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-brand { text-align:left; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-brand>a:first-child { display:flex; justify-content:flex-start; width:100%; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-brand img { width:11.5rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-brand>p { max-width:38ch; margin:1rem 0 0; line-height:1.65; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-brand>.footer-social { margin-top:.875rem; }
+ .site-footer.site-footer--complete.site-footer--updated h2 { margin-bottom:.65rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-grid nav li+li { margin-top:0; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-grid nav a { display:flex; align-items:center; min-height:2.5rem; padding:.4rem 0; line-height:1.5; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-useful-links,
+ .site-footer.site-footer--complete.site-footer--updated .footer-contact { padding-top:1.25rem; border-top:1px solid #ffffff26; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-contact>a { min-height:2.5rem; align-items:center; margin-top:.35rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-contact>a>svg { margin-top:0; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-contact>p { margin-top:.75rem; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-contact .footer-hours { max-width:none; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-bottom { display:flex; flex-direction:column; align-items:center; gap:.5rem; margin-top:1.5rem; padding-top:1rem; text-align:center; }
+ .site-footer.site-footer--complete.site-footer--updated .footer-marketing { align-self:center; max-width:100%; }
+ .footer-background>.edge-pipe { display:none; }
+ .footer-background>.water-bubbles { opacity:.1; }
+}
+
 .site-footer.site-footer--complete .footer-contact .footer-hours>span { min-width:0; }
 
 .site-header--mega .header-phone { color:var(--brand); background:white; border:1px solid var(--brand); }

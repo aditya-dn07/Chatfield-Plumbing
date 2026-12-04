@@ -1,0 +1,112 @@
+/* This surface is attached only to the 37 inner-page mains. */
+.surface { --inner-card-space:var(--inner-section-space); }
+.surface .pointGrid { display:grid; width:100%; grid-template-columns:repeat(var(--point-cols,2),minmax(0,1fr)); gap:1.25rem; list-style:none; margin:1.5rem 0 0; padding:0; }
+.surface .pointGrid>.pointItem { display:block; min-width:0; padding:0; margin:0; border:0; list-style:none; background:transparent; }
+.surface .pointGrid>.pointItem::before,.surface .pointGrid>.pointItem::after { content:none; display:none; }
+.surface .pointCard { display:flex; flex-direction:column; gap:1.1rem; min-width:0; height:100%; padding:1.5rem; background:white; border:1px solid #d2e2ef; border-radius:1rem; }
+.surface .pointIcon { display:flex; align-items:center; justify-content:center; flex:none; width:3rem; height:3rem; color:var(--brand); background:var(--water-wash); border:1px solid #d5e5f3; border-radius:.8rem; }
+.surface .pointIcon>svg { width:1.7rem; height:1.7rem; }
+.surface .pointText { min-width:0; line-height:1.7; overflow-wrap:anywhere; }
+.surface .pointText>p { margin:0; font-size:1rem; }
+.surface .pointText>p+p { margin-top:.75rem; }
+.surface .pointTitle { margin:0 0 .65rem; font-size:1.125rem; line-height:1.4; }
+.surface .pointTitle a { text-decoration:none; }
+.surface .pointTitle a:hover { color:var(--brand); }
+.surface .compact .pointCard { flex-direction:row; align-items:center; gap:.875rem; padding:1rem; }
+.surface .compact .pointIcon { width:2.4rem; height:2.4rem; border-radius:.65rem; }
+.surface .compact .pointIcon>svg { width:1.4rem; height:1.4rem; }
+.surface .compact .pointText>p { font-size:.875rem; line-height:1.6; }
+.surface .single { grid-template-columns:1fr; }
+.surface .summaryBoxes { display:block; width:100%; grid-column:1/-1; margin-top:1.5rem; padding:0; border:0; }
+.surface .summaryBoxes .pointGrid { margin:0; }
+.surface .summaryBoxes .pointCard { background:white; }
+.surface .cardSection { padding-block:var(--inner-card-space); }
+.surface .cardHeading { max-width:61rem; margin:0 auto 2rem; text-align:center; }
+.surface .cardHeading :global(.eyebrow) { justify-content:center; }
+.surface .cardHeading :global(.section-heading) h2 { max-width:34ch; margin-inline:auto; }
+.surface .cardHeading>p { max-width:76ch; margin:1.25rem auto 0; }
+.surface .splitHeading { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:start; gap:clamp(2rem,4vw,4rem); max-width:none; text-align:left; }
+.surface .splitHeading :global(.eyebrow) { justify-content:flex-start; }
+.surface .splitHeading :global(.section-heading) h2 { max-width:none; margin-inline:0; }
+.surface .headingDescription { min-width:0; }
+.surface .headingDescription>p { margin:0; max-width:none; }
+.surface .headingDescription>p+p { margin-top:1rem; }
+.surface .cardHeading+div>.pointGrid,.surface .cardSection>:global(.container)>.pointGrid { margin-top:0; }
+.surface .cardImageLayout { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,.85fr); align-items:start; gap:2rem; }
+.surface .cardImageLayout>.pointGrid { margin-top:0; --point-cols:2; }
+.surface .imageBox { min-width:0; padding:.65rem; border:1px solid #d2e2ef; border-radius:calc(var(--radius-photo) + .25rem); background:white; margin:0; }
+.surface .supportingImage { display:block; min-width:0; padding:0; }
+.surface .imageMedia { position:relative; overflow:hidden; aspect-ratio:1.35; border-radius:var(--radius-photo); background:var(--water-wash); }
+.surface .reasons { background:var(--water-wash); }
+.surface .benefitGrid { gap:1.5rem; }
+.surface .benefitGrid .pointCard { display:grid; grid-template-columns:3rem minmax(0,1fr); gap:1.25rem; padding:1.75rem; }
+.surface .featured { background:var(--brand); border-color:var(--brand); }
+.surface .featured .pointIcon { background:white; color:var(--brand); border-color:white; }
+.surface .featured .pointText,.surface .featured .pointText>p,.surface .featured .pointTitle { color:white; }
+.surface .pricing { background:white; }
+.surface .commonProcess :global(.document-section),.surface .commonFAQ :global(.document-section) { padding-block:var(--inner-section-space); }
+.surface .commonProcess :global(.document-process) { background:var(--water-wash); }
+.surface .commonProcess :global(.document-process-layout) { display:block; }
+.surface .commonProcess :global(.document-process-intro) { display:flex; align-items:center; justify-content:space-between; gap:2rem; }
+.surface .commonProcess :global(.document-process-intro) h2 { max-width:none; }
+.surface .commonProcess :global(.process-pipe-illustration) { flex:none; width:10rem; margin:0; }
+.surface .commonProcess :global(.document-step) { width:4rem; height:4rem; background:white; border:2px solid #86b6dc; border-radius:50%; box-shadow:0 0 0 7px #f6faff; }
+.surface .commonProcess :global(.document-step)::before,.surface .commonProcess :global(.document-step)::after { display:none; }
+.surface .commonProcess :global(.document-step-number) { display:block; width:max-content; padding:.35rem .55rem; margin-bottom:.65rem; background:white; border:1px solid #cfe3f4; border-radius:.35rem; }
+.surface .commonProcess :global(.document-step-copy) { min-width:0; }
+.surface .commonProcess :global(.document-process-list) h3 { min-height:0; font-size:1.0625rem; line-height:1.35; }
+.surface .commonProcess :global(.document-process-list) p { margin-top:.75rem; font-size:1rem; line-height:1.6; }
+.surface .commonFAQ :global(.document-faq) { position:relative; overflow:hidden; background:white; }
+.surface .commonFAQ :global(.document-faq) > :global(.container) { display:block; }
+.surface .commonFAQ :global(.document-heading--centered) { text-align:center; margin-inline:auto; }
+.surface .commonFAQ :global(.document-heading--centered) :global(.eyebrow) { justify-content:center; }
+.surface .commonFAQ :global(.document-heading--centered) h2 { max-width:30ch; margin-inline:auto; }
+.surface .commonFAQ :global(.document-faq-list) { display:grid; gap:.75rem; width:100%; max-width:62rem; margin:2rem auto 0; }
+.surface .commonFAQ :global(.document-faq-item) { background:#f8fbff; border:1px solid var(--line); border-radius:.875rem; }
+.surface .commonFAQ :global(.document-faq-item)>summary { min-height:4.25rem; padding:1.25rem 1.5rem; }
+.surface .commonFAQ :global(.document-faq-item)[open] { background:white; border-color:var(--water-detail); }
+.surface .commonFAQ :global(.document-faq-answer) { padding:0 1.5rem 1.5rem; }
+.surface .commonFAQ :global(.document-faq-answer) p { margin:0; border-top:1px solid var(--line); padding-top:1rem; }
+@media(min-width:768px) {
+  .surface .commonProcess :global(.document-process-list) p { font-size:.9375rem; }
+  .surface .commonProcess :global(.document-process-list) { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:1.75rem; margin-top:2rem; padding:0; }
+  .surface .commonProcess :global(.document-process-list)>li { display:block; padding:0; }
+  .surface .commonProcess :global(.document-step) { margin-bottom:1.25rem; }
+  .surface .commonProcess :global(.document-step-copy) { border:0; padding:0; }
+  .surface .commonProcess :global(.document-process-list)>li:not(:last-child)::after { top:1.8rem; bottom:auto; left:4rem; right:-1.75rem; width:auto; height:.4rem; border:1px solid #a9cfe9; background:#d5e9f8; border-radius:0; }
+}
+@media(max-width:1023px) {
+  .surface .pointGrid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .surface .single { grid-template-columns:1fr; }
+  .surface .cardImageLayout { grid-template-columns:1fr; }
+  .surface .cardImageLayout .imageBox { width:100%; max-width:40rem; margin-inline:auto; }
+}
+@media(min-width:768px) and (max-width:1023px) {
+  .surface .commonProcess :global(.document-process-list) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.25rem; }
+  .surface .commonProcess :global(.document-process-list)>li::after { display:none; }
+}
+@media(max-width:767px) {
+  .surface .commonProcess :global(.document-process-intro) { display:block; }
+  .surface .commonProcess :global(.process-pipe-illustration) { width:12rem; margin-top:1.25rem; }
+  .surface .commonProcess :global(.document-process-list) { display:grid; grid-template-columns:1fr; gap:0; margin-top:2rem; padding:0; }
+  .surface .commonProcess :global(.document-process-list)>li { position:relative; display:grid; grid-template-columns:4rem minmax(0,1fr); gap:1.75rem; padding:0 0 2rem; }
+  .surface .commonProcess :global(.document-process-list)>li:last-child { padding-bottom:0; }
+  .surface .commonProcess :global(.document-process-list)>li:not(:last-child)::after { top:3.75rem; bottom:-.3rem; left:1.65rem; right:auto; width:.7rem; height:auto; background:#d5e9f8; border-inline:2px solid #a9cfe9; border-block:0; }
+  .surface .commonProcess :global(.document-step) { margin:0; }
+  .surface .commonProcess :global(.document-step-copy) { padding-bottom:1.75rem; border-bottom:1px solid var(--line); }
+  .surface .commonProcess :global(.document-process-list)>li:last-child :global(.document-step-copy) { border:0; padding-bottom:0; }
+}
+@media(max-width:767px) {
+  .surface .pointGrid,.surface .single { grid-template-columns:1fr; }
+  .surface .pointCard { padding:1.25rem; }
+  .surface .cardHeading { text-align:left; }
+  .surface .splitHeading { grid-template-columns:1fr; gap:1.25rem; }
+  .surface .cardHeading :global(.eyebrow) { justify-content:flex-start; }
+  .surface .cardHeading :global(.section-heading) h2 { max-width:none; }
+  .surface .cardHeading>p { margin-top:1rem; }
+  .surface .benefitGrid .pointCard { grid-template-columns:2.75rem minmax(0,1fr); gap:1rem; padding:1.25rem; }
+  .surface .benefitGrid .pointIcon { width:2.75rem; height:2.75rem; }
+  .surface .commonFAQ :global(.document-faq-item)>summary { padding:1rem; gap:1rem; }
+  .surface .commonFAQ :global(.document-faq-answer) { padding:0 1rem 1rem; }
+  .surface .commonProcess :global(.document-process-list)>li { gap:1.25rem; }
+}

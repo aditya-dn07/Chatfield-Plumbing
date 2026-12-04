@@ -1,5 +1,9 @@
 # SEO Preservation and URL Migration
 
+## Service-page presentation verification — 4 December 2026
+
+The 31 service-page redesigns retain all 38 paths, source SEO titles/descriptions, self canonicals, Open Graph/Twitter values, JSON-LD identities, breadcrumb labels/targets and unconditional local-stage noindex policy. Every service page has one H1; all substantive source blocks and existing/legacy IDs remain. Only repeated marketing-action presentation and the redundant pre-map button row are omitted by explicit request. All Services remains in breadcrumbs/navigation. The local 38-page crawl resolves 4,696 internal links/fragments and preserves four real 404s. No redirects, sitemap, indexing, remote SEO or deployment change.
+
 ## Current 38-page local URL expansion
 
 The latest explicit request authorises the 27 additional document-subject paths listed in CONTENT-MIGRATION while preserving every one of the eleven established URLs. Each of the 38 pages has its supplied H1, source-based unique title/description, production-basis self canonical and WebPage identity; inner pages retain visible/structured breadcrumbs. Existing useful fragment targets are preserved as relevant aliases, including Home `#service-areas`, `#faqs`, `#quote`, Contact `#quote`/`#privacy` and legacy service topics. The previous spouting explanation remains on All Services at `#spouting`.

@@ -3536,14 +3536,14 @@
     },
     "how-to-check-availability-for-your-property": {
       "image": {
-        "src": "/images/pages/contact-us.webp",
+        "src": "/images/pages/enquiry-privacy.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
-        "sourceUrl": "references/full-page-images/contact-us.png",
+        "alt": "Conceptual closed enquiry folder and blank notebook on a desk",
+        "sourceUrl": "references/full-page-images/enquiry-privacy.png",
         "provenance": "conceptual-service-image"
       },
-      "subject": "contact-us",
+      "subject": "enquiry-privacy",
       "role": "enquiry"
     }
   },
@@ -3574,14 +3574,14 @@
     },
     "discuss-the-work-you-have-planned": {
       "image": {
-        "src": "/images/pages/contact-us.webp",
+        "src": "/images/pages/enquiry-privacy.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
-        "sourceUrl": "references/full-page-images/contact-us.png",
+        "alt": "Conceptual closed enquiry folder and blank notebook on a desk",
+        "sourceUrl": "references/full-page-images/enquiry-privacy.png",
         "provenance": "conceptual-service-image"
       },
-      "subject": "contact-us",
+      "subject": "enquiry-privacy",
       "role": "enquiry"
     }
   },
@@ -3662,14 +3662,14 @@
   "pricing-faqs": {
     "150-minimum-call-out-including-the-first-hour": {
       "image": {
-        "src": "/images/pages/contact-us.webp",
+        "src": "/images/pages/about.webp",
         "width": 1536,
         "height": 1024,
-        "alt": "Illustrative a simple plumbing planning desk with a phone, blank notebook, pencil, copper fitting and neatly folded blue cloth, natural daylight, no readable writing",
-        "sourceUrl": "references/full-page-images/contact-us.png",
+        "alt": "Illustrative a small owner-operated plumbing business workbench with well-kept hand tools, copper fittings and a folded plain blue work shirt, no people, names, logos or awards",
+        "sourceUrl": "references/full-page-images/about.png",
         "provenance": "conceptual-service-image"
       },
-      "subject": "contact-us",
+      "subject": "about",
       "role": "pricing"
     },
     "when-we-price-the-work-separately": {

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-04",
+  "assets": [
+    {
+      "name": "drain-inspection-access",
+      "prompt": "Use case: photorealistic-natural. Asset type: supporting website service photograph, landscape 3:2. Primary request: understated documentary close-up of a drain inspection access point next to an established weatherboard home in the Wellington region of New Zealand. Show a professional drain inspection camera on the ground beside an opened rectangular external inspection chamber, a small section of orange-brown clay drain visible below and gravel at the edge; camera cable enters the chamber naturally. No people. Ordinary used professional equipment, honest scale, slightly damp concrete and natural grass. Framing at low waist height, documentary DSLR photography, soft overcast New Zealand daylight, natural colours, moderate depth of field. This is an illustrative service concept, not a real business project. Avoid pristine CGI, luxury styling, duplicated fittings, impossible pipe connections, text, logos, watermark, flooding, graphic dirt or large excavation. Do not provide technical installation instructions. Create a clean, believable, non-dramatic trade-service photo.",
+      "original": "references/full-page-images/drain-inspection-access.png",
+      "delivery": "public/images/pages/drain-inspection-access.webp",
+      "mode": "built-in ImageGen",
+      "provenance": "conceptual-service-image"
+    },
+    {
+      "name": "hot-water-cupboard-assessment",
+      "prompt": "Use case: photorealistic-natural. Asset type: supporting website service photo, landscape 3:2. Create a candid documentary photograph of assessing a domestic hot water cupboard in an ordinary New Zealand home. A plain white cylindrical electric hot-water tank stands inside an open utility cupboard, the full tank visible with believable modest water pipework; on the nearby laundry bench sit a tape measure, a small torch and a paper floor plan with only faint indistinct lines and no readable text. No people, no brand logos, no certificates. Natural window daylight, real painted timber, light everyday wear, moderate depth of field, restrained natural colours. Professionally photographed, not glossy CGI, no wide-angle distortion. Illustrative concept only, not an actual business installation or technical diagram. Avoid impossible connections, duplicated hardware, elaborate valve arrays, water on the floor, staged luxury interiors, readable labels, watermark.",
+      "original": "references/full-page-images/hot-water-cupboard-assessment.png",
+      "delivery": "public/images/pages/hot-water-cupboard-assessment.webp",
+      "mode": "built-in ImageGen",
+      "provenance": "conceptual-service-image"
+    },
+    {
+      "name": "gas-cooktop-installation-planning",
+      "prompt": "Use case: photorealistic-natural. Asset type: supporting website service photo, landscape 3:2. Documentary photograph of a domestic gas appliance planning visit in a lived-in New Zealand kitchen. An unlit, clean, ordinary four-burner gas cooktop installed flush into a laminate bench; beside it, a folded appliance specification booklet showing only blurred grey diagrams and no readable text, a pencil and a compact tape measure. Three-quarter overhead composition showing the entire cooktop and adjacent measuring space, believable burner details and pan supports. Neutral overcast natural daylight, authentic materials and slight everyday wear, no excessive props, no people, no tools connected to gas, no gas lines exposed. Photorealistic, not rendered or glossy. Illustrative concept only, no claim of a real project. No flames, certificates, brands, logos, text, watermark, impossible equipment or decorative piping.",
+      "original": "references/full-page-images/gas-cooktop-installation-planning.png",
+      "delivery": "public/images/pages/gas-cooktop-installation-planning.webp",
+      "mode": "built-in ImageGen",
+      "provenance": "conceptual-service-image"
+    },
+    {
+      "name": "laundry-maintenance-check",
+      "prompt": "Use case: photorealistic-natural. Asset type: supporting website service photo, landscape 3:2. An authentic-looking documentary photograph of checking several plumbing maintenance items in an ordinary Wellington New Zealand home's laundry. Frame a slightly worn chrome laundry mixer, deep white utility sink and accessible ordinary white drain trap inside an open lower cabinet. On the dry bench beside the sink: a small torch, a simple checklist page with no readable text and one adjustable spanner. No people, no staged leak or flooding, no disconnected plumbing or how-to steps. Soft natural daylight, realistic shadows, slightly used but tidy finishes, straight geometry, moderate depth of field. Restrained professional trade photography rather than CGI or luxury lifestyle photography. This is a conceptual illustration, not a real business job. No logos, text, brand names, incorrect pipe connections, duplicated objects or watermarks.",
+      "original": "references/full-page-images/laundry-maintenance-check.png",
+      "delivery": "public/images/pages/laundry-maintenance-check.webp",
+      "mode": "built-in ImageGen",
+      "provenance": "conceptual-service-image"
+    }
+  ]
+}

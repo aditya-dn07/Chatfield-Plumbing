@@ -1,0 +1,254 @@
+/* Service-only styles. Home and site chrome never receive this root class. */
+.root { --service-space:var(--inner-section-space); }
+.root :global(.eyebrow) { gap:.7rem; letter-spacing:.12em; }
+.root :global(.eyebrow) svg { width:1.6rem; height:1.6rem; color:var(--brand); flex:none; }
+.root :global(.section-heading) h2 { font-size:var(--section-heading-size); max-width:26ch; }
+.root :global(.section-heading) :global(.eyebrow) { margin-bottom:1rem; }
+.root h3 { font-size:1.125rem; line-height:1.4; letter-spacing:-.025em; }
+.root :global(.contact-actions) { margin-top:1.75rem; }
+.root :global(.contact-actions) :global(.button) { white-space:normal; }
+.section { padding-block:var(--service-space); position:relative; }
+.sectionGrid { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(2rem,5vw,5rem); align-items:start; }
+.copy { min-width:0; line-height:1.7; }
+.copy>p+p { margin-top:1rem; }
+.copy h3+p { margin-top:.5rem; }
+.copy>h3:not(:first-child) { margin-top:1.5rem; }
+.copy>p { max-width:72ch; }
+.checks { display:grid; gap:1rem; list-style:none; margin-top:1.5rem; }
+.checks li { position:relative; padding-left:1.7rem; min-width:0; }
+.checks li::before { content:""; position:absolute; left:.1rem; top:.6em; width:.65rem; height:.35rem; border-left:2px solid var(--brand); border-bottom:2px solid var(--brand); transform:rotate(-45deg); }
+.photo { position:relative; min-width:0; margin:0; overflow:hidden; border-radius:var(--radius-photo); aspect-ratio:1.5; background:var(--water-wash); }
+.hero { padding:1.5rem 0 2.5rem; background:var(--water-wash); border-bottom:1px solid var(--line); }
+.heroGrid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem 3.5rem; align-items:center; margin-top:2rem; }
+.heroCopy { min-width:0; }
+.split .heroCopy { max-width:38rem; }
+.heroCopy h1 { margin-top:1rem; font-size:clamp(2rem,3.4vw,3rem); line-height:1.14; max-width:22ch; }
+.lead { margin-top:1.25rem; max-width:62ch; }
+.hero .photo { aspect-ratio:1.2; }
+.facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); grid-column:1/-1; gap:2rem; list-style:none; padding-top:1.5rem; border-top:1px solid #c9dff2; color:var(--ink); font-size:.875rem; line-height:1.6; }
+.facts li { padding-left:1.5rem; position:relative; }
+.facts li::before { content:""; width:.5rem; height:.5rem; border:1px solid var(--brand); border-radius:50%; position:absolute; left:0; top:.5em; }
+.heroCopy .inlineFacts [data-point-cards] { gap:.75rem; }
+.heroCopy .inlineFacts [data-point-cards]>li>article { padding:.625rem .875rem; }
+.leading .heroGrid { grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); }
+.leading .heroCopy { grid-column:2; grid-row:1; }
+.leading .photo { grid-column:1; grid-row:1; }
+.broad .heroGrid { grid-template-columns:minmax(0,1fr) minmax(0,.75fr); }
+.broad .heroCopy { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr); column-gap:4rem; align-items:start; }
+.broad .heroCopy>:global(.eyebrow) { grid-column:1/-1; }
+.broad .heroCopy h1 { grid-column:1; grid-row:2/4; max-width:24ch; }
+.broad .lead { margin-top:1rem; }
+.broad .heroCopy :global(.contact-actions) { grid-column:2; margin-top:1.25rem; }
+.broad .photo { grid-column:1/-1; aspect-ratio:3.5; }
+.broad .facts { padding-top:1.25rem; }
+/* Use the existing row gap equally above and below these page-specific photos. */
+.drainlayingHero .heroGrid>.facts,.bathroomHero .heroGrid>.facts,.newBuildsHero .heroGrid>.facts { margin-top:0; padding-top:0; }
+.introduction .checks { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 1.5rem; font-size:1rem; }
+.features { background:var(--water-wash); }
+.featureHeading { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.8fr); gap:3rem; align-items:end; margin-bottom:2.5rem; }
+/* Only explicitly selected Plumbing service sections use this composition. */
+.bathroomServicesIntro { display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,.85fr); gap:3rem; align-items:center; }
+.bathroomServicesCopy { margin-top:1.25rem; line-height:1.7; }
+.bathroomServicesCopy>p+p { margin-top:1rem; }
+.bathroomServiceCards { margin-top:2rem; }
+.features .bathroomServiceCards [data-point-cards] { margin-top:0; }
+@media(min-width:768px) {
+  .bathroomServicesIntro { align-items:stretch; }
+  .bathroomServicesIntro>div:last-child { position:relative; min-height:0; }
+  .bathroomServicesIntro [data-image-box] { position:absolute; inset:0; display:flex; flex-direction:column; }
+  .bathroomServicesIntro [data-image-box]>div { flex:1; min-height:0; aspect-ratio:auto; }
+}
+@media(min-width:768px) and (max-width:1023px) {
+  .bathroomServicesIntro { gap:2rem; }
+  .features .bathroomServiceCards [data-point-cards] { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:767px) {
+  .bathroomServicesIntro { grid-template-columns:1fr; gap:1.75rem; }
+  .bathroomServiceCards { margin-top:1.75rem; }
+}
+.featureList { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem 2.5rem; }
+.feature { min-width:0; padding-top:1.25rem; border-top:1px solid #c8dcef; }
+.featureMarker { display:flex; width:2.25rem; height:2.25rem; margin-bottom:1rem; color:var(--brand); }
+.featureMarker svg { width:100%; height:100%; }
+.feature .copy { font-size:1rem; }
+.featureComposition { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); gap:3rem; align-items:start; }
+.featureComposition .featureList { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.photoGrid { display:grid; gap:1rem; padding-top:1.25rem; }
+.photoGrid .photo:first-child { aspect-ratio:1.3; }
+.photoGrid .photo:last-child { width:80%; justify-self:end; aspect-ratio:1.6; }
+.rows .featureList { grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:4rem; }
+.rows .feature { display:grid; grid-template-columns:2rem minmax(0,1fr); gap:1rem; }
+.rows .featureMarker { width:2rem; height:2rem; margin:0; }
+.comparison .featureList { grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 3rem; }
+.comparison .featureComposition .featureList { grid-template-columns:1fr; }
+.comparison .feature { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:1rem; padding-block:1.5rem; }
+.comparison .featureMarker { display:none; }
+.comparison .feature .copy { display:contents; }
+.comparison .feature h3,.comparison .feature p { margin:0; }
+.checklist .featureList { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.checklist .feature { display:grid; grid-template-columns:1rem minmax(0,1fr); gap:1rem; }
+.checklist .featureMarker { width:.65rem; height:.65rem; border:1.5px solid var(--brand); border-radius:.15rem; margin-top:.45rem; }
+.checklist .featureMarker svg { display:none; }
+.checkSection .checks { margin-top:1.5rem; }
+.checkSection.list .checks { gap:1.25rem; }
+.checkSection.columns .sectionGrid { display:block; }
+.checkSection.columns :global(.section-heading) h2 { max-width:35ch; }
+.checkSection.columns .copy { margin-top:1.5rem; }
+.checkSection.columns .checks { grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.5rem; }
+.checkSection.columns .checks li { padding:1.25rem 0 0; border-top:2px solid var(--brand); }
+.checkSection.columns .checks li::before { display:none; }
+.options { border-top:1px solid #e5edf5; }
+.optionGrid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:4rem; align-items:center; }
+.optionGrid .copy { margin-top:1.5rem; }
+.optionGrid .photo { aspect-ratio:1.1; }
+.textOptions .optionGrid { display:block; }
+.textOptions .optionGrid>div { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:4rem; }
+.textOptions .copy { margin:0; }
+.process { background:var(--water-wash); }
+.steps { display:grid; gap:2rem; margin-top:2.5rem; list-style:none; }
+.steps li { min-width:0; }
+.stepNumber { display:flex; justify-content:center; align-items:center; width:2.75rem; height:2.75rem; border:1px solid var(--brand); color:var(--brand); background:white; border-radius:50%; font-size:.875rem; font-weight:750; margin-bottom:1.25rem; }
+.steps .copy { font-size:1rem; }
+.milestones .steps { grid-template-columns:repeat(5,minmax(0,1fr)); gap:1.75rem; }
+.stages .steps { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 4rem; }
+.stages .steps li { display:grid; grid-template-columns:2.75rem minmax(0,1fr); gap:1.25rem; padding-top:1.5rem; border-top:1px solid #c8dcef; }
+.stages .stepNumber { margin:0; border-radius:.5rem; }
+.stages .steps li:last-child { grid-column:1/-1; max-width:48rem; }
+.rail .processGrid { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:5rem; align-items:start; }
+.rail .steps { margin:0; gap:0; }
+.rail .steps li { position:relative; display:grid; grid-template-columns:2.75rem minmax(0,1fr); gap:1.5rem; padding-bottom:2rem; }
+.rail .steps li:last-child { padding-bottom:0; }
+.rail .steps li:not(:last-child)::before { content:""; position:absolute; top:2.75rem; bottom:0; left:1.35rem; border-left:1px solid #9fbfdd; }
+.rail .stepNumber { position:relative; z-index:1; margin:0; }
+.pricing { border-bottom:1px solid var(--line); }
+.reasons .sectionGrid { display:block; }
+.reasons :global(.section-heading) h2 { max-width:36ch; }
+.reasons .copy { margin-top:1.5rem; }
+.reasons .checks { grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 4rem; }
+.reasons .checks li { border-top:1px solid var(--line); padding-top:1.25rem; }
+.reasons .checks li::before { top:1.9rem; }
+.faq { background:var(--water-wash); }
+.faqGrid { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:4rem; align-items:start; }
+.questions { border-top:1px solid #bcd2e6; }
+.questions details { border-bottom:1px solid #bcd2e6; }
+.questions summary { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding-block:1.3rem; min-height:3.5rem; }
+.questions summary h3 { font-size:1rem; }
+.questions summary svg { color:var(--brand); flex:none; width:1rem; height:1rem; }
+.questions details[open] summary svg { transform:rotate(180deg); }
+.answer { padding:0 2.5rem 1.5rem 0; font-size:1rem; line-height:1.7; }
+.answer>p+p { margin-top:.75rem; }
+.wide .faqGrid { display:block; max-width:60rem; }
+.wide :global(.section-heading) { margin-bottom:2rem; }
+.wide :global(.section-heading) h2 { max-width:32ch; }
+.enquiryGrid { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:3rem; align-items:center; }
+.enquiry.residentialEnquiry { background:var(--water-wash); }
+.residentialEnquiry .enquiryGrid { padding:clamp(1.5rem,4vw,3rem); background:var(--white); border:1px solid #bed3e6; border-top:3px solid var(--brand); border-radius:var(--radius-photo); }
+.enquiry .copy { margin-top:1.25rem; max-width:65ch; }
+.enquiry :global(.contact-actions) { margin:0; flex-direction:column; min-width:12rem; }
+.enquiry.inset { background:white; }
+.enquiry.inset .enquiryGrid { padding:clamp(1.5rem,4vw,3rem); border-radius:var(--radius-photo); background:var(--water-wash); }
+
+/* Category choices change composition while sharing Home's brand tokens. */
+.plumbing .features.grid .featureMarker { margin-bottom:.75rem; }
+.plumbing .options.withPhoto .photo { order:-1; }
+.plumbing .options.withPhoto .optionGrid { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
+.hot-water .hero:not(.broad) .photo { aspect-ratio:.95; }
+.hot-water .broad .heroGrid { grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr); }
+.hot-water .broad .photo { grid-column:1; aspect-ratio:1.8; }
+.hot-water .broad .facts { grid-column:2; grid-row:2; grid-template-columns:1fr; align-content:center; align-self:stretch; border-top:0; border-left:1px solid #c9dff2; padding:1.5rem 0 1.5rem 2rem; }
+.hot-water .comparison .featureList { border-bottom:1px solid #c8dcef; }
+.hot-water .checkSection { background:white; }
+.hot-water .options { background:var(--water-wash); border:0; }
+.hot-water .process { background:white; border-bottom:1px solid var(--line); }
+.hot-water .pricing { background:var(--water-wash); border:0; }
+.hot-water .featureHeading { grid-template-columns:1fr; gap:1rem; max-width:52rem; }
+.gas .features { background:white; border-top:1px solid var(--line); }
+.gas .broad .photo { aspect-ratio:2.3; }
+.gas .featureMarker { border-radius:0; }
+.gas .rows .featureList { display:block; }
+.gas .rows .feature { grid-template-columns:2rem minmax(0,1fr); padding-block:1.5rem; }
+.gas .rows .feature .copy { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:2rem; }
+.gas .rows .feature p { margin:0; }
+.gas .checkSection { background:var(--water-wash); }
+.gas .options { border-top:0; }
+.gas .stepNumber { border-radius:.35rem; }
+.gas .faq { background:white; border-top:1px solid var(--line); }
+.gas .enquiry { background:var(--water-wash); }
+.gas .enquiry.inset { background:white; }
+.maintenance .featureHeading { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); }
+.maintenance .broad .heroGrid { grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr); }
+.maintenance .broad .photo { grid-column:2; aspect-ratio:1.6; }
+.maintenance .broad .facts { grid-column:1; grid-row:2; grid-template-columns:1fr; align-content:center; border-top:0; padding-top:0; }
+.maintenance .features { background:white; }
+.maintenance .checkSection { background:var(--water-wash); }
+.maintenance .checkSection .checks li { padding:1rem 0 1rem 1.75rem; border-bottom:1px solid #c8dcef; }
+.maintenance .checkSection .checks li::before { top:1.65rem; }
+.maintenance .checkSection.columns .checks li { border-top:0; border-bottom:1px solid #bcd2e6; padding-left:0; }
+.maintenance .pricing { background:var(--water-wash); border:0; }
+.maintenance .process { background:white; border-top:1px solid var(--line); }
+.maintenance .featureMarker { width:1.1rem; height:1.1rem; border:1.5px solid var(--brand); border-radius:.15rem; margin-top:.4rem; }
+.maintenance .featureMarker svg { display:none; }
+.maintenance .steps li { border-color:var(--line); }
+
+@media(min-width:768px) and (max-width:1023px) {
+  .heroGrid,.leading .heroGrid { gap:2rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .heroCopy h1 { font-size:2.25rem; }
+  .hero .photo,.hot-water .hero:not(.broad) .photo { aspect-ratio:.85; }
+  .broad .photo { aspect-ratio:2.7; }
+  .broad .heroCopy { gap:2rem; }
+  .featureComposition { gap:2rem; grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); }
+  .featureComposition .featureList { grid-template-columns:1fr; gap:1.25rem; }
+  .featureList { gap:2rem; }
+  .sectionGrid,.optionGrid,.textOptions .optionGrid>div,.faqGrid,.rail .processGrid { gap:2rem; }
+  .featureHeading { gap:2rem; }
+  .milestones .steps { grid-template-columns:repeat(3,minmax(0,1fr)); gap:2rem; }
+  .enquiryGrid { grid-template-columns:1fr; gap:1.5rem; }
+  .enquiry :global(.contact-actions) { flex-direction:row; justify-content:flex-start; }
+}
+@media(max-width:767px) {
+  .root :global(.section-heading) h2 { max-width:none; }
+  .hero { padding-top:1rem; padding-bottom:2rem; }
+  .heroGrid,.leading .heroGrid,.broad .heroGrid,.broad .heroCopy { display:flex; flex-direction:column; gap:1.75rem; align-items:stretch; }
+  .heroGrid { margin-top:1.5rem; }
+  .heroCopy h1 { max-width:24ch; }
+  .hero .photo,.hot-water .hero:not(.broad) .photo,.broad .photo { aspect-ratio:1.4; }
+  .hot-water .broad .photo,.gas .broad .photo,.maintenance .broad .photo { aspect-ratio:1.4; }
+  .hot-water .broad .facts,.maintenance .broad .facts { border-left:0; border-top:1px solid #c9dff2; padding:1.5rem 0 0; }
+  .broad .heroCopy { gap:0; }
+  .broad .heroCopy :global(.contact-actions) { margin-top:1.75rem; }
+  .lead,.broad .lead { margin-top:1.25rem; }
+  .facts { grid-template-columns:1fr; gap:.75rem; }
+  .sectionGrid,.optionGrid,.plumbing .options.withPhoto .optionGrid,.textOptions .optionGrid>div,.featureHeading,.maintenance .featureHeading,.featureComposition,.faqGrid,.rail .processGrid,.enquiryGrid { display:grid; grid-template-columns:1fr; gap:1.75rem; }
+  .introduction .checks { grid-template-columns:1fr; }
+  .featureHeading { margin-bottom:2rem; }
+  .featureList,.rows .featureList,.checklist .featureList,.comparison .featureList,.featureComposition .featureList { grid-template-columns:1fr; gap:1.5rem; }
+  .feature { padding-top:1rem; }
+  .grid .feature { display:grid; grid-template-columns:2rem minmax(0,1fr); gap:1rem; }
+  .grid .featureMarker { width:2rem; height:2rem; margin:0; }
+  .maintenance.grid .featureMarker,.maintenance .grid .featureMarker { width:1rem; height:1rem; margin-top:.4rem; }
+  .comparison .feature { display:block; padding-block:1.25rem; }
+  .comparison .feature .copy { display:block; }
+  .comparison .feature p { margin-top:.5rem; }
+  .comparison .featureList { gap:0; }
+  .photoGrid { grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); align-items:start; padding-top:0; gap:.75rem; }
+  .photoGrid .photo:first-child { aspect-ratio:.9; }
+  .photoGrid .photo:last-child { width:100%; margin-top:2rem; aspect-ratio:.9; }
+  .checkSection.columns .checks { grid-template-columns:1fr; gap:1.25rem; }
+  .checkSection.columns .checks li { padding-top:1rem; }
+  .plumbing .options.withPhoto .photo { order:0; }
+  .optionGrid .photo { aspect-ratio:1.4; }
+  .textOptions .copy { margin:0; }
+  .milestones .steps,.stages .steps { grid-template-columns:1fr; gap:1.5rem; }
+  .milestones .steps li,.stages .steps li { display:grid; grid-template-columns:2.75rem minmax(0,1fr); gap:1.25rem; padding:1.25rem 0 0; border-top:1px solid #c8dcef; }
+  .milestones .stepNumber { margin:0; }
+  .rail .steps { margin:0; }
+  .rail .steps li { gap:1.25rem; }
+  .reasons .checks { grid-template-columns:1fr; gap:1.25rem; }
+  .gas .rows .feature .copy { display:block; }
+  .gas .rows .feature p { margin-top:.5rem; }
+  .questions summary { gap:1rem; }
+  .answer { padding-right:1rem; }
+  .enquiry :global(.contact-actions) { min-width:0; margin:0; width:100%; flex-direction:row; }
+  .enquiry :global(.contact-actions) :global(.button) { flex:1 1 10rem; min-width:10rem; white-space:nowrap; }
+  .enquiry.inset .enquiryGrid { width:calc(100% - var(--gutter)*2); padding:1.5rem; }
+}
