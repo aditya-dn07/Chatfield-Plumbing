@@ -1,4 +1,5 @@
 import type { ReactNode, CSSProperties } from "react";
+import Link from "next/link";
 import { DocumentFAQ, DocumentProcess } from "@/components/home/document-home-sections";
 import { ResponsiveImage } from "@/components/ui/responsive-image";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -7,7 +8,7 @@ import { sectionItems, type DocumentSection } from "@/lib/content/document-pages
 import type { ContentImage, ServiceIconName } from "@/lib/content/types";
 import styles from "./inner-presentation.module.css";
 
-export interface PointItem { key:string|number; text?:string; title?:ReactNode; content?:ReactNode; icon?:ServiceIconName }
+export interface PointItem { key:string|number; text?:string; title?:ReactNode; content?:ReactNode; icon?:ServiceIconName; href?:string }
 function PointIcon({text,fallback="tools"}:{text:string;fallback?:ServiceIconName}) {
   if(/^(phone|mobile):/i.test(text))return <ContactIcon name="phone"/>;
   if(/^email:/i.test(text))return <ContactIcon name="email"/>;
@@ -19,12 +20,16 @@ function PointIcon({text,fallback="tools"}:{text:string;fallback?:ServiceIconNam
 export function PointCards({items,compact=false,columns,benefits=false,label}:{items:PointItem[];compact?:boolean;columns?:1|2|3;benefits?:boolean;label?:string}) {
   if(!items.length)return null;
   return <ul data-point-cards="true" data-point-density={compact?"compact":undefined} aria-label={label} className={`${styles.pointGrid} ${compact?styles.compact:""} ${columns===1?styles.single:""} ${benefits?styles.benefitGrid:""}`} style={{"--point-cols":columns??(items.length===3?3:2)} as CSSProperties}>
-    {items.map((item,index)=><li className={styles.pointItem} key={item.key}>
-      <article className={`${styles.pointCard} ${benefits&&index===0?styles.featured:""}`}>
+    {items.map((item,index)=>{
+      const classes=`${styles.pointCard} ${benefits&&index===0?styles.featured:""}`;
+      const content=<>
         <span className={styles.pointIcon} aria-hidden="true">{item.icon?<ServiceIcon name={item.icon}/>:<PointIcon text={item.text??(typeof item.title==="string"?item.title:"")}/>}</span>
         <div className={styles.pointText}>{item.title&&<h3 className={styles.pointTitle}>{item.title}</h3>}{item.content??(item.text&&<p>{item.text}</p>)}</div>
-      </article>
-    </li>)}
+      </>;
+      return <li className={styles.pointItem} key={item.key}>
+        {item.href?<Link href={item.href} prefetch={false} className={`${classes} ${styles.linkedCard}`} aria-label={typeof item.title==="string"?item.title:undefined}>{content}</Link>:<article className={classes}>{content}</article>}
+      </li>;
+    })}
   </ul>;
 }
 

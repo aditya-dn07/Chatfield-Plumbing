@@ -1,5 +1,9 @@
 # Implementation, Testing and Deployment Roadmap
 
+## Quote popup and sticky quote action — 5 December 2026
+
+Completed the requested local quote flow: the same Contact form opens in a native dialog from other pages, while all Contact-page quote actions scroll to its existing form. One sticky quote link follows the same rule. Shared form configuration and prefixed popup IDs retain all fields, validation, options and existing notices. All 38 page mains/footers match their prior hashes; lint, build/TypeScript, ten existing form tests and browser route/form/responsive/keyboard checks pass. Evidence is under `.cache/qa/quote-popup/`; DESIGN/TRD describe the presentation and behaviour. No enquiry was sent and no remote change, dependency or Phase 5 work was introduced.
+
 ## Plumbing Maintenance overview UI — 5 December 2026
 
 Completed the authorised overview alignment through one existing page-plan entry: split hero, selected intro columns, responsive six-service grid, alternating surfaces and inset final CTA. Other informational headers, complete source copy/prices, imagery, URLs/anchors, metadata and native controls stay unchanged. Lint and production build/TypeScript pass. Fifteen before/after cases verify the target at five widths, all three Maintenance submenu pages, four recently refined pages and Home at three widths. All selected geometry/surfaces/CTA checks and native keyboard-exclusive FAQs pass; remaining markup/content/shared chrome match. All 130 protected source/asset hashes and protected page mains/geometry match; Home PNGs at 390/768/1440px are exact. No overflow, missing images, browser errors or POSTs. Desktop/representative mobile visuals reviewed. Evidence: `.cache/qa/maintenance-overview/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.

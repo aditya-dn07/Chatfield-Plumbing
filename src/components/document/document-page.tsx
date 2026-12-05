@@ -7,7 +7,7 @@ import { ButtonLink } from "@/components/ui/links";
 import { ResponsiveImage } from "@/components/ui/responsive-image";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { PhotoCredits } from "@/components/ui/photo-credits";
-import { QuoteForm } from "@/components/forms/quote-form";
+import { ContactQuoteForm } from "@/components/forms/contact-quote-form";
 import { Hero, QuoteSection } from "@/components/home/home-sections";
 import { DocumentAreas, DocumentFAQ, DocumentProcess, DocumentReasons } from "@/components/home/document-home-sections";
 import { WaterFlow } from "@/components/visuals/water-flow";
@@ -15,7 +15,6 @@ import { Bubbles, SectionEmblem, WaterRibbon } from "@/components/visuals/sectio
 import { ContactIcon, ServiceIcon } from "@/components/visuals/icons";
 import { business } from "@/lib/content/business";
 import { homepage as retained } from "@/lib/content/homepage";
-import { innerPages as retainedPages } from "@/lib/content/inner-pages";
 import { documentBreadcrumbs, documentHome, documentPages, getDocumentPage, sectionItems, type DocumentBlock, type DocumentPage, type DocumentSection } from "@/lib/content/document-pages";
 import type { ContentImage, ServiceIconName } from "@/lib/content/types";
 import { InnerFAQ, InnerImageBox, InnerPointsSection, InnerProcess, PointCards } from "./inner-presentation";
@@ -56,7 +55,7 @@ function CopyBlocks({blocks, directory=false, contactForm=false,home=false,inner
   const result=[];
   for(let index=0;index<blocks.length;index++) {
     const block=blocks[index];
-    if(contactForm && formLabels.includes(block.text)) continue;
+    if(contactForm && (formLabels.includes(block.text)||block.kind==="action")) continue;
     if(block.kind==="li") {
       const items=[block];
       while(blocks[index+1]?.kind==="li") items.push(blocks[++index]);
@@ -93,7 +92,7 @@ function FAQ({section,home=false,image}: {section:DocumentSection;home?:boolean;
   return <div id={home?undefined:section.id}><DocumentFAQ visual={image?<div className="inner-section-visual"><Photo image={image}/></div>:undefined} content={{eyebrow:section.eyebrow,heading:section.heading,items:sectionItems(section).map(item=>({question:item.title,answer:item.paragraphs.join(" ")}))}}/></div>;
 }
 function ContactForm({section}: {section:DocumentSection}) {
-  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm inner/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us",section.id)}/></div></div><QuoteForm notice={retained.quote.previewNotice} phone={business.phone.label} email={business.email.label} compact labels={{name:"Your name",phone:"Phone number",email:"Email address",address:"Property address or suburb",service:"Service needed",message:"Tell us about the job"}}/></div><div className={`container ${general.photoCredits}`} id="privacy"><PhotoCredits/></div></section>;
+  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm inner/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us",section.id)}/></div></div><ContactQuoteForm/></div><div className={`container ${general.photoCredits}`} id="privacy"><PhotoCredits/></div></section>;
 }
 function topicIcon(text: string, page: DocumentPage): ServiceIconName {
   const title=text.toLowerCase();
@@ -139,7 +138,7 @@ function InnerContentSection({section,page,index}: {section:DocumentSection;page
   return <section className={`document-section source-section inner-content-section${section.eyebrow==="Why Choose Us"?" inner-content-section--reasons":""}`} id={section.id}>
     <div className="container inner-content-container"><LegacyAnchors page={page} index={index}/>
       <div className={image?"inner-section-media-layout":undefined}><div>{heading}{intro}{topics.length===0&&ctas}</div>{image&&<div className="inner-section-visual"><InnerImageBox image={image}/></div>}</div>
-      {topics.length>0&&<><PointCards columns={design?(topics.length>=6||topics.length===3?3:2):(topics.length>6?3:2)} items={topics.map(topic=>{const href=page.slug==="services"?subjectHref(topic.heading.text):undefined;return {key:topic.heading.sourceIndex,title:href?<Link href={href}>{topic.heading.text}</Link>:topic.heading.text,icon:topicIcon(topic.heading.text,page),content:<CopyBlocks blocks={topic.blocks} inner/>};})}/>{ctas}</>}
+      {topics.length>0&&<><PointCards columns={design?(topics.length>=6||topics.length===3?3:2):(topics.length>6?3:2)} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,href:page.slug==="services"?subjectHref(topic.heading.text):undefined,icon:topicIcon(topic.heading.text,page),content:<CopyBlocks blocks={topic.blocks} inner/>}))}/>{ctas}</>}
 
     </div>
   </section>;
@@ -165,12 +164,10 @@ function InnerIntro({page}: {page:DocumentPage}) {
   </div><Photo image={page.image} priority/></div></div><WaterFlow idPrefix={`document-intro-${page.slug}`}/></section>;
 }
 export function FullDocumentInnerPage({page}: {page:DocumentPage}) {
-  const spouting=retainedPages.find(page=>page.slug==="services")?.topics.find(topic=>topic.id==="spouting");
   const design=generalPageDesigns[page.slug];
-  const spoutingContent=page.slug==="services"&&spouting?<section id="spouting" className="document-section inner-content-section" key="spouting"><div className="container inner-section-media-layout"><div><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div><div className="inner-section-visual"><Photo image={innerSectionImage("services","spouting")}/></div></div></section>:null;
   return <div className={design?general.flow:undefined}><InnerIntro page={page}/>
-    {page.slug==="services"&&<nav className={`container ${general.directoryNav}`} aria-label="Service categories">{page.sections.filter(section=>section.id!==design?.enquiry).map(section=><a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}{spouting&&<a href="#spouting">Spouting</a>}</nav>}
-    <div id="details" className="source-sections">{page.sections.map((section,index)=>{const content=<StandardSection section={section} page={page} index={index} key={section.id}/>;return spoutingContent&&section.id===design?.enquiry?[spoutingContent,content]:content;})}</div>
+    {page.slug==="services"&&<nav className={`container ${general.directoryNav}`} aria-label="Service categories">{page.sections.filter(section=>section.id!==design?.enquiry).map(section=><a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}</nav>}
+    <div id="details" className="source-sections">{page.sections.map((section,index)=>{const content=<StandardSection section={section} page={page} index={index} key={section.id}/>;return page.slug==="services"&&section.id===design?.enquiry?[<span id="spouting" className={general.directoryAnchor} aria-hidden="true" key="spouting"/>,content]:content;})}</div>
     {!design&&<nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ContactActions/></nav>}
   </div>;
 }

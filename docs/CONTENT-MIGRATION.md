@@ -1,5 +1,17 @@
 # Website Audit and Content Migration
 
+## Explicit form and Services presentation omissions — 5 December 2026
+
+The latest user request removes the rendered preview/required-field notes from quote forms, the two Contact form-copy actions, and All Services' legacy “From roofline to drain.” section, paragraph, photo and shortcut. Original notice/Spouting copy, asset files and provenance mappings remain archived. A nonvisual `#spouting` alias retains the established fragment near the closing enquiry. This supersedes earlier requirements to display those specific UI elements only.
+
+All 31 directory titles, descriptions and destinations remain, now linked through the whole card. Form labels, required stars, choices, validation and existing local-check feedback remain. No business source records, claims, contacts, pricing, metadata or URLs are rewritten. Mobile menu photos are hidden by request; desktop placements and original files remain. The limited presentation changes and verification are recorded in DESIGN/TRD and `.cache/qa/requested-ui-cleanup/`.
+
+## All Services directory photo omissions and order — 5 December 2026
+
+Only All Services omits the category supporting placements of `/images/pages/drainlaying-drainage.webp`, `/images/pages/hot-water.webp`, `/images/pages/gasfitting.webp` and `/images/pages/residential-plumbing.webp`. Original files and historical mappings remain unchanged. The hero, Spouting photo, all 31 source service headings/descriptions/destinations, source claims, metadata and established IDs remain. Move the retained legacy Spouting content before the final enquiry; add five native jump links using existing category labels/IDs and the existing Spouting subject. No new service or business claim is introduced.
+
+Rendered inventory is now **47 photographic files / 82 placements**, maximum three uses by both path and SHA256. All other 37 mains are byte-identical and no unrelated image placement changes. Evidence: `.cache/qa/services-directory/static-verification.json`, with responsive/content/link checks in the same directory. Local only, before Phase 5.
+
 ## Service Areas supporting-photo omission — 5 December 2026
 
 Only the Where We Work placement of `/images/pages/plumbing-landlords-property-managers.webp` is omitted to remove the empty heading/photo composition. The file and historical subject/provenance mapping stay unchanged, as do the regional concept hero, all three area statements, the complete conditional availability wording, preparation points, contacts and SEO/URLs/anchors. No new service area, radius, availability promise or business claim is added. The final preparation cards move without changing their copy or interiors.

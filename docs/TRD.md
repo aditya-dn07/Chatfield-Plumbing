@@ -1,5 +1,25 @@
 # Technical Requirements Document
 
+## Requested form/navigation/directory refinements — 5 December 2026
+
+`QuoteForm` no longer renders the two introductory paragraphs or their `aria-describedby` reference; its callers drop the unused notice prop. The original notice data stays archived in the content modules. The Contact-only copy renderer omits action tokens inside its form section. `PointItem.href` optionally makes a `PointCards` item a full `Link` with prefetch disabled and an accessible title; only All Services supplies this prop. Other card markup remains unchanged. A private linked-card class provides hover/focus surfaces.
+
+All Services omits the retained Spouting presentation and shortcut, preserving its legacy fragment as a zero-height target before the unchanged enquiry. Scoped mobile-header rules correct call-icon sizing/padding and hide menu photos without reserving a photo column. Popup behaviour, field IDs/options/validation, navigation data, content JSON, source assets, metadata, footer/map and other page renderers remain unchanged. DESIGN records validation and local evidence.
+
+## Shared quote-dialog behaviour — 5 December 2026
+
+The server Website layout appends one `QuotePopup` client boundary after the unchanged map/footer, passing the server-configured `ContactQuoteForm` as children. Contact also uses that same wrapper, preserving its notice, compact layout, six labels, field ordering, options and validation. `QuoteForm.idPrefix` defaults to the original `quote` IDs; the popup uses `quote-popup` for unique controls, hints, errors and service-checkbox IDs. Existing inline form markup remains unchanged.
+
+One cleaned-up capture listener recognises same-origin quote anchors before Next's link handler, preserving original hrefs, modified clicks and other destinations. On Contact it updates the quote hash with the supported History API and explicitly scrolls/focuses the existing section; other pages call native `dialog.showModal()` without navigation. The dialog provides focus boundaries, reversible scroll locking, safe focus restoration and route-change cleanup. The sticky link uses the same logic and the popup adds dialog-control attributes only to relevant enhanced links. Presentation is confined to a new CSS Module. No endpoint, delivery, dependency, source-content, image, URL or SEO change; existing local-only form semantics remain. Verification is recorded in DESIGN and `.cache/qa/quote-popup/`.
+
+## Shared mega-menu presentation — 5 December 2026
+
+The server-rendered `NavigationPanel` resolves the existing destination page image from its unchanged menu URL and renders it with `ResponsiveImage`, lazy loading and the existing quality-90 optimiser. Responsive sizes account for the portrait desktop/tablet crop. Navigation-scoped rules in the existing global stylesheet provide compact panel/grid/footer geometry, phone photo banners and weight-800 hover/focus links; touch links retain 44px targets. Navigation data, `SiteHeader` client behaviour, page renderers, original assets, footer/map, content, favicon and metadata remain unchanged. Verification is recorded in DESIGN and `.cache/qa/mega-menu/`.
+
+## All Services directory presentation — 5 December 2026
+
+All Services' explicit `sectionsWithoutImage` plan lists its four directory section IDs, reusing the existing image-free topic path. `FullDocumentInnerPage` renders a service-only native anchor navigation from the original section labels/IDs plus retained Spouting. A keyed Spouting element moves into the details sequence immediately before the final enquiry; other pages return their existing section elements unchanged. Private general CSS supplies shortcut styling and the exact Maintenance directory ID's four-column desktop override. Existing nth-child surfaces provide white/pale alternation and the final contrasting panel. No shared primitive, global CSS, stored content, image file, client boundary, dependency, metadata or route changes. All old links/IDs remain; the five added fragment links are local native navigation.
+
 ## Gallery topic composition — 5 December 2026
 
 One exact Gallery page/section branch in `InnerContentSection` reuses `PointCards`, `CopyBlocks` and `InnerImageBox` for the original four topics and bathroom image. It renders the original heading first, followed by cards/photo in source reading order. Private general CSS controls the 1200px side-by-side layout, smaller stacking and the exact Small Fit-Outs alignment. No shared primitive, general page plan, global style, source record, image file/placement, dependency, client boundary, metadata or route changes. The conceptual-image notice and final enquiry remain byte-equivalent.

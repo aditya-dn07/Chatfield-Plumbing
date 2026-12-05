@@ -12,7 +12,7 @@ const clientSnapshot = () => true;
 const serverSnapshot = () => false;
 const fieldLabels: Record<EnquiryField, string> = { name: "Name", email: "Email", phone: "Phone", address: "Address or suburb", service: "Service", message: "Enquiry details" };
 
-export function QuoteForm({ notice, phone, email, compact = false, labels = {} }: { notice: string; phone: string; email: string; compact?: boolean; labels?: Partial<Record<EnquiryField, string>> }) {
+export function QuoteForm({ phone, email, compact = false, labels = {}, idPrefix = "quote" }: { phone: string; email: string; compact?: boolean; labels?: Partial<Record<EnquiryField, string>>; idPrefix?: string }) {
   const enhanced = useSyncExternalStore(subscribe, clientSnapshot, serverSnapshot);
   const [errors, setErrors] = useState<EnquiryErrors>({});
   const [reviewed, setReviewed] = useState(false);
@@ -29,24 +29,23 @@ export function QuoteForm({ notice, phone, email, compact = false, labels = {} }
     setReviewed(Object.keys(nextErrors).length === 0);
   }
 
-  const errorProps = (field: EnquiryField) => ({ "aria-invalid": errors[field] ? true as const : undefined, "aria-describedby": errors[field] ? `quote-${field}-error` : undefined });
+  const fieldId = (field: EnquiryField) => `${idPrefix}-${field}`;
+  const errorProps = (field: EnquiryField) => ({ "aria-invalid": errors[field] ? true as const : undefined, "aria-describedby": errors[field] ? `${fieldId(field)}-error` : undefined });
 
   const fields = {
-    name: <FormField id="quote-name" label={labels.name ?? "Name"} required error={errors.name}><input id="quote-name" name="name" autoComplete="name" required maxLength={100} {...errorProps("name")} /></FormField>,
-    email: <FormField id="quote-email" label={labels.email ?? "Email"} required error={errors.email}><input id="quote-email" name="email" type="email" autoComplete="email" required maxLength={254} {...errorProps("email")} /></FormField>,
-    phone: <FormField id="quote-phone" label={labels.phone ?? "Phone"} error={errors.phone}><input id="quote-phone" name="phone" type="tel" autoComplete="tel" maxLength={25} {...errorProps("phone")} /></FormField>,
-    address: <FormField id="quote-address" label={labels.address ?? "Property address or suburb"} error={errors.address}><input id="quote-address" name="address" autoComplete="street-address" maxLength={200} {...errorProps("address")} /></FormField>,
-    service: <FormField id="quote-service" label={labels.service ?? "Services"} error={errors.service}><ServiceMultiSelect id="quote-service" error={errors.service}/></FormField>,
-    message: <FormField id="quote-message" label={labels.message ?? "How can we help?"} required error={errors.message}><textarea id="quote-message" name="message" rows={4} required minLength={10} maxLength={4000} {...errorProps("message")} /></FormField>,
+    name: <FormField id={fieldId("name")} label={labels.name ?? "Name"} required error={errors.name}><input id={fieldId("name")} name="name" autoComplete="name" required maxLength={100} {...errorProps("name")} /></FormField>,
+    email: <FormField id={fieldId("email")} label={labels.email ?? "Email"} required error={errors.email}><input id={fieldId("email")} name="email" type="email" autoComplete="email" required maxLength={254} {...errorProps("email")} /></FormField>,
+    phone: <FormField id={fieldId("phone")} label={labels.phone ?? "Phone"} error={errors.phone}><input id={fieldId("phone")} name="phone" type="tel" autoComplete="tel" maxLength={25} {...errorProps("phone")} /></FormField>,
+    address: <FormField id={fieldId("address")} label={labels.address ?? "Property address or suburb"} error={errors.address}><input id={fieldId("address")} name="address" autoComplete="street-address" maxLength={200} {...errorProps("address")} /></FormField>,
+    service: <FormField id={fieldId("service")} label={labels.service ?? "Services"} error={errors.service}><ServiceMultiSelect id={fieldId("service")} error={errors.service}/></FormField>,
+    message: <FormField id={fieldId("message")} label={labels.message ?? "How can we help?"} required error={errors.message}><textarea id={fieldId("message")} name="message" rows={4} required minLength={10} maxLength={4000} {...errorProps("message")} /></FormField>,
   };
 
   return <div className={`quote-panel${compact ? " quote-panel--compact" : ""}`}>
     <h3 className="sr-only">Enquiry details</h3>
-    <p className="form-preview-note" id="quote-preview-notice">{notice}</p>
-    <p className="form-required-note">Fields marked * are required.</p>
     <noscript><p>Please call {phone} or email {email}. This preview form requires JavaScript and never sends enquiries.</p></noscript>
-    <form onSubmit={check} onChange={() => { if (reviewed) setReviewed(false); }} noValidate method="post" aria-describedby="quote-preview-notice">
-      {!!Object.keys(errors).length && <div className="error-summary" ref={summary} tabIndex={-1} role="alert"><p>Please check the following:</p><ul>{(Object.entries(errors) as [EnquiryField, string][]).map(([field, message]) => <li key={field}><a href={`#quote-${field}`} onClick={() => { const input = document.getElementById(`quote-${field}`); const group = input?.closest("details"); if (group) group.open = true; input?.focus(); }}>{fieldLabels[field]}: {message}</a></li>)}</ul></div>}
+    <form onSubmit={check} onChange={() => { if (reviewed) setReviewed(false); }} noValidate method="post">
+      {!!Object.keys(errors).length && <div className="error-summary" ref={summary} tabIndex={-1} role="alert"><p>Please check the following:</p><ul>{(Object.entries(errors) as [EnquiryField, string][]).map(([field, message]) => <li key={field}><a href={`#${fieldId(field)}`} onClick={() => { const input = document.getElementById(fieldId(field)); const group = input?.closest("details"); if (group) group.open = true; input?.focus(); }}>{fieldLabels[field]}: {message}</a></li>)}</ul></div>}
       <fieldset disabled={!enhanced} className="quote-fields"><legend className="sr-only">Tell us about your enquiry</legend>
         <div className="form-row">{fields.name}{compact ? fields.phone : fields.email}</div>
         {compact ? <><div className="form-row">{fields.email}{fields.service}</div>{fields.address}{fields.message}</> : <><div className="form-row">{fields.phone}{fields.service}</div>{fields.address}{fields.message}</>}

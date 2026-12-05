@@ -1,5 +1,9 @@
 # SEO Preservation and URL Migration
 
+## Brand favicon — 5 December 2026
+
+The root App Router now provides `src/app/icon.svg` and `src/app/favicon.ico` for all 38 pages. The favicon reuses the existing logo emblem geometry in white on the existing brand blue; original logo files remain unchanged. Next.js generates the icon links automatically, with SVG scaling and 16/32/48px ICO variants. Production build/TypeScript, all 38 rendered-page icon links, browser-head metadata and both asset responses pass; evidence is in `.cache/qa/favicon/verification.json`. Copy, page layouts, other metadata, URLs and local noindex remain unchanged. Local only, before Phase 5.
+
 ## Service-page presentation verification — 4 December 2026
 
 The 31 service-page redesigns retain all 38 paths, source SEO titles/descriptions, self canonicals, Open Graph/Twitter values, JSON-LD identities, breadcrumb labels/targets and unconditional local-stage noindex policy. Every service page has one H1; all substantive source blocks and existing/legacy IDs remain. Only repeated marketing-action presentation and the redundant pre-map button row are omitted by explicit request. All Services remains in breadcrumbs/navigation. The local 38-page crawl resolves 4,696 internal links/fragments and preserves four real 404s. No redirects, sitemap, indexing, remote SEO or deployment change.

@@ -1,9 +1,10 @@
 /* Only the six explicitly selected general pages receive this surface. */
 .flow :global(#details)>:nth-child(odd) { background-color:var(--white); --general-panel:var(--water-wash); }
 .flow :global(#details)>:nth-child(even) { background-color:var(--water-wash); --general-panel:var(--white); }
+.flow :global(#details)>:global(#tell-us-what-needs-fixing-or-installing) { background-color:var(--white); --general-panel:var(--water-wash); }
 .flow :global(#details)>div>section { background-color:inherit; }
-.flow :global(#spouting) { background-color:var(--water-wash); }
 .flow :global(.quote-panel) { background:var(--white); border-radius:var(--radius-photo); }
+.directoryAnchor { position:relative; display:block; height:0; }
 .directoryNav { display:flex; flex-wrap:wrap; gap:.75rem; padding-block:1.5rem; border-bottom:1px solid var(--line); }
 .directoryNav a { display:inline-flex; align-items:center; min-height:2.75rem; padding:.65rem 1rem; border:1px solid var(--line); border-radius:.75rem; color:var(--ink); background:var(--white); font-size:.875rem; font-weight:650; text-decoration:none; }
 .directoryNav a:hover { color:var(--brand); border-color:var(--brand); }

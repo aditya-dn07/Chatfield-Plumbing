@@ -1,5 +1,47 @@
 # Design System and UI/UX Specification
 
+## Services closing CTA surface swap — 5 December 2026
+
+Only Services' “Tell Us What Needs Fixing Or Installing” enquiry swaps its existing surfaces: white outer section and pale-blue inset card. One exact section-ID rule overrides the shared alternation and panel variable; copy, controls, dimensions and other pages remain unchanged. Production build/TypeScript and rendered colour/overflow checks at 320/390/1440px pass. Evidence: `.cache/qa/services-cta-swap/verification.json` and captures. Local only, before Phase 5.
+
+## Form, mobile navigation and Services cleanup — 5 December 2026
+
+The latest explicit request removes the preview notice and required-fields explanatory line from all quote-form instances, including Home, Contact and the popup. Required stars, field labels, options, validation and feedback remain. Remove the form's obsolete notice description reference and close the resulting top gap. Contact's form-section copy omits its paired quote/phone actions only; its description, image and photography credits remain.
+
+Phone header call controls now have a centred 22px icon inside the existing 44px button. All hamburger-menu layouts hide the supporting photos and use the full available text width; desktop menu photos and typography remain. All Services' 31 cards are complete native links, with pale-blue hover/focus backgrounds and brand borders. Headings are plain text within each card link. The shown Spouting section, photo and shortcut are omitted; its archived source and a zero-height legacy fragment target remain. The existing closing CTA colours are retained.
+
+Lint, production build/TypeScript and ten existing validation tests pass. Browser checks cover 35 menu cases and Services at 320/390/767/768/1024/1280/1440px, every card's hover and clickable padding, actual mouse/keyboard navigation, the phone icon geometry, removed content/actions, exact form parity apart from the requested omissions, required fields, validation, service selection and popup/Contact routing. All 35 unrelated page mains and all 38 footers remain byte-identical; no browser errors or enquiry requests. Desktop/mobile visuals reviewed. Evidence: `.cache/qa/requested-ui-cleanup/verification.json`, source hashes and captures. Local only, before Phase 5.
+
+## Quote popup, sticky action and Contact exception — 5 December 2026
+
+The latest explicit request adds one fixed bottom-right Get a Quote action on every page. Quote actions on all pages except Contact open a centred native dialog containing the existing Contact form. Contact's actions always return to `#quote` and focus its name field, including repeat clicks when the hash already exists. Original quote URLs remain available as the no-JavaScript fallback. Existing page sections, source copy and images remain.
+
+The popup uses the existing blue/white palette, form controls and rounded corners, with an accessible close button and a scrollable form below its header. Phones retain safe-area spacing and reachable controls. Escape, backdrop and close-button dismissal restore focus and page scrolling; a quote opened from a closed menu returns focus to its disclosure. Tab/Shift+Tab stay within the dialog. The existing service multi-select retains its own Escape behaviour. Entered details remain when the popup is closed and reopened; its scroll position resets to the top.
+
+Lint, production build/TypeScript and all ten existing enquiry-validation tests pass. Browser checks cover quote triggers on all 38 pages, the Contact-only scroll behaviour, desktop/mobile menus, exact original-form parity, unique form IDs, error focus, multiple services, keyboard boundaries, dismissal, drafts and client-route changes. Popup/sticky geometry is checked at 320/390/768/1440px. All 38 original page mains and footers remain byte-identical, with no browser errors or enquiry network attempts. Evidence: `.cache/qa/quote-popup/verification.json`, `controls-verification.json`, source hashes and captures. Local only, before Phase 5.
+
+## Mega-menu typography hierarchy — 5 December 2026
+
+Group headings now use 16px, weight 800, brand blue and restrained letter spacing; navigation items remain 13px with weight 500, becoming weight 800 on hover or keyboard focus. An 8px heading gap separates each label from its links. Existing uppercase presentation, photos, compact panel layout and mobile touch targets remain. This supersedes the preceding 12px group-heading/weight-600 item styling only.
+
+Production build/TypeScript and 20 browser cases pass across all five menus at 320/390/1280/1440px. Font hierarchy, hover, wrapping, all 37 destinations and 44px mobile targets pass without overflow; all 38 page mains and footers remain byte-identical. Desktop/mobile visuals reviewed. Evidence: `.cache/qa/menu-type/verification.json` and captures. Local only, before Phase 5.
+
+## Shared mega-menu photos and compact spacing — 5 December 2026
+
+The latest request updates only the five shared dropdowns: Plumbing, Hot Water, Gas, Maintenance and More. Each panel reuses its destination page's existing conceptual image, retaining its alternative text and original asset. Desktop panels use two readable link columns beside a narrow photo; Gas groups its three specialist subjects alongside General Gasfitting. Phones use a short photo above the links, while tablet panels retain a side photo. The shared navigation placements repeat across pages; the existing page-photo placements and files remain unchanged.
+
+Desktop width reduces from 880px to 848px, with 18px outer padding, tighter groups and a smaller CTA footer. At 1440px the five panel heights reduce from approximately 486/354/456/266/310px to 356/260/361/237/237px. Links become weight 800 on hover and keyboard focus, retaining blue text, no hover fill/underline and existing focus indicators. Mobile link targets remain at least 44px high; native disclosure, exclusive opening, scrolling and dismissal behaviour stay intact.
+
+Lint and production build/TypeScript pass. Browser checks cover all five panels at 320/390/768/1024/1280/1440/1920px, with photo loading, unchanged links, bold hover/focus, keyboard opening, Escape, outside dismissal and mobile navigation. All 38 page mains and footers remain byte-identical. Evidence: `.cache/qa/mega-menu/verification.json`, source hashes and desktop/mobile captures in the same directory. No new asset files, dependencies or client code; local only, before Phase 5.
+
+## All Services directory flow — 5 December 2026
+
+Only All Services receives five native category shortcuts, compact full-width category headings and service-card grids. Omit the four supporting category photos to remove empty heading/image rows, retaining every original linked card/title/description. Plumbing's 14, Hot Water's six and Gas's seven cards use three desktop columns; Maintenance's four cards form one desktop row. Tablets/phones retain two/one columns. Existing hero/photo and card styling remain unchanged; shortcuts use existing colour/radius tokens and visible keyboard focus.
+
+Move the unchanged legacy Spouting section/photo before the final enquiry. The six content sections now alternate white/pale blue, ending with the original enquiry copy/actions in a white inset card on pale blue. No extra marketing row or source-copy changes; retained anchors and all old service destinations remain.
+
+Lint and production build/TypeScript pass. Seventeen before/after browser cases cover five target widths, all five other general pages, New Builds/Maintenance/Hot Water/Gasfitting and Home at three widths. Card contents/links, hero markup/geometry, Spouting markup, IDs, SEO, six-section order/backgrounds and fitting CTA actions pass. All five native category links reach their targets at every target width. All 128 protected source/asset hashes match; protected page markup/geometry and Home PNGs at 390/768/1440px are exact. A separate rendered comparison confirms every other 37 main is byte-identical. No overflow, unloaded images, browser errors or POSTs. Desktop/mobile grids, shortcuts and CTA visually reviewed. Evidence: `.cache/qa/services-directory/verification.json`, `static-verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
 ## Gallery standalone notice removal — 5 December 2026
 
 Remove only the user-selected illustrative-concepts/no-verified-photographs line beneath the final CTA. The Gallery layout/content/images and all other page content remain. Existing image alternatives/provenance and Contact photography credits are unchanged; no replacement notice or project claim is added. Lint and production build/TypeScript pass. Rendered HTML comparison verifies Gallery's main differs only by the removed notice and the other 37 mains are byte-identical. Evidence: `.cache/qa/gallery-notice-removal/verification.json`. Local only, before Phase 5.
