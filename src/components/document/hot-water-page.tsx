@@ -51,7 +51,7 @@ function Photo({image,hero=false,wide=false,showcase=false}:{image:ContentImage;
 
 function EquipmentHero({page,design}:{page:DocumentPage;design:HotWaterDesign}) {
   const topics=sectionParts(page.sections[1]).topics;
-  if(page.slug!=="hot-water")return <section className={`${styles.hero} ${styles.showcaseHero}`} aria-labelledby="page-title" data-service-hero={`hot-water-${design.hero}`}>
+  return <section className={`${styles.hero} ${styles.showcaseHero}`} aria-labelledby="page-title" data-service-hero={`hot-water-${design.hero}`}>
     <div className="container"><Breadcrumbs items={documentBreadcrumbs(page)}/>
       <div className={styles.showcaseCanvas}>
         <div className={styles.showcaseCopy}>
@@ -66,19 +66,6 @@ function EquipmentHero({page,design}:{page:DocumentPage;design:HotWaterDesign}) 
       <div className={`${styles.facts} ${presentation.summaryBoxes}`}><PointCards compact items={page.facts.map(fact=>({key:fact,text:fact}))}/></div>
     </div>
   </section>;
-  return <section className={styles.hero} aria-labelledby="page-title" data-service-hero={`hot-water-${design.hero}`}>
-    <div className="container"><Breadcrumbs items={documentBreadcrumbs(page)}/>
-      <div className={styles.heroTop}>
-        <div><p className="eyebrow"><ServiceIcon name="hot-water"/>{page.eyebrow}</p><h1 id="page-title">{page.heading}</h1></div>
-        <div className={styles.heroLead}><p>{page.introduction}</p><ContactActions/></div>
-      </div>
-      <div className={styles.equipmentStage}>
-        <Photo image={design.heroImage?serviceImage(design.heroImage):page.image} hero wide={design.hero!=="equipment"}/>
-        <div className={styles.highlights}><PointCards compact columns={1} label="Hot water service highlights" items={design.highlights.map(index=>({key:topics[index].heading.sourceIndex,text:topics[index].heading.text,icon:"hot-water"}))}/></div>
-      </div>
-      <div className={`${styles.facts} ${presentation.summaryBoxes}`}><PointCards compact items={page.facts.map(fact=>({key:fact,text:fact}))}/></div>
-    </div>
-  </section>;
 }
 
 function AssessmentBrief({section,image}:{section:DocumentSection;image?:ContentImage}) {
@@ -86,11 +73,13 @@ function AssessmentBrief({section,image}:{section:DocumentSection;image?:Content
   return <InnerPointsSection section={section} image={image} icon="hot-water" splitHeading={splitHeading}/>;
 }
 
-function SystemMatrix({section,design}:{section:DocumentSection;design:HotWaterDesign}) {
+function SystemMatrix({page,section,design}:{page:DocumentPage;section:DocumentSection;design:HotWaterDesign}) {
   const {intro,topics}=sectionParts(section);
+  const threeColumns=design.systems==="types"||
+    (page.slug==="continuous-flow-hot-water"&&section.id==="continuous-flow-hot-water-installation-in-wellington");
   return <section className={`${styles.section} ${styles.systems} ${styles[design.systems]}`} id={section.id} aria-label={section.heading} data-service-layout={`hot-water-system-${design.systems}`}>
     <div className="container"><div className={styles.sectionTop}><Heading section={section}/><div className={styles.copy}><Copy blocks={intro}/></div></div>
-      <PointCards columns={design.systems==="types"?3:2} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:"hot-water",content:<Copy blocks={topic.blocks}/>}))}/>
+      <PointCards columns={threeColumns?3:2} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:"hot-water",content:<Copy blocks={topic.blocks}/>}))}/>
     </div>
   </section>;
 }
@@ -129,7 +118,10 @@ function Questions({section}:{page:DocumentPage;section:DocumentSection;design:H
   return <InnerFAQ section={section}/>;
 }
 
-function Enquiry({section}:{section:DocumentSection}) {
+function Enquiry({page,section}:{page:DocumentPage;section:DocumentSection}) {
+  if(page.slug==="hot-water"||page.slug==="continuous-flow-hot-water"||page.slug==="gas-storage-water-heaters")return <section className={`${styles.section} ${styles.gasEnquiry}`} id={section.id} aria-label={section.heading} data-service-layout="hot-water-gas-enquiry-frame">
+    <div className={`container ${styles.gasEnquiryBody}`}><div><Heading section={section}/><div className={styles.copy}><Copy blocks={section.blocks}/></div></div><ContactActions/></div>
+  </section>;
   return <section className={`${styles.section} ${styles.enquiry}`} id={section.id} aria-label={section.heading} data-service-layout="hot-water-system-enquiry">
     <div className="container"><Heading section={section}/><div className={styles.copy}><Copy blocks={section.blocks}/></div><ContactActions/></div>
   </section>;
@@ -140,16 +132,16 @@ export function HotWaterDocumentPage({page}:{page:DocumentPage}) {
   if(!design||page.group!=="hot-water") throw new Error(`No Hot Water design for ${page.slug}`);
   const subject=serviceDesigns[page.slug].images[0];
   const context=subject&&subject!==design.heroImage?serviceImage(subject):undefined;
-  return <div className={`${styles.root} ${styles[design.hero]} service-page hot-water-page`}>
+  return <div className={`${styles.root} ${styles[design.hero]}${page.slug==="gas-storage-water-heaters"?` ${styles.storageIntroRow}`:""}${page.slug==="hot-water"?` ${styles.overviewIntroRow}`:""} service-page hot-water-page`}>
     <EquipmentHero page={page} design={design}/>
     <div id="details">{page.sections.map((section,index)=>{
       if(section.kind==="process") return <InstallationTimeline section={section} key={section.id}/>;
       if(section.kind==="faq") return <Questions page={page} section={section} design={design} key={section.id}/>;
       if(index===0) return <AssessmentBrief section={section} image={design.context==="brief"?context:undefined} key={section.id}/>;
-      if(index===page.sections.length-1) return <Enquiry section={section} key={section.id}/>;
+      if(index===page.sections.length-1) return <Enquiry page={page} section={section} key={section.id}/>;
       if(section.eyebrow==="Pricing") return <Scope section={section} key={section.id}/>;
       if(section.eyebrow==="Why Choose Us") return <Assurances section={section} key={section.id}/>;
-      if(section.blocks.some(block=>block.kind==="h3")) return <SystemMatrix section={section} design={design} key={section.id}/>;
+      if(section.blocks.some(block=>block.kind==="h3")) return <SystemMatrix page={page} section={section} design={design} key={section.id}/>;
       if(index===2) return <Symptoms page={page} section={section} design={design} image={design.context==="symptoms"?context:undefined} key={section.id}/>;
       return <Decisions section={section} design={design} key={section.id}/>;
     })}</div>

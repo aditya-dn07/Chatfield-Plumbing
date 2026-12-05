@@ -56,29 +56,40 @@ function Photo({image,hero=false,wide=false}:{image:ContentImage;hero?:boolean;w
 
 function InstallationBrief({page,design}:{page:DocumentPage;design:GasDesign}) {
   const topics=sectionParts(page.sections[1]).topics;
+  const inlineHighlights=page.slug==="gas-safety-certification"||page.slug==="gas-space-heaters";
   return <section className={styles.hero} aria-labelledby="page-title" data-service-hero={`gas-${design.hero}`}>
     <div className="container"><Breadcrumbs items={documentBreadcrumbs(page)}/>
       <div className={styles.heroMain}>
         <div className={styles.heroCopy}><p className="eyebrow"><ServiceIcon name="flame"/>{page.eyebrow}</p><h1 id="page-title">{page.heading}</h1>
-          <div className={styles.heroLead}><p>{page.introduction}</p><ContactActions/></div>
+          <div className={styles.heroLead}><p>{page.introduction}</p>
+            {inlineHighlights&&<ul className={styles.heroPoints} role="list" aria-label="Gas work and assessment topics">
+              {design.highlights.map(index=><li key={topics[index].heading.sourceIndex}><ServiceIcon name="flame"/><span>{topics[index].heading.text}</span></li>)}
+            </ul>}
+            <ContactActions/>
+          </div>
         </div>
         <Photo image={design.heroImage?serviceImage(design.heroImage):page.image} hero wide={design.hero==="project"}/>
       </div>
-      <div className={`${styles.scopeStrip} ${presentation.summaryBoxes}`}><PointCards compact label="Gas work and assessment topics" items={design.highlights.map(index=>({key:topics[index].heading.sourceIndex,text:topics[index].heading.text,icon:"flame"}))}/></div>
+      {!inlineHighlights&&<div className={`${styles.scopeStrip} ${presentation.summaryBoxes}`}><PointCards compact label="Gas work and assessment topics" items={design.highlights.map(index=>({key:topics[index].heading.sourceIndex,text:topics[index].heading.text,icon:"flame"}))}/></div>}
       <div className={`${styles.facts} ${presentation.summaryBoxes}`}><PointCards compact items={page.facts.map(fact=>({key:fact,text:fact}))}/></div>
     </div>
   </section>;
 }
 
 function OversightBrief({page,section,image}:{page:DocumentPage;section:DocumentSection;image?:ContentImage}) {
-  return <InnerPointsSection section={section} image={image} icon="flame" anchors={<LegacyAnchors page={page} index={0}/>} splitHeading={page.slug==="gas-safety-certification"}/>;
+  return <InnerPointsSection section={section} image={image} icon="flame" anchors={<LegacyAnchors page={page} index={0}/>} splitHeading={page.slug==="gasfitting"||page.slug==="gas-safety-certification"||page.slug==="gas-space-heaters"}/>;
 }
 
 function TechnicalSchedule({page,section,design}:{page:DocumentPage;section:DocumentSection;design:GasDesign}) {
   const {intro,topics}=sectionParts(section);
+  const threeColumns=page.slug==="lpg-gas-bottle-installation"||design.services==="schedule"||
+    (page.slug==="gas-appliance-installation"&&section.id==="gas-appliance-installation-in-wellington")||
+    (page.slug==="gas-cooking-appliances"&&section.id==="gas-cooking-appliances-in-wellington")||
+    (page.slug==="gas-fireplaces"&&section.id==="gas-fireplace-in-wellington")||
+    (page.slug==="gas-space-heaters"&&section.id==="gas-space-heaters-in-wellington");
   return <section className={`${styles.section} ${styles.services} ${styles[design.services]}`} id={section.id} aria-label={section.heading} data-service-layout={`gas-technical-${design.services}`}>
     <div className="container"><LegacyAnchors page={page} index={1}/><div className={styles.sectionTop}><Heading section={section}/><div className={styles.copy}><Copy blocks={intro}/></div></div>
-      <PointCards columns={page.slug==="lpg-gas-bottle-installation"||design.services==="schedule"?3:2} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:"flame",content:<Copy blocks={topic.blocks}/>}))}/>
+      <PointCards columns={threeColumns?3:2} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:"flame",content:<Copy blocks={topic.blocks}/>}))}/>
     </div>
   </section>;
 }
@@ -118,7 +129,7 @@ export function GasDocumentPage({page}:{page:DocumentPage}) {
   if(!design||page.group!=="gas") throw new Error(`No Gas design for ${page.slug}`);
   const subject=serviceDesigns[page.slug].images[0];
   const context=subject&&subject!==design.heroImage?serviceImage(subject):undefined;
-  return <div className={`${styles.root} ${styles[design.hero]} gas-page service-page`}>
+  return <div className={`${styles.root} ${styles[design.hero]}${page.slug==="gas-cooking-appliances"?` ${styles.cookingIntroRow}`:""}${page.slug==="gas-space-heaters"?` ${styles.heaterIntroRow}`:""} gas-page service-page`}>
     <InstallationBrief page={page} design={design}/>
     <div id="details">{page.sections.map((section,index)=>{
       if(section.kind==="process") return <WorkSequence section={section} design={design} key={section.id}/>;

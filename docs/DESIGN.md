@@ -1,5 +1,225 @@
 # Design System and UI/UX Specification
 
+## Gallery standalone notice removal — 5 December 2026
+
+Remove only the user-selected illustrative-concepts/no-verified-photographs line beneath the final CTA. The Gallery layout/content/images and all other page content remain. Existing image alternatives/provenance and Contact photography credits are unchanged; no replacement notice or project claim is added. Lint and production build/TypeScript pass. Rendered HTML comparison verifies Gallery's main differs only by the removed notice and the other 37 mains are byte-identical. Evidence: `.cache/qa/gallery-notice-removal/verification.json`. Local only, before Phase 5.
+
+## New Builds description bottom alignment — 5 December 2026
+
+From 768px, only Before Building and Build Stages align their right-hand description to the bottom of the left heading block. Scope `align-self:end` to the two exact section IDs in the existing service CSS Module. Phone stacking, heading positions, card/section spacing and all other pages, including Pricing, remain unchanged.
+
+The subsequent screenshot follow-up additionally selects the Builder’s Programme introduction. Its heading and description share the same bottom baseline, including tablet widths where the paragraph is taller. The other two rules remain unchanged. Lint/build/TypeScript and nine additional comparisons pass: five target widths plus Pricing, Commercial, Maintenance overview and Home. Complete markup, content, section geometry, cards/photo dimensions, links/IDs/SEO/shared chrome and 130 protected source/asset hashes match; mobile remains unchanged. No overflow, missing images or browser errors. Desktop visually reviewed. Evidence: `.cache/qa/new-build-intro-bottom/verification.json` and captures; owned QA processes closed, local only.
+
+Lint and production build/TypeScript pass. Nine focused before/after browser cases verify five New Builds widths plus protected Pricing, Commercial, Maintenance overview and Home at desktop. Both descriptions align at the bottom; complete markup/content, section geometry, cards/photos, hero, links/IDs/SEO and shared chrome remain exact. All 130 protected source/asset hashes match. No overflow, missing images or browser errors; desktop visuals reviewed and mobile geometry is unchanged. Evidence: `.cache/qa/new-build-description-alignment/verification.json`, `source-before.json` and captures. Local only, before Phase 5; owned QA processes closed.
+
+## Gallery card/photo balance — 5 December 2026
+
+Only Project Gallery moves its full-width heading above a balanced card/photo composition, removing the large empty space beside the former heading/image row. Preserve all four original topic cards. From 1200px the two-column card grid sits left of the same bathroom concept image, whose responsive frame matches the grid height. Below 1200px stack cards then a centred landscape photo; phones use one card column and the existing photo ratio. Existing card padding/icons/borders/radii remain.
+
+Small Fit-Outs now vertically centres its original heading/copy beside the unchanged kitchenette photo. The hero, final CTA, white/pale-blue flow, conceptual-image notice, complete source copy and every photo placement remain unchanged. No new project photographs or claims are introduced.
+
+Lint and production build/TypeScript pass. Seventeen before/after browser comparisons cover Gallery at 320/390/768/1024/1440px, all five other general pages, protected New Builds/Maintenance/Hot Water/Gasfitting and Home at three widths. Card columns/order, compact heading gap, matching desktop card/photo heights, responsive stacking and centred fit-out copy pass. Card/header/photo interiors, complete text, hero markup/geometry, remaining markup, CTA/disclosure, links/IDs/SEO and shared chrome/map match. All 129 protected source/asset hashes match; protected mains/geometry and Home PNGs at 390/768/1440px are exact. No overflow, missing images, browser errors or POSTs. Desktop/mobile visuals reviewed. Evidence: `.cache/qa/gallery-layout/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Pricing Project Quotes columns — 5 December 2026
+
+Only When We Price the Work Separately now places its eyebrow/H2 left and full description right from 768px, stacking on phones. Its four cards, supporting photograph and all other Pricing sections remain unchanged.
+
+## New Builds Before Building columns — 5 December 2026
+
+Only What to Check Before the Slab and Walls Are Closed uses the same existing split header. Preserve its three cards, full source description and white background.
+
+## New Builds Build Stages columns — 5 December 2026
+
+Only Which Plumbing Decisions Need to Be Made at Each Stage uses the same split header, retaining its three cards, source wording and pale-blue background. Existing first-introduction columns and all other New Builds sections remain unchanged.
+
+Lint and production build/TypeScript pass. Nineteen browser comparisons cover both target pages at 320/390/768/1024/1440px, protected Commercial, all four Maintenance pages, Service Areas, Contact, About and Home at desktop. All fifteen selected header instances have correct two-column/phone stacking. Complete heading/paragraph/card contents, photo dimensions, remaining markup, hero markup/geometry, text, backgrounds, links/IDs/SEO and shared chrome/map match. All 129 protected source/asset hashes and protected page markup/geometry match. No overflow, unloaded images or browser errors. All three desktop/mobile headers visually reviewed. Evidence: `.cache/qa/pricing-new-build-headings/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Service Areas coverage cards — 5 December 2026
+
+Remove the supporting sink-photo placement from Where We Work and place the original three area cards directly under their full-width heading. This removes the empty heading/image gap without adding coverage copy. Reuse the existing three/two/one desktop/tablet/phone columns, card interiors, icons and source order. The hero/photo/geometry remain unchanged.
+
+## Service Areas preparation and enquiry panel — 5 December 2026
+
+Retain the white inset panel on pale blue, original Before Booking heading, complete conditional-availability paragraph and native actions. Move the same three preparation cards out of the narrow left copy column into a full-width row beneath the header. Desktop actions occupy the right header column; tablet/phone preserve source reading order with actions after the cards. Reuse existing cards/padding/radius and scoped grid placement only.
+
+Lint and production build/TypeScript pass. Sixteen browser comparisons cover Service Areas at 320/390/768/1024/1440px, all five other general pages, Maintenance/Hot Water overviews, Gasfitting and Home at three widths. Correct area/preparation grids, wider desktop preparation cards, compact heading-to-card gap, fitting actions and white/pale panel styling pass. Complete source text, card/header/paragraph interiors, hero markup/geometry, remaining markup, contacts/links/IDs/SEO and shared chrome/map match. Only the selected photo placement is omitted; all 128 protected source/asset hashes match. Protected mains/geometry and Home PNGs at 390/768/1440px are exact. No overflow, missing images, browser errors or POSTs. Both sections visually reviewed at desktop/mobile. Evidence: `.cache/qa/service-areas-flow/verification.json`, `source-before.json`, `image-inventory.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Plumbing Maintenance overview flow — 5 December 2026
+
+Only `/plumbing-maintenance/` now uses the existing Maintenance flow: original hero content/facts/actions left and original basin-waste photo right; first introduction's eyebrow/H2 left and complete description right; six services in three desktop columns, two tablet columns and one phone column; alternating white/pale-blue content surfaces; inset pale-blue final enquiry panel on white with stacked desktop actions. All smaller layouts retain native stacking. Booking Signs, Work Options and Why Choose Us keep their existing heading/description arrangement. Source content/prices, cards, supporting photo, process/FAQ wording, anchors and native controls remain.
+
+Only the explicit overview plan changes; no renderer, CSS, source data, asset, dependency or client edits. Lint and production build/TypeScript pass. Fifteen browser comparisons cover five target widths (320/390/768/1024/1440px), all three protected Maintenance submenu pages, Hot Water overview/Gasfitting/About/Contact and Home at three widths. Hero copy/photo markup, complete text/images/card contents, unchanged remaining markup, URLs/IDs/SEO and shared chrome/map match. Correct hero/intro order, service grids, all nine visible alternating backgrounds, white/pale CTA/radius/fitting actions and keyboard-exclusive FAQs pass. All 130 protected source/asset hashes match; protected mains/geometry and Home PNGs at 390/768/1440px are exact. No overflow, missing images, browser errors or POSTs. Desktop and representative mobile sections visually reviewed. Evidence: `.cache/qa/maintenance-overview/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Gasfitting introduction columns — 5 December 2026
+
+Only Gasfitting's first Gasfitting Team introduction uses eyebrow/H2 left and complete description right from 768px, stacking in reading order on phones. Existing four cards, image, source wording, pale-blue surface and all other sections remain. One server-renderer condition opts into the established split-heading helper; no CSS or shared-helper changes.
+
+Lint and production build/TypeScript pass. Fifteen before/after browser comparisons cover the target at 320/390/768/1024/1440px, all six other Gas pages and protected Home/Hot Water overview/Contact/About at desktop. Column alignment and mobile stacking pass. Complete heading/paragraph/card contents, photo dimensions, hero markup/geometry, remaining markup, backgrounds, text, URLs/IDs/SEO and shared chrome/map match. All 130 protected source/asset hashes and protected page markup/geometry match. No overflow, unloaded images or browser errors; desktop/mobile visually reviewed. Evidence: `.cache/qa/gasfitting-intro/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Hot Water overview hero — 5 December 2026
+
+Only `/hot-water/` adopts the existing category showcase already used by the five detail pages: brand-blue copy panel with source heading/description/actions left, retained unique cupboard-assessment photo right, three original source highlight cards and original trust facts below. Smaller layouts stack copy/photo/cards in reading order. No source, image file or other-page composition changes.
+
+## Hot Water overview introduction row — 5 December 2026
+
+The first Local Plumbing Team section's four cards form one row from 1024px, two tablet columns and one phone column. Preserve the existing split header, complete source description, card interiors, icons and padding. A private overview root class scopes this alongside the unchanged Storage opt-in.
+
+## Hot Water overview framed enquiry — 5 December 2026
+
+Reuse the existing Continuous Flow/Gas Storage final enquiry treatment: pale-blue outer section, white rounded inset card with brand-blue top border, original content left and quote/phone pair right on desktop, stacked smaller layouts. Preserve heading, paragraph, actions and ID.
+
+Lint and production build/TypeScript pass. Sixteen before/after browser cases cover the overview at 320/390/768/1024/1440px, every other Hot Water page at desktop, protected About/Contact/Gas Space Heaters and Home at three widths. Balanced hero alignment, preserved highlight/fact cards and images, four/two/one intro columns, CTA colours/radius/fitting buttons and native keyboard-exclusive FAQs pass. Complete source text, remaining markup, links, IDs, SEO and shared chrome/map are preserved. All 129 protected source/asset hashes match; protected page mains/geometry and Home PNGs at 390/768/1440px are exact. No overflow, unloaded images, browser errors or POSTs. All three desktop/mobile sections visually reviewed. Evidence: `.cache/qa/hot-water-overview/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Contact details row — 5 December 2026
+
+Omit only Talk to the Team's supporting photo and arrange its four existing contact cards in one desktop row from 1024px, two tablet columns and one phone column. Keep the original centred desktop header/description, icons, contact wording, card treatment and mobile stack.
+
+## Contact Privacy section removal — 5 December 2026
+
+Remove the separate full-width Privacy and this enquiry form section, including its heading, two paragraphs and photo. Preserve source/history and move its unchanged photography credits into a small native disclosure beneath the existing form, retaining the `privacy` anchor. The form's local-only notice and client behaviour remain unchanged; no extra replacement panel or photo is introduced.
+
+Lint and production build/TypeScript pass. Nine before/after browser cases cover Contact at 320/390/768/1024/1440px, About desktop and Home at three widths. Responsive four/two/one columns, removed section/two photos, unchanged card/header/source/contact contents, remaining markup, form markup, credits, IDs, unique hrefs, SEO and shared chrome pass. All 128 protected source/asset hashes match; About/Home markup/geometry and Home PNGs at 390/768/1440px are exact. Invalid form input focuses the error summary; synthetic valid details show only the existing local-only notice, with zero POSTs. Photography disclosure opens/closes normally. No overflow, unloaded images or browser errors; desktop/mobile details visually reviewed. Evidence: `.cache/qa/contact-details-row/verification.json`, `source-before.json`, `image-inventory.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## About credentials without supporting image — 5 December 2026
+
+The latest request removes only the Trade Credentials photo placement and puts the three existing boxes into one full-width desktop row. Reuse the native three/two/one desktop/tablet/phone grid while retaining horizontal icon/text alignment, 16px padding, source wording and the approved split header. All other About content, Aftercare and other pages remain. The photo asset is preserved; no new imagery or client code.
+
+Lint and production build/TypeScript pass. Nine focused before/after cases cover About at 320/390/768/1024/1440px, Contact desktop and Home at three widths. Correct responsive rows and the single image omission pass; card/header/paragraph contents, remaining markup, text, links, IDs, metadata and shared chrome remain. All 128 protected source/asset hashes match. Protected page markup/geometry and Home PNGs at 390/768/1440px are exact. No overflow, missing images, browser errors or POSTs. Desktop/mobile visually reviewed. Evidence: `.cache/qa/about-credentials-row/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## About credential rows — 5 December 2026
+
+Only the three Trade Credentials cards become one-column stacked horizontal icon/text rows, with original borders, icons, wording and photo. The existing header columns and Aftercare alignment remain. Rows wrap naturally on phones; no source or asset changes. The subsequent spacing correction gives these three rows `1rem` (16px) padding at all widths, matching the existing compact card treatment instead of the larger vertical-card padding.
+
+The padding-only follow-up passes lint, production build/TypeScript and nine focused browser comparisons: five About widths, Contact desktop and Home at 390/768/1440px. Row wrapping/alignment and unchanged source/remaining markup/images/SEO/shared chrome pass, with no overflow, missing images or browser errors. All 130 protected source/asset hashes match; Home screenshots remain exact. Desktop/mobile reviewed. Evidence: `.cache/qa/about-row-padding/verification.json` and captures; local only.
+
+## Contact description restoration — 5 December 2026
+
+Restore Talk to the Team's original description below its heading, centred on desktop and left aligned on phones. Remove the implicit first-card-introduction heading split; explicit section opt-ins retain About's approved header. Contact's four cards, photograph, form/privacy/credits and all other sections remain.
+
+Lint and production build/TypeScript pass. Nineteen before/after browser cases cover both targets at 320/390/768/1024/1440px, six protected About/Contact/More neighbours at desktop and Home at 390/768/1440px. Horizontal row layout, icon/text centring, natural wrapping and restored description order pass. All text/images/links/IDs/SEO/shared chrome, remaining target markup, original card/photo contents and 129 protected source/asset hashes match. Protected page markup/geometry match; Home PNGs are byte-identical at all three widths. No overflow, unloaded images, browser errors or POSTs; both sections visually reviewed at desktop/mobile. Evidence: `.cache/qa/about-contact-rows/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## About credentials and Aftercare — 5 December 2026
+
+Only About's Trade Credentials header now uses the existing split treatment: eyebrow/H2 left and full description right from 768px, with a single reading-order stack on phones. Preserve its three cards and supporting photo. Aftercare now centres its text column vertically beside the unchanged photo, removing the top-heavy arrangement; mobile retains its text-then-image stack. All other sections/pages, source copy, imagery, links, metadata and shared chrome remain unchanged.
+
+Lint and production build/TypeScript pass. Forty-four before/after browser cases cover About at 320/390/768/1024/1440px, every other page at desktop and Home at two extra widths. Column alignment, vertical centring and mobile stacking pass. About's remaining markup, credential heading/paragraph/card/photo markup, Aftercare markup, complete text, images, links, IDs, SEO and shared header/footer/map match. Other 37 page mains/geometry and all 128 protected source/asset hashes match; Home PNGs are exact at 390/768/1440px. Images load with no overflow, browser errors or POSTs. Desktop/mobile captures visually reviewed. Evidence: `.cache/qa/about-sections/verification.json`, `source-before.json` and section captures. Owned QA processes closed; local only, before Phase 5.
+
+## About, Contact and More page flow — 5 December 2026
+
+The authorised eight destinations are About, Contact, Service Areas, Our Work, Light Commercial, New Builds, Pricing/FAQs and All Services. Reuse the current white/pale-blue alternation, rounded photo-radius token, native point cards and inset final enquiry treatment. Suitable topic groups use three desktop columns, two tablet columns and one mobile column; smaller editorial groups retain their existing composition. Only the first card-based introductions on Contact, Light Commercial and New Builds use left eyebrow/heading and right description. Other informational descriptions, editorial stories and directory headings retain their established layouts. General final enquiries have contrasting inset panels, content left and stacked quote/phone actions right on desktop, with responsive stacking. Consolidate intermediate and pre-map marketing actions while keeping the Contact form's existing fallback pair.
+
+All eight heroes and their geometry, source wording, metadata, IDs, useful destinations and native interactions are preserved. Contact's form/privacy/photography credits and Gallery's conceptual-image notice remain. Six general final-enquiry photo placements are omitted to match the compact CTA; no asset changes. Lint, production build/TypeScript and React review pass. Seventy-two browser cases cover the eight targets at 320/390/768/1024/1440px, the other 30 pages at desktop and Home at two additional widths. Protected page markup/geometry and shared header/footer/map match; Home screenshots are byte-identical at 390/768/1440px. All 125 protected source/asset hashes match. Responsive grids, surfaces, fitting CTAs, loaded images, native keyboard/single-open FAQs and Contact validation/local-only success pass with no overflow, browser errors or POSTs. Desktop and representative mobile compositions were visually reviewed. Evidence: `.cache/qa/secondary-pages/verification.json`, `source-before.json`, `image-inventory.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Maintenance dropdown inset CTAs — 5 December 2026
+
+The final enquiries on the same three Maintenance submenu pages now consistently match the supplied Home Maintenance reference: white full-width outer section, pale-blue padded panel with the existing photo-radius token, left content and vertically stacked quote/phone actions on the right at desktop. Reuse the existing inset layout and tablet/mobile rules. Home Maintenance and Light Commercial already matched; only the Landlords plan's enquiry value changes from split to inset. No renderer, CSS, source copy, icon, asset, dependency, client or remote change. Earlier intro, grid, background and hero refinements remain.
+
+Lint and production build/TypeScript pass. Eighteen browser comparisons cover all three CTAs at 320/390/768/1024/1440px plus protected Home, Maintenance overview and Residential at desktop. Computed panel/outer backgrounds, border/radius, padding, width, grid/gaps and action direction/alignment match the Home Maintenance reference exactly. Heading/paragraph/action markup, normalised text, links, IDs, SEO, non-enquiry markup and shared chrome/map are preserved. Home Maintenance and Light Commercial retain complete original main markup/geometry at every checked width; protected pages also match. Both actions fit without overflow, missing images or browser errors. All 128 source/asset files outside the plan retain their hashes. Desktop CTAs across all three pages and representative mobile panels were visually reviewed. Evidence: `.cache/qa/maintenance-cta/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Maintenance intro-only split headings — 5 December 2026
+
+The latest explicit screenshot request changes only the first Local Plumbing Team introduction on Home Plumbing Maintenance, Landlords/Property Managers and Light Commercial Maintenance. Reuse the existing two-column heading: eyebrow/H2 left, complete description right from 768px; phones stack in reading order. This supersedes only the intro-restoration decision below. Keep Booking Signs, Work Options and Why Choose Us restored, plus all existing card/photo compositions, six-card service grids, alternating backgrounds, native controls and the fixed Landlords hero.
+
+Only the existing Introduction adapter condition changes. Lint and production build/TypeScript pass. Fresh before/after comparison covers 18 cases: all three targets at 320/390/768/1024/1440px plus Home, Maintenance overview and Residential at desktop. All markup outside the selected intro heading wrapper matches exactly, including every other section and hero. Complete heading/paragraph copy, card interiors, photo dimensions, links, IDs, SEO, background sequence and shared header/footer/map are preserved; protected page geometry is exact. All 128 other source/asset files retain their SHA256 hashes. Two-column alignment, mobile stacking, loaded images and no overflow/browser errors pass. All three desktop/mobile intros were visually reviewed. Evidence: `.cache/qa/maintenance-intro-only/verification.json`, `source-before.json` and captures. Owned QA processes closed; local only, before Phase 5.
+
+## Earlier Maintenance correction and Landlords hero — 5 December 2026
+
+The user's clarification limits split heading/description treatment to the six-service-card sections on the same three Maintenance dropdown pages. Restore Introduction, Booking Signs, Work Options and Why Choose Us descriptions beneath their headings, centred on desktop and stacked/left aligned on mobile as before. Keep the three-column service grids and alternating white/pale-blue section flow. The preceding broad heading treatment below is superseded; no other category's previously approved split layouts change.
+
+Fix `/plumbing-landlords-property-managers/`'s hero through its existing split plan: heading, introduction, three business facts and quote/phone actions together in one column, unchanged photo beside them; phones stack copy then image. Preserve every source statement, photo file/provenance, contact destination, section anchor and metadata. The temporary `InnerReasons.splitHeading` option is removed and its original implementation restored.
+
+Lint, production build/TypeScript and React review pass. A 52-case comparison against the archived pre-Maintenance snapshots verifies all three target pages at 320/390/768/1024/1440px, every other page at desktop, plus Home at 390/768px. All 60 restored informational headers, retained split service headings, responsive six-card grids, 135 alternating section instances, source/card/heading/paragraph contents, links, IDs, SEO, images and shared chrome/map pass. All non-hero markup outside the intentional wrappers/root class/column setting is preserved; protected pages and the other two Maintenance heroes retain exact markup/geometry. Landlords retains its original hero text, facts, actions and image source in the corrected arrangement. All 125 protected source/asset hashes match. Five focused hero checks additionally verify positive photo dimensions, loaded/visible imagery, correct column/mobile order and no overflow. The initial blank desktop image was a Chrome capture repaint artifact; captures now wait for paint after scrolling. Desktop/mobile hero and restored sections were visually reviewed. Evidence: `.cache/qa/maintenance-correction/verification.json`, `hero-verification.json` and section/hero captures. Owned QA processes closed; local only, before Phase 5.
+
+## Earlier Maintenance heading layout — superseded 5 December 2026
+
+Historical implementation, superseded by the correction above: the three submenu destinations initially received split headers in Introduction, Booking Signs, Work Options and Why Choose Us. The original verification below records that earlier state; these header placements have now been restored. The service-grid and background choices below remain current.
+
+## Maintenance dropdown service grids — 5 December 2026
+
+Each selected page's six source service topics form two rows of three from 1024px, two tablet columns and one mobile column. Existing card interiors, icons, borders, spacing, radius and source order remain. No extra topics, imagery, client code or dependencies are introduced.
+
+## Maintenance dropdown background flow — 5 December 2026
+
+After the unchanged pale-blue hero, the nine content sections alternate white/pale blue, beginning and ending white. Wrapped Process/FAQ sections inherit the same surface so the visible flow stays continuous. Photos, cards, decoration, enquiry variants, shared header/footer/map, copy, routes and metadata remain.
+
+Lint, production build/TypeScript and React review pass. A fresh 52-case before/after comparison covers all three targets at 320/390/768/1024/1440px and every other page at desktop, plus protected Home at 390/768px. All 60 matching header instances, 15 responsive service grids and 135 content-section backgrounds pass, with native FAQ keyboard/exclusive behaviour intact. Heading/description markup, complete card interiors, source text, images, links, IDs, SEO, hero HTML/geometry and shared chrome/map are preserved; all remaining markup matches after excluding only the intended heading wrappers/root class/grid column setting. Every protected page's main markup/geometry matches exactly, including the Maintenance overview. SHA256 checks preserve all 125 source/asset files outside the four authorised code files. No overflow, unloaded images or browser errors. Representative desktop/mobile sections across all three pages were visually reviewed. Evidence: `.cache/qa/maintenance-dropdown/verification.json`, `source-before.json` and section captures. Owned QA server/browser closed; local only, before Phase 5.
+
+## Continuous Flow framed enquiry — 5 December 2026
+
+Only `/continuous-flow-hot-water/`'s final enquiry adopts the Gas Space Heaters framed CTA: pale-blue full-width section, padded white inset panel, existing 20px photo-radius token, thin outline and 3px brand-blue top border. Desktop content sits left and the native quote/phone pair right; tablet/mobile stack using the Gas reference's existing breakpoints and padding. Preserve the original Hot Water icon, heading, paragraph, anchors and actions. An explicit page condition in the Hot Water enquiry server section leaves other sections/pages unchanged; no global/shared style, source content, asset, dependency, client or remote change.
+
+Five target-width checks pass within the 22-case CTA comparison. Computed outer/panel backgrounds, borders, radius, padding, width, columns, gaps and action alignment match the Gas reference exactly at 320/390/768/1024/1440px. Heading/paragraph/action markup, normalised text, links, IDs, metadata, non-enquiry markup and shared chrome/map are preserved. Both buttons fit the panel; no overflow, unloaded images or browser errors. Desktop/mobile visually reviewed; lint and production build/TypeScript pass. Evidence: `.cache/qa/gas-hot-water-cta/`. Local only, before Phase 5.
+
+## Gas Storage framed enquiry — 5 December 2026
+
+Only `/gas-storage-water-heaters/`'s final enquiry joins the same Gas-style white panel/pale-blue section and responsive content/action layout. Preserve the original Hot Water icon, complete source wording, quote/tel destinations, four-card introduction row, equipment hero and all other sections. Other Hot Water/Gas pages, Home and shared components remain unchanged.
+
+Five target widths pass in the same 22-case run, alongside five reference-width checks and seven protected desktop pages, including all four other Hot Water pages. Panel styling matches the Gas reference exactly; copy, actions, links, anchors, SEO, non-enquiry markup and shared chrome/map match the baseline. Protected page markup/geometry are identical; photos load without overflow/errors. Desktop/mobile visually reviewed; lint/build/TypeScript pass. Evidence: `.cache/qa/gas-hot-water-cta/`; owned QA server/browser closed. No publishing or Phase 5.
+
+## Gas Space Heater introduction columns — 5 December 2026
+
+Only `/gas-space-heaters/`'s `gas-work-planned-around-the-property` introduction joins the existing split heading: eyebrow/H2 left, full description right from 768px, stacked in reading order on mobile. Its four unchanged cards form one desktop row from 1024px, two tablet columns and one mobile column. Reuse the existing shared heading presentation and the Gas-only four-column rule with a Heater-only root class. Preserve the plain hero points, three-column services grid, card styling, complete source wording and every other section/page.
+
+Five target widths pass within the 19-case Heater/Storage comparison. Actual heading/description columns, left alignment, mobile stacking and four-card rows pass. Heading contents, paragraph markup, card interiors, remaining markup (excluding the new root class/heading wrapper), text, links, IDs, SEO and shared chrome/map remain exact. Protected page markup/geometry are unchanged; images load without overflow/errors. Desktop/mobile visually reviewed; lint, production build/TypeScript and React review pass. Evidence: `.cache/qa/heater-storage-intros/`. Local only, before Phase 5.
+
+## Gas Storage introduction card row — 5 December 2026
+
+Only `/gas-storage-water-heaters/`'s `local-experience-for-residential-plumbing-work` cards form one desktop row from 1024px, with two tablet columns and one mobile column. Keep its existing two-column heading/description wrapper exactly. A Storage-only root class and exact-section Hot Water CSS rule preserve other sections/pages, equipment hero, all copy and existing card styles. No shared/global CSS, source content, asset, dependency, client or remote change.
+
+Five target-width checks and nine protected desktop comparisons pass in the same 19-case run. Header markup, all card interiors, remaining markup/copy, links, anchors, metadata and shared chrome/map match the baseline after excluding the new root class. Correct responsive rows, preserved protected geometry, loaded images and no overflow/errors pass. Desktop/mobile visually reviewed; lint, build/TypeScript and React review pass. Evidence: `.cache/qa/heater-storage-intros/`; owned QA server/browser closed. Local only, before Phase 5.
+
+## Gas Space Heater service grid — 5 December 2026
+
+Only `gas-space-heaters-in-wellington` on `/gas-space-heaters/` opts into the existing three-column service cards. Six source topics form two desktop rows of three, with two tablet columns and one mobile column. Preserve card styling, all wording/order and specialist-servicing referrals, the plain hero points, other sections and earlier Gas refinements. Only its exact page/section condition changes in the Gas server renderer; no CSS, source content, image, dependency, client, shared or remote change.
+
+Five target-width checks (320/390/768/1024/1440px) pass within the 19-case Heater/Continuous Flow browser comparison. Complete card interiors and all markup outside the grid's column setting, source text, links, IDs, SEO and shared chrome/map match exactly. Responsive rows, loaded photos and no overflow/errors pass; desktop/mobile visually reviewed. Lint, production build/TypeScript and React review pass. Evidence: `.cache/qa/heater-flow-grids/`. Owned QA processes closed; local before Phase 5.
+
+## Continuous Flow service grid — 5 December 2026
+
+Only `continuous-flow-hot-water-installation-in-wellington` on `/continuous-flow-hot-water/` opts into the same three-column cards, preserving its six complete topics in two desktop rows, two tablet columns and one mobile column. The existing SystemMatrix server section receives the page record for an explicit page/section guard. Equipment hero, other sections, other Hot Water pages, category card styling and all source/technical wording remain unchanged. No CSS, content, image, client, dependency, shared or remote change.
+
+Five target widths pass in the same 19-case comparison, plus nine protected desktop pages including Home and all five other Hot Water pages. Card interiors, remaining markup/copy, links, anchors, SEO and shared chrome/map match the baseline; protected page markup/geometry remain exact. No overflow, unloaded images or browser errors. Desktop/mobile visually reviewed; lint, build/TypeScript and React review pass. Evidence: `.cache/qa/heater-flow-grids/`. Local only, before Phase 5.
+
+## Gas Space Heater hero points — 5 December 2026
+
+Only `/gas-space-heaters/` joins Gas Safety's existing plain hero-highlight presentation. Move Room and Position Checks, Existing Gas Supply and Appliance Servicing Referrals directly after the description and before the quote/phone actions. Use the same small decorative flame icons, semantic list, spacing and unboxed treatment; omit this page's former separate highlight-card row. Preserve its unique photograph, business-fact cards, complete source wording and other sections/pages. Only the server renderer's existing opt-in condition changes; no CSS, content, image, dependency, client, shared or remote change.
+
+Lint and production build/TypeScript pass. Twelve browser cases cover Space Heaters at 320/390/768/1024/1440px plus Home and all six other dedicated Gas pages at desktop. Three original points, correct description/list/action order and absence of item/icon boxes pass. Non-hero markup, source words, links, IDs, SEO, hero fact cards and shared chrome/map match the baseline; protected page markup/geometry remain exact. No overflow, unloaded photos or browser errors. Desktop/mobile heroes visually reviewed. Evidence: `.cache/qa/gas-space-heater-hero/`; owned QA processes closed. Local only, before Phase 5.
+
+## Cooking introduction desktop row — 5 December 2026
+
+Only `gas-work-planned-around-the-property` on `/gas-cooking-appliances/` places its four existing informational cards in one row from 1024px. Retain two tablet columns and one mobile column so the complete statements remain readable. Reuse existing card dimensions, spacing, icons and corner treatment. A Cooking-only root class and exact-section CSS rule scope the desktop override; the separate six-card Cooking services grid and all other sections/pages retain their layouts. No shared/global style, stored copy, image, dependency, client or remote change.
+
+Lint and production build/TypeScript pass. Eleven browser cases cover Cooking at 320/390/768/1024/1440px and protected Home/Gasfitting/LPG/Gas Safety/Gas Appliance/Fireplace at desktop. Measured card rows are four singles, two pairs and one row of four at the corresponding widths. Card interiors, remaining markup, text, links, IDs, SEO, alternating backgrounds and shared chrome/map match the baseline after excluding the new presentation class; protected page markup/geometry remain exact. No overflow, unloaded images or browser errors. Desktop/mobile sections visually reviewed. Evidence: `.cache/qa/gas-cooking-intro-row/`; owned QA processes closed. Local only, before Phase 5.
+
+## Gas Fireplace service grid — 5 December 2026
+
+Only `gas-fireplace-in-wellington` on `/gas-fireplaces/` joins the established three-column service-card layout. Its six unchanged topics form two desktop rows of three, two tablet columns and one mobile column. Keep the existing card spacing, rounded corners, icons, source wording/order and specialist-servicing referral. Only the exact page/section condition in the Gas server renderer changes; other sections/pages and the preceding Gas refinements remain unchanged. No CSS, content, asset, dependency, client, shared or remote change.
+
+Lint and production build/TypeScript pass. Eleven browser cases cover Fireplace at 320/390/768/1024/1440px and protected Home/Gasfitting/LPG/Gas Safety/Gas Appliance/Cooking at desktop. Card interiors, all markup outside the column setting, text, links, IDs, SEO, alternating surfaces and shared chrome/map match the baseline; protected page markup/geometry remain exact. Responsive rows, loaded images and no overflow/browser errors pass. Desktop/mobile captures visually reviewed. Evidence: `.cache/qa/gas-fireplace-grid/`; owned QA processes closed. Local only, before Phase 5.
+
+## Gas Cooking service grid — 5 December 2026
+
+Only `gas-cooking-appliances-in-wellington` on `/gas-cooking-appliances/` joins the existing three-column service-card presentation. Its six unchanged topics form two desktop rows of three, with two tablet columns and one mobile column. Reuse existing card spacing, icons, borders and corner radii, preserving wording/order, all other sections, the unique cooking-planning hero and the prior page refinements. No additional items are invented. Only the explicit page/section condition in the Gas server renderer changes; no CSS, source content, asset, dependency, client, shared or remote change.
+
+Lint and production build/TypeScript pass. Ten browser cases cover Cooking at 320/390/768/1024/1440px plus protected Home/Gasfitting/LPG/Gas Safety/Gas Appliance at desktop. Measured rows are six single cards, three pairs and two triples at the corresponding widths. Complete card interiors, all markup outside the column setting, copy, links, IDs, SEO, alternating surfaces and shared chrome/map match the baseline; protected page markup/geometry remain exact. Images load without overflow or browser errors. Desktop/mobile captures visually reviewed. Evidence: `.cache/qa/gas-cooking-grid/`; owned QA processes closed. Local only, before Phase 5.
+
+## Matching Gas Safety hero corners — 5 December 2026
+
+The Gas Safety hero content panel uses `--radius-photo`, matching all four 20px corners of its adjacent photograph at every width. Reuse established tokens for matching visual elements in future approved changes; the preference is recorded in AGENTS. Only the existing records-hero CSS rule changes. Nine local browser cases confirm matching corners at 320/390/768/1024/1440px and unchanged protected Home/Gasfitting/Gas Appliance/LPG pages at desktop. Markup, geometry, source wording, links, SEO, plain points and shared chrome/map remain exact; images load without overflow or browser errors. Lint and build/TypeScript pass; desktop visually reviewed. Evidence: `.cache/qa/gas-safety-radius/`. Local only, before Phase 5.
+
+## Gas Safety hero points — 5 December 2026
+
+Only `/gas-safety-certification/` moves its three existing assessment highlights into the hero copy, directly after the description and before the quote/phone actions. Use a semantic plain list with small decorative flame icons; no item boxes, icon enclosures, borders or shadows. Remove this page's former separate highlight-card row. Preserve the pale hero-copy panel, photograph, three business-fact cards, complete source wording and all remaining sections/pages. An explicit slug guard and private Gas CSS classes scope this local presentation exception; no global/shared, content, asset, dependency, client or remote change.
+
+Lint and production build/TypeScript pass. Nine browser cases cover this page at 320/390/768/1024/1440px and protected Home/Gasfitting/Gas Appliance/LPG at 1440px. All three original points are present once, after the description and before both actions, with transparent unbordered list items. Non-hero markup, source words, links, IDs, SEO, hero fact cards and shared header/footer/map match the baseline. Protected pages retain exact markup/geometry, including the previous Gas Appliance grid. No overflow, unloaded images or browser errors; desktop/mobile heroes visually inspected. Evidence: `.cache/qa/gas-safety-hero/`; owned QA processes closed. Local only, before Phase 5.
+
+## Gas Appliance Installation service grid — 5 December 2026
+
+Only `gas-appliance-installation-in-wellington` on `/gas-appliance-installation/` opts into the existing three-column card grid. Its six source topics form two desktop rows of three, with two tablet columns and one mobile column. Keep the existing cards, icons, wording, order and section styling. No additional topics are invented to make nine cards. Other sections/pages, shared chrome/map, source content, SEO and native interactions remain unchanged. Local only, before Phase 5.
+
+Lint and the production build with TypeScript pass. Ten browser cases cover this page at 320/390/768/1024/1440px and protected Home/Gasfitting/LPG/Space Heaters/Cooking at 1440px. Complete card interiors and all page markup outside the selected grid's column setting match the baseline, along with source text, links, anchors, SEO, alternating backgrounds and shared header/footer/map. Protected page geometry is identical; images load without overflow or browser errors. Desktop/mobile section captures were visually inspected. Evidence: `.cache/qa/gas-appliance-grid/`; owned QA processes are closed.
+
 ## Residential white enquiry panel — 4 December 2026
 
 The latest screenshot request gives only `/residential-plumbing/`'s final enquiry the same white inset panel treatment as Gas: retain the pale-blue outer section, add a padded white rounded inner container with a thin outline and brand-blue top border. Preserve existing wording, stacked desktop quote/phone actions, responsive wrapping and every other section/page. The existing Residential-only enquiry class scopes the CSS change; no markup, content, image, dependency, client or remote changes. Local before Phase 5. Evidence: `.cache/qa/residential-white-enquiry/`.

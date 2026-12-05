@@ -20,6 +20,8 @@ import { documentBreadcrumbs, documentHome, documentPages, getDocumentPage, sect
 import type { ContentImage, ServiceIconName } from "@/lib/content/types";
 import { InnerFAQ, InnerImageBox, InnerPointsSection, InnerProcess, PointCards } from "./inner-presentation";
 import presentation from "./inner-presentation.module.css";
+import { generalPageDesigns } from "@/lib/content/general-page-design";
+import general from "./general-page.module.css";
 
 const commonProblemsImage: ContentImage = {
   src: "/images/pages/home-common-problems.webp", width: 1536, height: 1024,
@@ -91,7 +93,7 @@ function FAQ({section,home=false,image}: {section:DocumentSection;home?:boolean;
   return <div id={home?undefined:section.id}><DocumentFAQ visual={image?<div className="inner-section-visual"><Photo image={image}/></div>:undefined} content={{eyebrow:section.eyebrow,heading:section.heading,items:sectionItems(section).map(item=>({question:item.title,answer:item.paragraphs.join(" ")}))}}/></div>;
 }
 function ContactForm({section}: {section:DocumentSection}) {
-  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm inner/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us",section.id)}/></div></div><QuoteForm notice={retained.quote.previewNotice} phone={business.phone.label} email={business.email.label} compact labels={{name:"Your name",phone:"Phone number",email:"Email address",address:"Property address or suburb",service:"Service needed",message:"Tell us about the job"}}/></div></section>;
+  return <section className="document-section source-contact-section" id="quote"><div className="container document-split"><div className="inner-contact-copy"><SourceHeading section={section}/><div className="source-section-copy"><CopyBlocks blocks={section.blocks} contactForm inner/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us",section.id)}/></div></div><QuoteForm notice={retained.quote.previewNotice} phone={business.phone.label} email={business.email.label} compact labels={{name:"Your name",phone:"Phone number",email:"Email address",address:"Property address or suburb",service:"Service needed",message:"Tell us about the job"}}/></div><div className={`container ${general.photoCredits}`} id="privacy"><PhotoCredits/></div></section>;
 }
 function topicIcon(text: string, page: DocumentPage): ServiceIconName {
   const title=text.toLowerCase();
@@ -105,7 +107,15 @@ function topicIcon(text: string, page: DocumentPage): ServiceIconName {
   if (/water|tap|sink|pipe|leak|filter/.test(title)) return "water";
   return iconFor(page);
 }
+function GeneralEnquiry({section,page,index}: {section:DocumentSection;page:DocumentPage;index:number}) {
+  const bookingPoints=page.slug==="service-areas"?section.blocks.filter(block=>block.kind==="li"):[];
+  return <section className={`document-section ${general.enquiry}${bookingPoints.length?` ${general.enquiryWithPoints}`:""}`} id={section.id} aria-label={section.heading} data-service-layout="general-inset-enquiry">
+    <div className={`container ${general.enquiryPanel}`}><div><LegacyAnchors page={page} index={index}/><SourceHeading section={section}/><div className={`source-section-copy ${general.enquiryCopy}`}><CopyBlocks blocks={section.blocks.filter(block=>block.kind!=="action"&&!(bookingPoints.length&&block.kind==="li"))} inner/></div></div>{bookingPoints.length>0&&<div className={general.enquiryPoints}><CopyBlocks blocks={bookingPoints} inner/></div>}<ContactActions/></div>
+  </section>;
+}
 function InnerContentSection({section,page,index}: {section:DocumentSection;page:DocumentPage;index:number}) {
+  const design=generalPageDesigns[page.slug];
+  if(design?.enquiry===section.id)return <GeneralEnquiry section={section} page={page} index={index}/>;
   const blocks=[...section.blocks];
   const actions: DocumentBlock[]=[];
   while(blocks.at(-1)?.kind==="action") actions.unshift(blocks.pop()!);
@@ -115,16 +125,21 @@ function InnerContentSection({section,page,index}: {section:DocumentSection;page
     if(block.kind==="h3") topics.push({heading:block,blocks:[]});
     else topics.at(-1)!.blocks.push(block);
   }
-  const image=innerSectionImage(page.slug,section.id);
+  const image=design?.sectionsWithoutImage?.includes(section.id)?undefined:innerSectionImage(page.slug,section.id);
   const sectionSymbol=section.eyebrow==="Why Choose Us" || index===0 ? <SectionEmblem label="Why Choose Us"/> : /booking|warning|before/i.test(section.eyebrow) ? <SectionEmblem label="Common Problems"/> : <ServiceIcon name={topicIcon(`${section.eyebrow} ${section.heading}`,page)}/>;
   const heading=<SectionHeading eyebrow={section.eyebrow} heading={section.heading} icon={sectionSymbol}/>;
   const intro=<div className="source-section-copy inner-section-intro"><CopyBlocks blocks={firstTopic>=0?blocks.slice(0,firstTopic):blocks} directory={page.slug==="services"} inner/></div>;
-  const ctas=actions.length>0&&<div className="inner-section-actions"><CopyBlocks blocks={actions} inner/></div>;
-  if(firstTopic<0&&blocks.some(block=>block.kind==="li")) return <InnerPointsSection section={section} image={image} icon={topicIcon(section.heading,page)} anchors={<LegacyAnchors page={page} index={index}/>} actions={ctas} items={blocks.filter(block=>block.kind==="li").map(block=>({key:block.sourceIndex,text:block.text,content:<p><ContactValue text={block.text}/></p>}))}/>;
+  const ctas=!design&&actions.length>0&&<div className="inner-section-actions"><CopyBlocks blocks={actions} inner/></div>;
+  if(firstTopic<0&&blocks.some(block=>block.kind==="li")) return <InnerPointsSection section={section} image={image} icon={topicIcon(section.heading,page)} anchors={<LegacyAnchors page={page} index={index}/>} actions={ctas} splitHeading={design?.splitHeadingSections?.includes(section.id)} items={blocks.filter(block=>block.kind==="li").map(block=>({key:block.sourceIndex,text:block.text,content:<p><ContactValue text={block.text}/></p>}))}/>;
+  if(page.slug==="gallery"&&section.id==="plumbing-projects-around-the-home"&&image)return <section className="document-section source-section inner-content-section" id={section.id}>
+    <div className="container"><LegacyAnchors page={page} index={index}/><div className={general.galleryProjectHeading}>{heading}{firstTopic>0&&intro}</div>
+      <div className={general.galleryProjects}><PointCards columns={2} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:topicIcon(topic.heading.text,page),content:<CopyBlocks blocks={topic.blocks} inner/>}))}/><InnerImageBox image={image}/></div>
+    </div>
+  </section>;
   return <section className={`document-section source-section inner-content-section${section.eyebrow==="Why Choose Us"?" inner-content-section--reasons":""}`} id={section.id}>
     <div className="container inner-content-container"><LegacyAnchors page={page} index={index}/>
-      <div className="inner-section-media-layout"><div>{heading}{intro}{topics.length===0&&ctas}</div><div className="inner-section-visual"><InnerImageBox image={image}/></div></div>
-      {topics.length>0&&<><PointCards columns={topics.length>6?3:2} items={topics.map(topic=>{const href=page.slug==="services"?subjectHref(topic.heading.text):undefined;return {key:topic.heading.sourceIndex,title:href?<Link href={href}>{topic.heading.text}</Link>:topic.heading.text,icon:topicIcon(topic.heading.text,page),content:<CopyBlocks blocks={topic.blocks} inner/>};})}/>{ctas}</>}
+      <div className={image?"inner-section-media-layout":undefined}><div>{heading}{intro}{topics.length===0&&ctas}</div>{image&&<div className="inner-section-visual"><InnerImageBox image={image}/></div>}</div>
+      {topics.length>0&&<><PointCards columns={design?(topics.length>=6||topics.length===3?3:2):(topics.length>6?3:2)} items={topics.map(topic=>{const href=page.slug==="services"?subjectHref(topic.heading.text):undefined;return {key:topic.heading.sourceIndex,title:href?<Link href={href}>{topic.heading.text}</Link>:topic.heading.text,icon:topicIcon(topic.heading.text,page),content:<CopyBlocks blocks={topic.blocks} inner/>};})}/>{ctas}</>}
 
     </div>
   </section>;
@@ -151,12 +166,13 @@ function InnerIntro({page}: {page:DocumentPage}) {
 }
 export function FullDocumentInnerPage({page}: {page:DocumentPage}) {
   const spouting=retainedPages.find(page=>page.slug==="services")?.topics.find(topic=>topic.id==="spouting");
-  return <><InnerIntro page={page}/><div id="details" className="source-sections">{page.sections.map((section,index)=><StandardSection section={section} page={page} index={index} key={section.id}/>)}</div>
-    {page.slug==="services"&&spouting&&<section id="spouting" className="document-section inner-content-section"><div className="container inner-section-media-layout"><div><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div><div className="inner-section-visual"><Photo image={innerSectionImage("services","spouting")}/></div></div></section>}
-    {page.slug==="gallery"&&<div className="container source-concept-notice"><p>The images on this page are illustrative concepts. No verified Chatfield project photographs are currently published here.</p></div>}
-    {page.slug==="contact-us"&&<section className="document-section" id="privacy"><div className="container inner-section-media-layout"><div className="source-section-copy"><h2>Privacy and this enquiry form.</h2>{retainedPages.find(page=>page.slug==="contact-us")?.topics[0].paragraphs.map(text=><p key={text}>{text}</p>)}<PhotoCredits/></div><div className="inner-section-visual"><Photo image={innerSectionImage("contact-us","privacy")}/></div></div></section>}
-    <nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ContactActions/></nav>
-  </>;
+  const design=generalPageDesigns[page.slug];
+  const spoutingContent=page.slug==="services"&&spouting?<section id="spouting" className="document-section inner-content-section" key="spouting"><div className="container inner-section-media-layout"><div><h2>{spouting.heading}</h2><div className="source-section-copy inner-section-intro">{spouting.paragraphs.map(p=><p key={p}>{p}</p>)}</div></div><div className="inner-section-visual"><Photo image={innerSectionImage("services","spouting")}/></div></div></section>:null;
+  return <div className={design?general.flow:undefined}><InnerIntro page={page}/>
+    {page.slug==="services"&&<nav className={`container ${general.directoryNav}`} aria-label="Service categories">{page.sections.filter(section=>section.id!==design?.enquiry).map(section=><a href={`#${section.id}`} key={section.id}>{section.eyebrow}</a>)}{spouting&&<a href="#spouting">Spouting</a>}</nav>}
+    <div id="details" className="source-sections">{page.sections.map((section,index)=>{const content=<StandardSection section={section} page={page} index={index} key={section.id}/>;return spoutingContent&&section.id===design?.enquiry?[spoutingContent,content]:content;})}</div>
+    {!design&&<nav className="container source-related" aria-label="Explore services"><ButtonLink href="/services/" variant="secondary">All Services</ButtonLink><ContactActions/></nav>}
+  </div>;
 }
 function LocalTeamContent({section}: {section:DocumentSection}) {
   const firstPoint = section.blocks.findIndex(block => block.kind === "h3");

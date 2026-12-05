@@ -124,8 +124,12 @@
 .enquiry :global(.section-heading) h2 { margin-inline:auto; max-width:30ch; }
 .enquiry .copy { margin:1.5rem auto 0; max-width:65ch; }
 .enquiry :global(.contact-actions) { justify-content:center; margin-top:1.75rem; }
+.gasEnquiry { background:var(--water-wash); }
+.gasEnquiryBody { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:3rem; align-items:center; background:var(--white); padding:clamp(1.5rem,4vw,3rem); border:1px solid #bed3e6; border-top:3px solid var(--brand); border-radius:var(--radius-photo); }
+.gasEnquiry .copy { margin-top:1.25rem; max-width:70ch; }
+.gasEnquiry :global(.contact-actions) { justify-content:flex-end; }
 
-/* Distinct equipment showcase, limited to the five dropdown detail heroes. */
+/* Hot Water heroes share this existing equipment showcase. */
 .showcaseCanvas { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); margin-top:2rem; background:var(--brand); border:1px solid var(--brand); border-radius:calc(var(--radius-photo) + .5rem); overflow:hidden; }
 .showcaseCopy { min-width:0; padding:clamp(2rem,3.5vw,3rem) clamp(2rem,3.5vw,3rem) 4.5rem; align-self:center; }
 .hero.showcaseHero .showcaseCopy :global(.eyebrow),.hero.showcaseHero .showcaseCopy :global(.eyebrow) svg { color:white; }
@@ -163,7 +167,12 @@
   .hero.showcaseHero .facts { margin-top:1rem; }
 }
 
+@media(min-width:1024px) {
+  .storageIntroRow :global(#local-experience-for-residential-plumbing-work) :global([data-point-cards]),.overviewIntroRow :global(#local-experience-for-residential-plumbing-work) :global([data-point-cards]) { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
 @media(min-width:768px) and (max-width:1023px) {
+  .gasEnquiryBody { grid-template-columns:1fr; gap:1.5rem; }
+  .gasEnquiry :global(.contact-actions) { justify-content:flex-start; }
   .heroTop { gap:2rem; }
   .heroTop h1 { font-size:2.25rem; }
   .equipmentStage,.equipment .equipmentStage { gap:2rem; padding:1rem 1.5rem 1rem 1rem; }
@@ -187,6 +196,9 @@
 }
 @media(max-width:767px) {
   .root :global(.section-heading) h2 { max-width:none; }
+  .gasEnquiryBody { grid-template-columns:1fr; gap:1.75rem; width:calc(100% - var(--gutter)*2); }
+  .gasEnquiry :global(.contact-actions) { justify-content:flex-start; }
+  .gasEnquiry :global(.contact-actions) :global(.button) { flex:1 1 10rem; min-width:10rem; }
   .hero { padding-top:1rem; }
   .heroTop { grid-template-columns:1fr; gap:1.25rem; margin-top:1.5rem; }
   .heroTop h1 { max-width:23ch; }

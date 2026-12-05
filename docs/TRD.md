@@ -1,5 +1,47 @@
 # Technical Requirements Document
 
+## Gallery topic composition — 5 December 2026
+
+One exact Gallery page/section branch in `InnerContentSection` reuses `PointCards`, `CopyBlocks` and `InnerImageBox` for the original four topics and bathroom image. It renders the original heading first, followed by cards/photo in source reading order. Private general CSS controls the 1200px side-by-side layout, smaller stacking and the exact Small Fit-Outs alignment. No shared primitive, general page plan, global style, source record, image file/placement, dependency, client boundary, metadata or route changes. The conceptual-image notice and final enquiry remain byte-equivalent.
+
+## Pricing and New Builds selected split headers — 5 December 2026
+
+Pricing's existing `GeneralPageDesign.splitHeadingSections` lists only `when-we-price-the-work-separately`. Service `Checklist` and `Options` opt into the unchanged `InnerPointsSection.splitHeading` prop only for the exact New Builds Before Building/Build Stages section IDs. No other renderer paths, CSS, shared helper, source record, image, dependency, client boundary, metadata or route changes. Verification is recorded in DESIGN.
+
+## Service Areas directory and enquiry layout — 5 December 2026
+
+The Service Areas plan opts its coverage section into `sectionsWithoutImage`. `InnerContentSection` now respects that existing opt-in for topic sections as well as point sections, omitting the media-grid wrapper/photo when no image is selected; existing About/Contact omissions and every other page render unchanged. Only Service Areas' `GeneralEnquiry` extracts its existing list blocks into a full-span slot rendered by the unchanged `CopyBlocks` helper. Scoped CSS places desktop actions in the header's right column and restores source-order stacking below 1024px. No shared primitive, global style, hero, source data, client boundary, dependency, route or metadata changes. The original photo file/mapping remain; no new image or coverage claim.
+
+## Plumbing Maintenance overview plan opt-in — 5 December 2026
+
+The `plumbing-maintenance` plan now selects `hero:"split"`, `enquiry:"inset"` and the existing `maintenanceDropdown` presentation flag. This explicitly extends that opt-in from the three protected submenu plans to the newly authorised overview without renaming the flag or changing any other plan. Existing server sections/CSS supply intro columns, three-column services, alternating surfaces and inset enquiry. No renderer, helper, CSS, source JSON, asset, client boundary, dependency, metadata, route or integration changes; substantive content and native interactions remain. Verification is recorded in DESIGN and ROADMAP.
+
+## Gasfitting introduction heading opt-in — 5 December 2026
+
+`OversightBrief` additionally selects `gasfitting` for its existing `InnerPointsSection.splitHeading` prop. The previously selected Gas Safety/Space Heaters pages and all other call paths remain unchanged. No CSS, shared primitive, source record, image, dependency, client boundary or metadata/route changes. Verification is recorded in DESIGN.
+
+## Hot Water overview presentation reuse — 5 December 2026
+
+`EquipmentHero` now returns its existing showcase for the overview as well as the unchanged five detail pages; the former overview-only top-heading/equipment-stage markup is removed. `HotWaterDocumentPage` adds a private overview intro-row class only for `hot-water`, and the scoped desktop card rule reuses Storage's established four-column setting. `Enquiry`'s existing framed-layout condition additionally selects only the overview. No source plan/data, image file/placement, shared helper, global style, Home/shared chrome/map, client boundary, dependency, metadata or route changes. Overview source/facts/highlights/native actions remain; the other five Hot Water mains match exactly in local verification.
+
+## Contact row and compact credits — 5 December 2026
+
+Contact's `sectionsWithoutImage` plan lists only Talk to the Team; its private CSS overrides that section's grid to four desktop columns while retaining native two/one tablet/phone rules. Remove the legacy full Privacy section from `FullDocumentInnerPage`. `ContactForm` adds only a compact server-rendered `PhotoCredits` container beneath its existing grid, retaining `id="privacy"`; quote/form markup, source client implementation and notice remain unchanged. The obsolete Privacy background selector is removed. No shared primitive, Home branch, global CSS, content JSON, metadata, route, image bytes, client boundary or dependency changes.
+
+## About section-specific layout — 5 December 2026
+
+`GeneralPageDesign.splitHeadingSections` optionally lists source section IDs; only About's Trade Credentials ID opts in. The existing `InnerContentSection` adapter passes that explicit match to `InnerPointsSection.splitHeading`; the latest Contact correction removes its former implicit first-introduction condition. `sectionsWithoutImage` now selects only that About point section, omitting its supporting photo through the existing optional image prop. The unchanged native point grid supplies three/two/one responsive columns. Private general CSS centres Aftercare's text and retains horizontal icon/text credential cards with 16px padding; the obsolete single-column override is removed. No shared primitive, global CSS, client boundary, source data, asset, dependency, route or integration changes. Other sections/pages remain unchanged; verification is recorded in DESIGN and ROADMAP.
+
+## About, Contact and More presentation plans — 5 December 2026
+
+`general-page-design.ts` explicitly selects the six general destinations and their existing final-enquiry section IDs; its introduction classification preserves editorial/directory compositions while enabling Contact's first card-heading split. `FullDocumentInnerPage` and `InnerContentSection` apply only those plans, reuse server-rendered headings/copy/cards/actions, and consolidate redundant action rows. The private `general-page.module.css` controls alternating direct content-section surfaces, inherited Process/FAQ backgrounds, Contact's white form panel and responsive inset enquiries. Existing Services spouting, Gallery disclosure and Contact privacy markup/order remain. `ServiceDesign.moreDropdown` opts only Commercial and New Builds into the existing introduction split, three-column features and private alternating surfaces; New Builds selects the existing inset enquiry. No shared primitive, Home branch, content JSON, client/form implementation, route, metadata, global style, shared chrome/map, dependency or asset changes. Other 30 rendered pages retain exact markup/geometry. Validation and media-placement evidence are recorded in DESIGN, ROADMAP and CONTENT-MIGRATION; work remains local before Phase 5.
+
+## Maintenance dropdown presentation opt-in — 5 December 2026
+
+The existing `ServiceDesign` has an optional `maintenanceDropdown` flag, enabled only for Home Plumbing Maintenance, Landlords/Property Managers and Light Commercial Maintenance. It selects three feature-card columns, a private alternating-background root class and, after the explicit intro-only follow-up, the existing `InnerPointsSection.splitHeading` in `Introduction` only. Booking Signs, Work Options and Why Choose Us retain their original heading/description presentation; `InnerReasons` remains its original implementation. Existing six-service-card heading columns and the Landlords split hero stay unchanged. Maintenance overview and all other plans remain unmodified. The latest change is one existing server-renderer condition; no CSS, shared helper, source data, image, dependency, client boundary, route or integration change.
+
+The private CSS still alternates direct `#details` children white/pale blue, with wrapped Process/FAQ children inheriting the visible surface. Existing tokens and responsive card breakpoints remain. Original snapshots are retained under `.cache/qa/maintenance-dropdown/`; corrected 52-case comparison and five additional hero checks are under `.cache/qa/maintenance-correction/`.
+
 ## Unified inner section spacing — 4 December 2026
 
 Four inner-only CSS Modules now use the existing `--inner-section-space` token for outer content-section padding: `service-page.module.css`, `hot-water-page.module.css`, `gas-page.module.css` and `inner-presentation.module.css`. Category aliases and card aliases resolve to Home's existing 40–56px responsive rule; obsolete mobile values and unequal enquiry top padding are removed. No TSX, global CSS, Home/shared/form code, source content, asset, dependency or integration changes. Hero geometry and internal component spacing remain separate and unchanged.

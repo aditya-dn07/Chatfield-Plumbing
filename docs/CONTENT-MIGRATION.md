@@ -1,5 +1,38 @@
 # Website Audit and Content Migration
 
+## Service Areas supporting-photo omission — 5 December 2026
+
+Only the Where We Work placement of `/images/pages/plumbing-landlords-property-managers.webp` is omitted to remove the empty heading/photo composition. The file and historical subject/provenance mapping stay unchanged, as do the regional concept hero, all three area statements, the complete conditional availability wording, preparation points, contacts and SEO/URLs/anchors. No new service area, radius, availability promise or business claim is added. The final preparation cards move without changing their copy or interiors.
+
+Rendered inventory is now **47 photographic files / 86 placements**, still a maximum of three uses by path and SHA256. No asset bytes or unrelated placements change. Evidence: `.cache/qa/service-areas-flow/image-inventory.json` and the same directory's content/route comparison. Local only, before Phase 5.
+
+## Contact photo placements and Privacy presentation — 5 December 2026
+
+The user explicitly removes the separate legacy Privacy section and the contact-details photo. Omit only `/images/pages/plumbing-landlords-property-managers.webp` from Talk to the Team and `/images/pages/enquiry-privacy.webp` from the removed Privacy section. The assets and historical mappings remain; no photo bytes are changed or deleted. The complete four contact statements, heading/description, form source, local-only notice, validation, useful URLs/anchors and metadata remain. The removed legacy privacy heading/paragraphs remain in their archived source; this explicit UI omission supersedes their previous presentation-preservation requirement. Photography/provenance credits remain byte-for-byte equivalent in a compact disclosure below the form, preserving `#privacy` without the old section.
+
+The rendered whole-site inventory is now **47 photographic files / 87 placements**, maximum three uses by both path and file SHA256. The enquiry-privacy asset has no remaining rendered placement and stays archived on disk. Evidence: `.cache/qa/contact-details-row/image-inventory.json`, with the nine-case source/content/form comparison under the same directory. All other pages/assets remain unchanged; local only, before Phase 5.
+
+## About credential image omission — 5 December 2026
+
+The latest explicit request omits only `/about/`'s Trade Credentials supporting placement of `/images/pages/gas-safety-certification.webp`. Its file, existing alternative/provenance mapping and other placements remain unchanged. The three original statements, complete paragraph, heading and service boundaries remain in a responsive row; no business/source/SEO content changes. Whole-site photographic placements reduce from 90 to 89 across the same 48 files, still a maximum of three uses. Source/asset hashes and the focused rendered comparison confirm the single omission; evidence is under `.cache/qa/about-credentials-row/`. Local only, before Phase 5.
+
+## About, Contact and More presentation consolidation — 5 December 2026
+
+Only the eight requested destinations change presentation: About, Contact, Service Areas, Our Work, Light Commercial, New Builds, Pricing/FAQs and All Services. Stored source records, substantive headings/paragraphs/facts, service boundaries, contacts, prices, metadata, URLs and anchors are unchanged. General pages consolidate repeated marketing action tokens into hero/final-enquiry pairs and omit the redundant All Services/quote/phone row before the map; Contact's form fallback remains. Useful destinations remain available through existing navigation/content. No new claims or copy rewrite. Contact's local-only form, privacy/photography disclosure and Gallery's conceptual-image notice remain intact.
+
+Six general final enquiries adopt compact photo-free inset panels. The omitted placements are listed below; original files and historical image mappings remain unchanged. All remaining image sources/alternatives and photo bytes are preserved, with no new files, duplicated images or changes on the other 30 pages. Whole-site inventory changes from **48 photographic files / 96 placements** to **48 files / 90 placements**, still a maximum of three uses by both source path and SHA256. Evidence: `.cache/qa/secondary-pages/image-inventory.json`.
+
+| Final enquiry page | Omitted supporting placement |
+| --- | --- |
+| About | `/images/pages/contact-us.webp` |
+| Contact | `/images/pages/service-areas.webp` |
+| Service Areas | `/images/pages/enquiry-privacy.webp` |
+| Our Work | `/images/pages/enquiry-privacy.webp` |
+| Pricing/FAQs | `/images/pages/service-areas.webp` |
+| All Services | `/images/pages/contact-us.webp` |
+
+Commercial/New Builds retain their complete image inventories. Conceptual photographs continue to represent illustrative service subjects, not verified Chatfield projects, staff or premises. Local only, before Phase 5.
+
 ## Inner-page cards and Home-style common sections — 4 December 2026
 
 The latest screenshot-led presentation correction covers all 37 inner pages. All 38 source records remain byte-identical, including headings, facts, prices, service boundaries and FAQs. Existing list items and topic headings become icon cards; Why Choose Us lead sentences are presented as card headings without changing wording. Home's existing process and FAQ components render the inner pages' original steps/questions/answers. No technical advice or operational claim is added, and Contact/Gallery conceptual-image disclosures remain.

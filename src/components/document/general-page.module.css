@@ -1,0 +1,54 @@
+/* Only the six explicitly selected general pages receive this surface. */
+.flow :global(#details)>:nth-child(odd) { background-color:var(--white); --general-panel:var(--water-wash); }
+.flow :global(#details)>:nth-child(even) { background-color:var(--water-wash); --general-panel:var(--white); }
+.flow :global(#details)>div>section { background-color:inherit; }
+.flow :global(#spouting) { background-color:var(--water-wash); }
+.flow :global(.quote-panel) { background:var(--white); border-radius:var(--radius-photo); }
+.directoryNav { display:flex; flex-wrap:wrap; gap:.75rem; padding-block:1.5rem; border-bottom:1px solid var(--line); }
+.directoryNav a { display:inline-flex; align-items:center; min-height:2.75rem; padding:.65rem 1rem; border:1px solid var(--line); border-radius:.75rem; color:var(--ink); background:var(--white); font-size:.875rem; font-weight:650; text-decoration:none; }
+.directoryNav a:hover { color:var(--brand); border-color:var(--brand); }
+.directoryNav a:focus-visible { outline:2px solid var(--brand); outline-offset:3px; }
+.flow :global(#who-to-contact-after-the-job) :global(.inner-section-media-layout) { align-items:center; }
+.flow :global(#plumbing-for-a-retail-premises-refurbishment) :global(.inner-section-media-layout) { align-items:center; }
+.galleryProjectHeading { margin-bottom:2rem; }
+.galleryProjects { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:2rem; align-items:stretch; }
+.flow .galleryProjects>:global([data-point-cards]) { margin:0; }
+.galleryProjects>:global([data-image-box]) { display:flex; flex-direction:column; }
+.galleryProjects>:global([data-image-box])>div { flex:1; min-height:0; aspect-ratio:auto; }
+@media(max-width:1199px) {
+  .galleryProjects { grid-template-columns:1fr; }
+  .galleryProjects>:global([data-image-box]) { width:100%; max-width:48rem; margin-inline:auto; }
+  .galleryProjects>:global([data-image-box])>div { flex:none; aspect-ratio:1.6; }
+}
+@media(max-width:767px) {
+  .galleryProjectHeading { margin-bottom:1.75rem; }
+  .galleryProjects { gap:1.75rem; }
+  .galleryProjects>:global([data-image-box])>div { aspect-ratio:1.35; }
+}
+.flow :global(#richard-oversees-and-signs-off-the-team-s-work) :global([data-point-cards])>li>article { flex-direction:row; align-items:center; gap:1rem; padding:1rem; }
+.photoCredits { margin-top:1.25rem; font-size:.875rem; line-height:1.7; }
+.enquiryPanel { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:3rem; align-items:center; padding:clamp(1.5rem,4vw,3rem); border-radius:var(--radius-photo); background:var(--general-panel,var(--water-wash)); }
+.enquiry :global(.section-heading) h2 { max-width:26ch; }
+.enquiry :global(.eyebrow) { justify-content:flex-start; }
+.enquiryCopy { margin-top:1.25rem; max-width:65ch; }
+.enquiryPanel :global(.contact-actions) { margin:0; flex-direction:column; min-width:12rem; }
+.enquiryWithPoints .enquiryPanel { row-gap:1.75rem; }
+.enquiryPoints { grid-column:1/-1; }
+.enquiryWithPoints .enquiryPoints :global([data-point-cards]) { margin:0; }
+.enquiryWithPoints .enquiryPanel>:global(.contact-actions) { grid-column:2; grid-row:1; }
+@media(max-width:1023px) {
+  .enquiryWithPoints .enquiryPanel>:global(.contact-actions) { grid-column:auto; grid-row:auto; }
+}
+@media(min-width:1024px) {
+  .flow :global(#talk-to-the-team) :global([data-point-cards]),.flow :global(#plumbing-maintenance-for-homes-rentals-and-small-workplaces) :global([data-point-cards]) { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media(min-width:768px) and (max-width:1023px) {
+  .enquiryPanel { grid-template-columns:1fr; gap:1.5rem; }
+  .enquiryPanel :global(.contact-actions) { flex-direction:row; justify-content:flex-start; }
+}
+@media(max-width:767px) {
+  .enquiryPanel { width:calc(100% - var(--gutter)*2); padding:1.5rem; grid-template-columns:1fr; gap:1.75rem; }
+  .enquiry :global(.section-heading) h2 { max-width:none; }
+  .enquiryPanel :global(.contact-actions) { min-width:0; width:100%; flex-direction:row; }
+  .enquiryPanel :global(.button) { flex:1 1 10rem; min-width:10rem; white-space:nowrap; }
+}

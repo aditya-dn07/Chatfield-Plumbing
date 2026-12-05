@@ -190,6 +190,18 @@
 .maintenance .featureMarker svg { display:none; }
 .maintenance .steps li { border-color:var(--line); }
 
+/* Only explicitly opted-in Maintenance and More plans alternate these surfaces. */
+.maintenanceDropdown :global(#details)>:nth-child(odd),.moreDropdown :global(#details)>:nth-child(odd) { background-color:var(--white); }
+.maintenanceDropdown :global(#details)>:nth-child(even),.moreDropdown :global(#details)>:nth-child(even) { background-color:var(--water-wash); }
+.maintenanceDropdown :global(#details)>div>section,.moreDropdown :global(#details)>div>section { background-color:inherit; }
+
+@media(min-width:768px) {
+  .moreDropdown :global(#plumbing-planned-around-your-builder-s-programme) :global(.section-heading),
+  .moreDropdown :global(#plumbing-planned-around-your-builder-s-programme) :global(.section-heading)+div,
+  .moreDropdown :global(#what-to-check-before-the-slab-and-walls-are-closed) :global(.section-heading)+div,
+  .moreDropdown :global(#which-plumbing-decisions-need-to-be-made-at-each-stage) :global(.section-heading)+div { align-self:end; }
+}
+
 @media(min-width:768px) and (max-width:1023px) {
   .heroGrid,.leading .heroGrid { gap:2rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
   .heroCopy h1 { font-size:2.25rem; }

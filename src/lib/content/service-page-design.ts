@@ -15,6 +15,8 @@ export interface ServiceDesign {
   enquiry: "split" | "inset";
   images: string[];
   heroImage?: string;
+  maintenanceDropdown?: boolean;
+  moreDropdown?: boolean;
 }
 
 // Explicit page choices reflect the subject; source copy/metadata stays separate.
@@ -31,8 +33,8 @@ export const serviceDesigns: Record<string, ServiceDesign> = {
   "water-quality-filters": { hero:"split", features:"comparison", checks:"columns", process:"stages", faq:"aside", enquiry:"inset", images:["water-filter-installation","water-filter-servicing-repairs"] },
   "water-filter-installation": { hero:"split", features:"rows", checks:"list", process:"milestones", faq:"wide", enquiry:"split", images:["water-quality-filters","water-filter-servicing-repairs"] },
   "water-filter-servicing-repairs": { hero:"leading", features:"checklist", checks:"columns", process:"rail", faq:"aside", enquiry:"inset", images:["water-quality-filters"] },
-  "new-builds": { hero:"broad", features:"rows", checks:"list", process:"stages", faq:"wide", enquiry:"split", images:["dux-quest-pipe-replacement"] },
-  "commercial": { hero:"split", features:"grid", checks:"columns", process:"rail", faq:"aside", enquiry:"inset", images:["kitchen-renovation-plumbing"] },
+  "new-builds": { hero:"broad", features:"rows", checks:"list", process:"stages", faq:"wide", enquiry:"inset", images:["dux-quest-pipe-replacement"], moreDropdown:true },
+  "commercial": { hero:"split", features:"grid", checks:"columns", process:"rail", faq:"aside", enquiry:"inset", images:["kitchen-renovation-plumbing"], moreDropdown:true },
   "hot-water": { hero:"broad", features:"comparison", checks:"columns", process:"stages", faq:"wide", enquiry:"split", images:["hot-water-cupboard-assessment"] },
   "heat-pump-hot-water": { hero:"leading", features:"comparison", checks:"list", process:"milestones", faq:"aside", enquiry:"inset", images:[] },
   "continuous-flow-hot-water": { hero:"split", features:"rows", checks:"columns", process:"stages", faq:"wide", enquiry:"split", images:["gasfitting"] },
@@ -46,10 +48,10 @@ export const serviceDesigns: Record<string, ServiceDesign> = {
   "gas-fireplaces": { hero:"broad", features:"grid", checks:"list", process:"stages", faq:"aside", enquiry:"inset", images:["fireplace-detail"] },
   "gas-space-heaters": { hero:"leading", features:"rows", checks:"columns", process:"rail", faq:"wide", enquiry:"split", images:[] },
   "gas-cooking-appliances": { hero:"split", features:"grid", checks:"list", process:"milestones", faq:"aside", enquiry:"inset", images:["gas-cooktop-installation-planning"] },
-  "plumbing-maintenance": { hero:"leading", features:"checklist", checks:"columns", process:"rail", faq:"wide", enquiry:"split", images:["laundry-maintenance-check"] },
-  "home-plumbing-maintenance": { hero:"split", features:"grid", checks:"list", process:"milestones", faq:"aside", enquiry:"inset", images:["laundry-maintenance-check"] },
-  "plumbing-landlords-property-managers": { hero:"broad", features:"checklist", checks:"columns", process:"stages", faq:"wide", enquiry:"split", images:["home-common-problems"], heroImage:"laundry-maintenance-check" },
-  "light-commercial-maintenance": { hero:"leading", features:"rows", checks:"list", process:"rail", faq:"aside", enquiry:"inset", images:["plumbing-maintenance"] },
+  "plumbing-maintenance": { hero:"split", features:"checklist", checks:"columns", process:"rail", faq:"wide", enquiry:"inset", images:["laundry-maintenance-check"], maintenanceDropdown:true },
+  "home-plumbing-maintenance": { hero:"split", features:"grid", checks:"list", process:"milestones", faq:"aside", enquiry:"inset", images:["laundry-maintenance-check"], maintenanceDropdown:true },
+  "plumbing-landlords-property-managers": { hero:"split", features:"checklist", checks:"columns", process:"stages", faq:"wide", enquiry:"inset", images:["home-common-problems"], heroImage:"laundry-maintenance-check", maintenanceDropdown:true },
+  "light-commercial-maintenance": { hero:"leading", features:"rows", checks:"list", process:"rail", faq:"aside", enquiry:"inset", images:["plumbing-maintenance"], maintenanceDropdown:true },
 };
 
 const supportingImages: Record<string, {alt:string}> = {

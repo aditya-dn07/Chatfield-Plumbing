@@ -97,7 +97,7 @@ function Hero({page,design}:{page:DocumentPage;design:ServiceDesign}){
 }
 
 function Introduction({page,section,index,design}:{page:DocumentPage;section:DocumentSection;index:number;design:ServiceDesign}){
-  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>} image={design.images[0]?serviceImage(design.images[0]):undefined} splitHeading={page.slug==="residential-plumbing"}/>;
+  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>} image={design.images[0]?serviceImage(design.images[0]):undefined} splitHeading={page.slug==="residential-plumbing"||design.maintenanceDropdown||design.moreDropdown}/>;
 }
 
 function Features({page,section,index,design}:{page:DocumentPage;section:DocumentSection;index:number;design:ServiceDesign}){
@@ -122,7 +122,7 @@ function Features({page,section,index,design}:{page:DocumentPage;section:Documen
     <div className="container"><Anchors page={page} index={index}/>
       <div className={styles.featureHeading}><Heading section={section} icon={categoryIcons[page.group]}/><div className={styles.copy}><Copy blocks={intro}/></div></div>
       <div className={gallery?styles.featureComposition:undefined}>
-        <PointCards items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:topicIcon(topic.heading.text,categoryIcons[page.group]),content:<Copy blocks={topic.blocks}/>}))}/>
+        <PointCards columns={design.maintenanceDropdown||design.moreDropdown?3:undefined} items={topics.map(topic=>({key:topic.heading.sourceIndex,title:topic.heading.text,icon:topicIcon(topic.heading.text,categoryIcons[page.group]),content:<Copy blocks={topic.blocks}/>}))}/>
         {gallery&&<div className={`${styles.photoGrid} ${presentation.supportingImage}`}>{images.map(subject=><InnerImageBox key={subject} image={serviceImage(subject)}/>)}</div>}
       </div>
     </div>
@@ -130,11 +130,11 @@ function Features({page,section,index,design}:{page:DocumentPage;section:Documen
 }
 
 function Checklist({page,section,index}:{page:DocumentPage;section:DocumentSection;index:number;design:ServiceDesign}) {
-  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>}/>;
+  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>} splitHeading={page.slug==="new-builds"&&section.id==="what-to-check-before-the-slab-and-walls-are-closed"}/>;
 }
 
 function Options({page,section,index}:{page:DocumentPage;section:DocumentSection;index:number;design:ServiceDesign}) {
-  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>}/>;
+  return <InnerPointsSection section={section} icon={categoryIcons[page.group]} anchors={<Anchors page={page} index={index}/>} splitHeading={page.slug==="new-builds"&&section.id==="which-plumbing-decisions-need-to-be-made-at-each-stage"}/>;
 }
 
 function Process({section}:{page:DocumentPage;section:DocumentSection;design:ServiceDesign}) {
@@ -158,7 +158,7 @@ function Enquiry({page,section,index,design}:{page:DocumentPage;section:Document
 export function ServiceDocumentPage({page}:{page:DocumentPage}){
   const design=serviceDesigns[page.slug];
   if(!design)throw new Error(`No service design for ${page.slug}`);
-  return <div className={`${styles.root} ${styles[page.group]} service-page`}>
+  return <div className={`${styles.root} ${styles[page.group]}${design.maintenanceDropdown?` ${styles.maintenanceDropdown}`:""}${design.moreDropdown?` ${styles.moreDropdown}`:""} service-page`}>
     <Hero page={page} design={design}/>
     <div id="details">{page.sections.map((section,index)=>{
       const props={page,section,index,design};
